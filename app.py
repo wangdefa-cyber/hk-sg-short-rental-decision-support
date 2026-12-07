@@ -4,7 +4,8 @@ from __future__ import annotations
 
 import streamlit as st
 
-from src.ui import trends_status
+from src.config import CITY_SPECS
+from src.ui import city_data, trends_status
 
 st.set_page_config(
     page_title="城市短租经营决策支持系统",
@@ -22,7 +23,13 @@ with st.sidebar:
     else:
         st.caption("需求趋势数据已更新：2021-11 至 2026-11")
     st.divider()
-    st.caption("Inside Airbnb 快照：HK 2026-09-20 / SG 2026-09-23")
+    try:
+        _snapshots = city_data().set_index("city_key")["snapshot_date"].astype(str).str[:10].to_dict()
+    except Exception:  # noqa: BLE001
+        _snapshots = {}
+    hk_snap = _snapshots.get("hong-kong", CITY_SPECS["hong-kong"]["snapshot"])
+    sg_snap = _snapshots.get("singapore", CITY_SPECS["singapore"]["snapshot"])
+    st.caption(f"Inside Airbnb 快照：HK {hk_snap} / SG {sg_snap}")
 
 pages = [
     st.Page("pages/dashboard.py", title="项目总览", icon=":material/dashboard:", url_path="overview", default=True),

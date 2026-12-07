@@ -13,7 +13,7 @@ import pandas as pd
 import seaborn as sns
 
 from src.competition_analysis import hhi
-from src.config import CHARTS_DIR, PROCESSED_DIR, TABLES_DIR
+from src.config import CHARTS_DIR, CITY_SPECS, PROCESSED_DIR, TABLES_DIR
 
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "Arial Unicode MS"]
 plt.rcParams["axes.unicode_minus"] = False
@@ -59,8 +59,17 @@ def _district_features() -> pd.DataFrame:
     )
     base = base.merge(host_hhi, on=["city_key", "neighbourhood"], how="left")
 
+    snapshot_lookup = {
+        city_key: pd.Timestamp(spec["snapshot"])
+        for city_key, spec in CITY_SPECS.items()
+    }
+    for city_key, group in listings.groupby("city_key"):
+        valid_dates = pd.to_datetime(group["snapshot_date"], errors="coerce").dropna()
+        if not valid_dates.empty:
+            snapshot_lookup[city_key] = valid_dates.max()
+
     review_rows = []
-    for city_key, snap in {"hong-kong": pd.Timestamp("2026-09-20"), "singapore": pd.Timestamp("2026-09-23")}.items():
+    for city_key, snap in snapshot_lookup.items():
         city_reviews = reviews[reviews["city_key"] == city_key].copy()
         recent_start = snap - pd.Timedelta(days=365)
         previous_start = snap - pd.Timedelta(days=730)

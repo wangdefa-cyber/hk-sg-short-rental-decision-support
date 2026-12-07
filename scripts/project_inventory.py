@@ -28,7 +28,7 @@ def classify(rel: Path) -> tuple[str, str, str, str, str]:
         return "旧版本报告", "否", "建议归档", "低", "历史版本，不进入当前交付"
     if low.startswith("outputs/reports/") and any(x in low for x in ("preview", "template_cover", "template_for_styles", "final_cover")) or low.endswith(".log"):
         return "开发预览/日志", "否", "可安全删除", "低", "仅用于开发检查"
-    if rel.name in {"app.py", "启动系统.bat", ".gitignore", "pytest.ini", "data_manifest.json", "package.json", "package-lock.json", "config.yaml", "requirements.txt", "requirements-dev.txt", "requirements-lock.txt", "run_pipeline.ps1"} or low.startswith(".streamlit/"):
+    if rel.name in {"app.py", "启动系统.bat", "安装环境.bat", "运行测试.bat", ".gitignore", "pytest.ini", "data_manifest.json", "package.json", "package-lock.json", "config.yaml", "requirements.txt", "requirements-dev.txt", "requirements-lock.txt", "run_pipeline.ps1"} or low.startswith(".streamlit/"):
         return "配置/入口", "是", "必须保留", "高", "应用入口、双击启动脚本、依赖或运行配置"
     if low.startswith("scripts/"):
         return "项目脚本", "是", "必须保留", "高", "项目生成和检查脚本"
@@ -44,14 +44,14 @@ def classify(rel: Path) -> tuple[str, str, str, str, str]:
         return "分析交付物", "是", "必须保留", "中", "图表、表格、模型和课程成果"
     if low.startswith("report/"):
         return "课程报告", "是", "必须保留", "高", "最终 Word/PDF 报告"
-    if low.startswith("docs/") or rel.name in {"README.md", "技术审核报告.md"}:
+    if rel.name.startswith("DM课程中期报告-模板"):
+        return "课程模板", "是", "必须保留", "高", "原始模板，只读保留"
+    if low.startswith("docs/") or rel.name in {"README.md", "小组复现说明.md"}:
         return "文档", "是", "必须保留", "高", "项目说明、审核和报告材料"
     if low.startswith(("src/", "pages/", "tests/", "scripts/")):
         return "项目代码", "是", "必须保留", "高", "核心源码、页面、测试和生成脚本"
     if rel.name in {"requirements.txt", "requirements-dev.txt", "requirements-lock.txt", "config.yaml", "pytest.ini", ".gitignore", "package.json", "package-lock.json", "run_pipeline.ps1"}:
         return "配置/依赖", "是", "必须保留", "高", "安装、运行和复现配置"
-    if rel.name.startswith("DM课程中期报告-模板"):
-        return "课程模板", "是", "必须保留", "高", "原始模板，只读保留"
     return "其他文件", "待确认", "需要人工确认", "中", "用途需人工确认"
 
 rows = []

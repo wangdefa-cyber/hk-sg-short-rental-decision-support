@@ -24,7 +24,7 @@ analysis:
   supply_demand_epsilon: 0.000001
 
 report:
-  template: DM课程中期报告-模板-2026-10.doc
+  template: docs/DM课程中期报告-模板-2026-10.doc
   formal_city_names:
     hong-kong: 中国香港
     singapore: 新加坡

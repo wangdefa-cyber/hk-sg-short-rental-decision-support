@@ -5,8 +5,8 @@ title City Short-term Rental Decision Support System
 
 if not exist ".venv\Scripts\streamlit.exe" (
     echo.
-    echo [ERROR] Python environment not found.
-    echo Please run the environment setup described in README.md.
+    echo [ERROR] Virtual environment .venv not found.
+    echo Please double-click the environment setup .bat script first, or see README.md.
     echo.
     pause
     exit /b 1
