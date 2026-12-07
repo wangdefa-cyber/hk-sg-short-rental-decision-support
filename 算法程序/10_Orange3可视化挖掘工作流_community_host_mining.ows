@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="HK &amp; SG Community Supply-Demand and Host Competition Mining" description="Orange 3.41 workflow for Course Design Chapter 7">
+  <nodes>
+    <node id="0" name="CSV File Import (Community)" qualified_name="Orange.widgets.data.owcsvimport.OWCSVFileImport" position="(80, 120)" />
+    <node id="1" name="Discretize (EqualFreq)" qualified_name="Orange.widgets.data.owdiscretize.OWDiscretize" position="(260, 60)" />
+    <node id="2" name="Association Rules" qualified_name="orangecontrib.associate.widgets.owassociate.OWAssociate" position="(450, 60)" />
+    <node id="3" name="Distances (Euclidean)" qualified_name="Orange.widgets.unsupervised.owdistances.OWDistances" position="(260, 180)" />
+    <node id="4" name="Hierarchical Clustering" qualified_name="Orange.widgets.unsupervised.owhierarchicalclustering.OWHierarchicalClustering" position="(450, 180)" />
+    <node id="5" name="PCA" qualified_name="Orange.widgets.unsupervised.owpca.OWPCA" position="(260, 290)" />
+    <node id="6" name="CSV File Import (Hosts)" qualified_name="Orange.widgets.data.owcsvimport.OWCSVFileImport" position="(80, 410)" />
+    <node id="7" name="Rank (InfoGain / Gini)" qualified_name="Orange.widgets.data.owrank.OWRank" position="(260, 380)" />
+    <node id="8" name="Tree" qualified_name="Orange.widgets.model.owtree.OWTreeLearner" position="(260, 460)" />
+    <node id="9" name="Random Forest" qualified_name="Orange.widgets.model.owrandomforest.OWRandomForest" position="(260, 540)" />
+    <node id="10" name="Logistic Regression" qualified_name="Orange.widgets.model.owlogisticregression.OWLogisticRegression" position="(260, 620)" />
+    <node id="11" name="Test and Score" qualified_name="Orange.widgets.evaluate.owtestandscore.OWTestAndScore" position="(470, 520)" />
+    <node id="12" name="Confusion Matrix" qualified_name="Orange.widgets.evaluate.owconfusionmatrix.OWConfusionMatrix" position="(660, 470)" />
+    <node id="13" name="ROC Analysis" qualified_name="Orange.widgets.evaluate.owrocanalysis.OWROCAnalysis" position="(660, 570)" />
+  </nodes>
+  <links>
+    <link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" />
+    <link id="1" source_node_id="1" sink_node_id="2" source_channel="Data" sink_channel="Data" />
+    <link id="2" source_node_id="0" sink_node_id="3" source_channel="Data" sink_channel="Data" />
+    <link id="3" source_node_id="3" sink_node_id="4" source_channel="Distances" sink_channel="Distances" />
+    <link id="4" source_node_id="0" sink_node_id="5" source_channel="Data" sink_channel="Data" />
+    <link id="5" source_node_id="6" sink_node_id="7" source_channel="Data" sink_channel="Data" />
+    <link id="6" source_node_id="6" sink_node_id="11" source_channel="Data" sink_channel="Data" />
+    <link id="7" source_node_id="8" sink_node_id="11" source_channel="Learner" sink_channel="Learner" />
+    <link id="8" source_node_id="9" sink_node_id="11" source_channel="Learner" sink_channel="Learner" />
+    <link id="9" source_node_id="10" sink_node_id="11" source_channel="Learner" sink_channel="Learner" />
+    <link id="10" source_node_id="11" sink_node_id="12" source_channel="Evaluation Results" sink_channel="Evaluation Results" />
+    <link id="11" source_node_id="11" sink_node_id="13" source_channel="Evaluation Results" sink_channel="Evaluation Results" />
+  </links>
+</scheme>

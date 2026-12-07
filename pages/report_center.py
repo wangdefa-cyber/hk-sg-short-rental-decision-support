@@ -104,6 +104,8 @@ def render() -> None:
         st.markdown(summary)
 
     report_files = [
+        ("期末课程设计报告 DOCX", PROJECT_ROOT / "report" / "数据挖掘课程设计报告_香港新加坡短租分析_最终版.docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
+        ("期末课程设计报告 PDF", PROJECT_ROOT / "report" / "数据挖掘课程设计报告_香港新加坡短租分析_最终版.pdf", "application/pdf"),
         ("Excel 多维分析", PROJECT_ROOT / "outputs" / "excel" / "香港新加坡短租多维分析.xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"),
         ("ECharts 交互看板", PROJECT_ROOT / "outputs" / "charts" / "echarts" / "dashboard.html", "text/html"),
         ("课程中期报告 DOCX", PROJECT_ROOT / "report" / "数据挖掘课程中期报告_香港新加坡短租分析_最终版.docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),

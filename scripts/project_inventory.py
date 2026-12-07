@@ -44,6 +44,10 @@ def classify(rel: Path) -> tuple[str, str, str, str, str]:
         return "分析交付物", "是", "必须保留", "中", "图表、表格、模型和课程成果"
     if low.startswith("report/"):
         return "课程报告", "是", "必须保留", "高", "最终 Word/PDF 报告"
+    if text.startswith("短租市场数据/"):
+        return "课程设计数据目录", "是", "必须保留", "高", "期末规范交付数据子目录与数据说明"
+    if text.startswith("算法程序/"):
+        return "课程设计程序目录", "是", "必须保留", "高", "期末规范交付算法程序子目录与程序说明"
     if rel.name.startswith("DM课程中期报告-模板"):
         return "课程模板", "是", "必须保留", "高", "原始模板，只读保留"
     if low.startswith("docs/") or rel.name in {"README.md", "小组复现说明.md"}:

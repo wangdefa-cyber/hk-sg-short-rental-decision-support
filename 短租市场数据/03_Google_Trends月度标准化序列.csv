@@ -1,0 +1,428 @@
+﻿city_key,city_name,keyword_group,keyword,year_month,month,source_file,query_region,export_scale,interest_index,observations,date,z_score,relative_to_first,mom_change_pct
+global,全球,airbnb,Airbnb,2021-11,11,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,55.0,1,2021-11-01,-2.2235841570068375,100.0,
+global,全球,airbnb,Airbnb,2021-12,12,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,54.0,1,2021-12-01,-2.3199868816531897,98.18181818181819,-1.8181818181818188
+global,全球,airbnb,Airbnb,2022-01,1,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,73.0,1,2022-01-01,-0.4883351133725043,132.72727272727275,35.18518518518518
+global,全球,airbnb,Airbnb,2022-02,2,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,79.0,1,2022-02-01,0.09008123450560687,143.63636363636363,8.219178082191792
+global,全球,airbnb,Airbnb,2022-03,3,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,80.0,1,2022-03-01,0.18648395915195873,145.45454545454547,1.2658227848101333
+global,全球,airbnb,Airbnb,2022-04,4,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,83.0,1,2022-04-01,0.4756921330910143,150.9090909090909,3.750000000000009
+global,全球,airbnb,Airbnb,2022-05,5,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,85.0,1,2022-05-01,0.668497582383718,154.54545454545453,2.4096385542168752
+global,全球,airbnb,Airbnb,2022-06,6,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,89.0,1,2022-06-01,1.0541084809691255,161.8181818181818,4.705882352941182
+global,全球,airbnb,Airbnb,2022-07,7,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,98.0,1,2022-07-01,1.9217330027862922,178.1818181818182,10.1123595505618
+global,全球,airbnb,Airbnb,2022-08,8,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,88.0,1,2022-08-01,0.9577057563227735,160.0,-10.204081632653061
+global,全球,airbnb,Airbnb,2022-09,9,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,71.0,1,2022-09-01,-0.681140562665208,129.0909090909091,-19.318181818181824
+global,全球,airbnb,Airbnb,2022-10,10,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,67.0,1,2022-10-01,-1.0667514612506155,121.81818181818183,-5.633802816901412
+global,全球,airbnb,Airbnb,2022-11,11,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,62.0,1,2022-11-01,-1.5487650844823748,112.72727272727272,-7.462686567164178
+global,全球,airbnb,Airbnb,2022-12,12,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,61.0,1,2022-12-01,-1.6451678091287265,110.9090909090909,-1.6129032258064502
+global,全球,airbnb,Airbnb,2023-01,1,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,86.0,1,2023-01-01,0.7649003070300698,156.36363636363637,40.98360655737705
+global,全球,airbnb,Airbnb,2023-02,2,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,82.0,1,2023-02-01,0.37928940844466247,149.0909090909091,-4.651162790697672
+global,全球,airbnb,Airbnb,2023-03,3,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,75.0,1,2023-03-01,-0.2955296640798006,136.36363636363635,-8.536585365853655
+global,全球,airbnb,Airbnb,2023-04,4,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,81.0,1,2023-04-01,0.28288668379831056,147.27272727272725,8.000000000000007
+global,全球,airbnb,Airbnb,2023-05,5,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,81.0,1,2023-05-01,0.28288668379831056,147.27272727272725,0.0
+global,全球,airbnb,Airbnb,2023-06,6,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,88.0,1,2023-06-01,0.9577057563227735,160.0,8.64197530864197
+global,全球,airbnb,Airbnb,2023-07,7,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,96.0,1,2023-07-01,1.7289275534935884,174.54545454545453,9.090909090909083
+global,全球,airbnb,Airbnb,2023-08,8,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,86.0,1,2023-08-01,0.7649003070300698,156.36363636363637,-10.416666666666663
+global,全球,airbnb,Airbnb,2023-09,9,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,72.0,1,2023-09-01,-0.5847378380188561,130.9090909090909,-16.279069767441857
+global,全球,airbnb,Airbnb,2023-10,10,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,69.0,1,2023-10-01,-0.8739460119579117,125.45454545454547,-4.1666666666666625
+global,全球,airbnb,Airbnb,2023-11,11,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,68.0,1,2023-11-01,-0.9703487366042636,123.63636363636363,-1.449275362318836
+global,全球,airbnb,Airbnb,2023-12,12,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,61.0,1,2023-12-01,-1.6451678091287265,110.9090909090909,-10.29411764705882
+global,全球,airbnb,Airbnb,2024-01,1,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2024-01-01,0.5720948577373661,152.72727272727275,37.704918032786885
+global,全球,airbnb,Airbnb,2024-02,2,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2024-02-01,0.5720948577373661,152.72727272727275,0.0
+global,全球,airbnb,Airbnb,2024-03,3,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2024-03-01,0.5720948577373661,152.72727272727275,0.0
+global,全球,airbnb,Airbnb,2024-04,4,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,82.0,1,2024-04-01,0.37928940844466247,149.0909090909091,-2.3809523809523836
+global,全球,airbnb,Airbnb,2024-05,5,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,88.0,1,2024-05-01,0.9577057563227735,160.0,7.317073170731714
+global,全球,airbnb,Airbnb,2024-06,6,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,90.0,1,2024-06-01,1.1505112056154774,163.63636363636365,2.2727272727272707
+global,全球,airbnb,Airbnb,2024-07,7,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,100.0,1,2024-07-01,2.114538452078996,181.8181818181818,11.111111111111116
+global,全球,airbnb,Airbnb,2024-08,8,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,88.0,1,2024-08-01,0.9577057563227735,160.0,-12.0
+global,全球,airbnb,Airbnb,2024-09,9,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,73.0,1,2024-09-01,-0.4883351133725043,132.72727272727275,-17.04545454545454
+global,全球,airbnb,Airbnb,2024-10,10,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,69.0,1,2024-10-01,-0.8739460119579117,125.45454545454547,-5.47945205479452
+global,全球,airbnb,Airbnb,2024-11,11,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,64.0,1,2024-11-01,-1.355959635189671,116.36363636363636,-7.246376811594201
+global,全球,airbnb,Airbnb,2024-12,12,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,68.0,1,2024-12-01,-0.9703487366042636,123.63636363636363,6.25
+global,全球,airbnb,Airbnb,2025-01,1,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,83.0,1,2025-01-01,0.4756921330910143,150.9090909090909,22.058823529411775
+global,全球,airbnb,Airbnb,2025-02,2,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,77.0,1,2025-02-01,-0.10272421478709685,140.0,-7.2289156626506035
+global,全球,airbnb,Airbnb,2025-03,3,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,75.0,1,2025-03-01,-0.2955296640798006,136.36363636363635,-2.5974025974025983
+global,全球,airbnb,Airbnb,2025-04,4,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,77.0,1,2025-04-01,-0.10272421478709685,140.0,2.6666666666666616
+global,全球,airbnb,Airbnb,2025-05,5,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,80.0,1,2025-05-01,0.18648395915195873,145.45454545454547,3.8961038961038863
+global,全球,airbnb,Airbnb,2025-06,6,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,85.0,1,2025-06-01,0.668497582383718,154.54545454545453,6.25
+global,全球,airbnb,Airbnb,2025-07,7,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,92.0,1,2025-07-01,1.343316654908181,167.27272727272725,8.23529411764705
+global,全球,airbnb,Airbnb,2025-08,8,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,93.0,1,2025-08-01,1.4397193795545329,169.0909090909091,1.0869565217391353
+global,全球,airbnb,Airbnb,2025-09,9,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,79.0,1,2025-09-01,0.09008123450560687,143.63636363636363,-15.053763440860212
+global,全球,airbnb,Airbnb,2025-10,10,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,73.0,1,2025-10-01,-0.4883351133725043,132.72727272727275,-7.594936708860756
+global,全球,airbnb,Airbnb,2025-11,11,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,69.0,1,2025-11-01,-0.8739460119579117,125.45454545454547,-5.47945205479452
+global,全球,airbnb,Airbnb,2025-12,12,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,71.0,1,2025-12-01,-0.681140562665208,129.0909090909091,2.898550724637672
+global,全球,airbnb,Airbnb,2026-01,1,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2026-01-01,0.5720948577373661,152.72727272727275,18.309859154929576
+global,全球,airbnb,Airbnb,2026-02,2,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,78.0,1,2026-02-01,-0.00632149014074499,141.8181818181818,-7.14285714285714
+global,全球,airbnb,Airbnb,2026-03,3,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,81.0,1,2026-03-01,0.28288668379831056,147.27272727272725,3.8461538461538547
+global,全球,airbnb,Airbnb,2026-04,4,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,82.0,1,2026-04-01,0.37928940844466247,149.0909090909091,1.2345679012345734
+global,全球,airbnb,Airbnb,2026-05,5,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,82.0,1,2026-05-01,0.37928940844466247,149.0909090909091,0.0
+global,全球,airbnb,Airbnb,2026-06,6,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,85.0,1,2026-06-01,0.668497582383718,154.54545454545453,3.658536585365857
+global,全球,airbnb,Airbnb,2026-07,7,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,86.0,1,2026-07-01,0.7649003070300698,156.36363636363637,1.17647058823529
+global,全球,airbnb,Airbnb,2026-08,8,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,77.0,1,2026-08-01,-0.10272421478709685,140.0,-10.465116279069765
+global,全球,airbnb,Airbnb,2026-09,9,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,67.0,1,2026-09-01,-1.0667514612506155,121.81818181818183,-12.987012987012992
+global,全球,airbnb,Airbnb,2026-10,10,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,63.0,1,2026-10-01,-1.452362359836023,114.54545454545455,-5.970149253731338
+global,全球,airbnb,Airbnb,2026-11,11,airbnb_global.csv,Worldwide,Google Trends independent 0-100 export,59.0,1,2026-11-01,-1.8379732584214303,107.27272727272728,-6.349206349206349
+hong-kong,香港,airbnb,Airbnb Hong Kong,2021-11,11,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,10.0,1,2021-11-01,-0.9082289676526208,100.0,
+hong-kong,香港,airbnb,Airbnb Hong Kong,2021-12,12,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,7.0,1,2021-12-01,-1.0377737073879518,70.0,-30.000000000000004
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-01,1,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,9.0,1,2022-01-01,-0.9514105475643978,90.0,28.57142857142858
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-02,2,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,9.0,1,2022-02-01,-0.9514105475643978,90.0,0.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-03,3,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,10.0,1,2022-03-01,-0.9082289676526208,100.0,11.111111111111116
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-04,4,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,12.0,1,2022-04-01,-0.8218658078290668,120.0,19.999999999999996
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-05,5,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,12.0,1,2022-05-01,-0.8218658078290668,120.0,0.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-06,6,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2022-06-01,-0.6923210680937358,150.0,25.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-07,7,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2022-07-01,-0.6923210680937358,150.0,0.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-08,8,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2022-08-01,-0.7355026480055129,140.0,-6.666666666666665
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-09,9,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2022-09-01,-0.6059579082701819,170.0,21.42857142857142
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-10,10,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2022-10-01,-0.6491394881819589,160.0,-5.882352941176472
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-11,11,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2022-11-01,-0.6923210680937358,150.0,-6.25
+hong-kong,香港,airbnb,Airbnb Hong Kong,2022-12,12,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2022-12-01,-0.6491394881819589,160.0,6.666666666666665
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-01,1,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2023-01-01,-0.476413168534851,200.0,25.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-02,2,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2023-02-01,-0.30368684888774305,240.0,19.999999999999996
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-03,3,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2023-03-01,-0.21732368906418906,260.0,8.333333333333325
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-04,4,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2023-04-01,-0.30368684888774305,240.0,-7.692307692307687
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-05,5,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2023-05-01,-0.34686842879952,229.99999999999997,-4.1666666666666625
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-06,6,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2023-06-01,-0.30368684888774305,240.0,4.347826086956519
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-07,7,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2023-07-01,-0.34686842879952,229.99999999999997,-4.1666666666666625
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-08,8,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2023-08-01,-0.433231588623074,210.0,-8.695652173913048
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-09,9,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2023-09-01,-0.390050008711297,220.00000000000003,4.761904761904767
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-10,10,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2023-10-01,-0.433231588623074,210.0,-4.545454545454541
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-11,11,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2023-11-01,-0.390050008711297,220.00000000000003,4.761904761904767
+hong-kong,香港,airbnb,Airbnb Hong Kong,2023-12,12,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2023-12-01,-0.6059579082701819,170.0,-22.72727272727273
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-01,1,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,25.0,1,2024-01-01,-0.26050526897596604,250.0,47.058823529411775
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-02,2,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2024-02-01,-0.433231588623074,210.0,-16.000000000000004
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-03,3,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2024-03-01,-0.30368684888774305,240.0,14.28571428571428
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-04,4,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,19.0,1,2024-04-01,-0.519594748446628,190.0,-20.833333333333336
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-05,5,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2024-05-01,-0.476413168534851,200.0,5.263157894736836
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-06,6,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2024-06-01,-0.476413168534851,200.0,0.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-07,7,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2024-07-01,-0.476413168534851,200.0,0.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-08,8,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2024-08-01,-0.433231588623074,210.0,5.000000000000004
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-09,9,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2024-09-01,-0.433231588623074,210.0,0.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-10,10,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2024-10-01,-0.476413168534851,200.0,-4.761904761904767
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-11,11,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2024-11-01,-0.30368684888774305,240.0,19.999999999999996
+hong-kong,香港,airbnb,Airbnb Hong Kong,2024-12,12,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,19.0,1,2024-12-01,-0.519594748446628,190.0,-20.833333333333336
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-01,1,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2025-01-01,-0.21732368906418906,260.0,36.8421052631579
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-02,2,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2025-02-01,-0.476413168534851,200.0,-23.076923076923073
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-03,3,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2025-03-01,-0.34686842879952,229.99999999999997,14.999999999999991
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-04,4,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2025-04-01,-0.476413168534851,200.0,-13.043478260869568
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-05,5,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2025-05-01,-0.433231588623074,210.0,5.000000000000004
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-06,6,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2025-06-01,-0.21732368906418906,260.0,23.809523809523814
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-07,7,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2025-07-01,0.4304000096124657,409.99999999999994,57.692307692307686
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-08,8,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,100.0,1,2025-08-01,2.978113224407308,1000.0,143.90243902439025
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-09,9,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,87.0,1,2025-09-01,2.416752685554207,869.9999999999999,-13.0
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-10,10,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,74.0,1,2025-10-01,1.8553921467011063,740.0,-14.942528735632187
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-11,11,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,89.0,1,2025-11-01,2.503115845377761,890.0,20.270270270270263
+hong-kong,香港,airbnb,Airbnb Hong Kong,2025-12,12,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,80.0,1,2025-12-01,2.1144816261717683,800.0,-10.1123595505618
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-01,1,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,69.0,1,2026-01-01,1.6394842471422213,690.0,-13.749999999999996
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-02,2,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,63.0,1,2026-02-01,1.3803947676715593,630.0,-8.695652173913048
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-03,3,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,72.0,1,2026-03-01,1.7690289868775524,720.0,14.28571428571428
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-04,4,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,70.0,1,2026-04-01,1.6826658270539985,700.0,-2.777777777777779
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-05,5,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,74.0,1,2026-05-01,1.8553921467011063,740.0,5.714285714285716
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-06,6,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,67.0,1,2026-06-01,1.5531210873186674,670.0,-9.459459459459463
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-07,7,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,56.0,1,2026-07-01,1.0781237082891204,560.0,-16.417910447761198
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-08,8,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2026-08-01,0.21449211005358076,360.0,-35.71428571428571
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-09,9,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2026-09-01,0.17131053014180378,350.0,-2.777777777777779
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-10,10,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2026-10-01,-0.30368684888774305,240.0,-31.428571428571427
+hong-kong,香港,airbnb,Airbnb Hong Kong,2026-11,11,hk_airbnb.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2026-11-01,-0.390050008711297,220.00000000000003,-8.333333333333337
+hong-kong,香港,accommodation,Hong Kong hotel,2021-11,11,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,27.0,1,2021-11-01,-0.7400489715092875,100.0,
+hong-kong,香港,accommodation,Hong Kong hotel,2021-12,12,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2021-12-01,-0.8990031520095219,85.18518518518519,-14.814814814814813
+hong-kong,香港,accommodation,Hong Kong hotel,2022-01,1,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2022-01-01,-1.1771729678849319,59.25925925925925,-30.434782608695656
+hong-kong,香港,accommodation,Hong Kong hotel,2022-02,2,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,13.0,1,2022-02-01,-1.2963886032601075,48.148148148148145,-18.75
+hong-kong,香港,accommodation,Hong Kong hotel,2022-03,3,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2022-03-01,-1.0182187873846975,74.07407407407408,53.846153846153854
+hong-kong,香港,accommodation,Hong Kong hotel,2022-04,4,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2022-04-01,-1.0182187873846975,74.07407407407408,0.0
+hong-kong,香港,accommodation,Hong Kong hotel,2022-05,5,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,25.0,1,2022-05-01,-0.8195260617594047,92.5925925925926,25.0
+hong-kong,香港,accommodation,Hong Kong hotel,2022-06,6,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,32.0,1,2022-06-01,-0.5413562458839947,118.5185185185185,28.000000000000004
+hong-kong,香港,accommodation,Hong Kong hotel,2022-07,7,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,30.0,1,2022-07-01,-0.6208333361341118,111.11111111111111,-6.25
+hong-kong,香港,accommodation,Hong Kong hotel,2022-08,8,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,30.0,1,2022-08-01,-0.6208333361341118,111.11111111111111,0.0
+hong-kong,香港,accommodation,Hong Kong hotel,2022-09,9,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2022-09-01,-0.7797875166343461,96.29629629629629,-13.33333333333333
+hong-kong,香港,accommodation,Hong Kong hotel,2022-10,10,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,19.0,1,2022-10-01,-1.057957332509756,70.37037037037037,-26.923076923076927
+hong-kong,香港,accommodation,Hong Kong hotel,2022-11,11,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,19.0,1,2022-11-01,-1.057957332509756,70.37037037037037,0.0
+hong-kong,香港,accommodation,Hong Kong hotel,2022-12,12,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,19.0,1,2022-12-01,-1.057957332509756,70.37037037037037,0.0
+hong-kong,香港,accommodation,Hong Kong hotel,2023-01,1,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2023-01-01,-0.8592646068844633,88.88888888888889,26.315789473684205
+hong-kong,香港,accommodation,Hong Kong hotel,2023-02,2,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,30.0,1,2023-02-01,-0.6208333361341118,111.11111111111111,25.0
+hong-kong,香港,accommodation,Hong Kong hotel,2023-03,3,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,31.0,1,2023-03-01,-0.5810947910090533,114.81481481481481,3.3333333333333437
+hong-kong,香港,accommodation,Hong Kong hotel,2023-04,4,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,33.0,1,2023-04-01,-0.5016177007589361,122.22222222222223,6.451612903225801
+hong-kong,香港,accommodation,Hong Kong hotel,2023-05,5,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,31.0,1,2023-05-01,-0.5810947910090533,114.81481481481481,-6.060606060606055
+hong-kong,香港,accommodation,Hong Kong hotel,2023-06,6,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,32.0,1,2023-06-01,-0.5413562458839947,118.5185185185185,3.2258064516129004
+hong-kong,香港,accommodation,Hong Kong hotel,2023-07,7,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,31.0,1,2023-07-01,-0.5810947910090533,114.81481481481481,-3.125
+hong-kong,香港,accommodation,Hong Kong hotel,2023-08,8,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,31.0,1,2023-08-01,-0.5810947910090533,114.81481481481481,0.0
+hong-kong,香港,accommodation,Hong Kong hotel,2023-09,9,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,34.0,1,2023-09-01,-0.46187915563387755,125.92592592592592,9.677419354838701
+hong-kong,香港,accommodation,Hong Kong hotel,2023-10,10,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2023-10-01,-0.422140610508819,129.62962962962962,2.941176470588225
+hong-kong,香港,accommodation,Hong Kong hotel,2023-11,11,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,38.0,1,2023-11-01,-0.3029249751336433,140.74074074074073,8.571428571428562
+hong-kong,香港,accommodation,Hong Kong hotel,2023-12,12,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2023-12-01,-0.422140610508819,129.62962962962962,-7.8947368421052655
+hong-kong,香港,accommodation,Hong Kong hotel,2024-01,1,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,38.0,1,2024-01-01,-0.3029249751336433,140.74074074074073,8.571428571428562
+hong-kong,香港,accommodation,Hong Kong hotel,2024-02,2,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,34.0,1,2024-02-01,-0.46187915563387755,125.92592592592592,-10.526315789473683
+hong-kong,香港,accommodation,Hong Kong hotel,2024-03,3,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,39.0,1,2024-03-01,-0.2631864300085847,144.44444444444443,14.705882352941169
+hong-kong,香港,accommodation,Hong Kong hotel,2024-04,4,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2024-04-01,-0.422140610508819,129.62962962962962,-10.256410256410254
+hong-kong,香港,accommodation,Hong Kong hotel,2024-05,5,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2024-05-01,-0.422140610508819,129.62962962962962,0.0
+hong-kong,香港,accommodation,Hong Kong hotel,2024-06,6,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,39.0,1,2024-06-01,-0.2631864300085847,144.44444444444443,11.428571428571432
+hong-kong,香港,accommodation,Hong Kong hotel,2024-07,7,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,34.0,1,2024-07-01,-0.46187915563387755,125.92592592592592,-12.82051282051282
+hong-kong,香港,accommodation,Hong Kong hotel,2024-08,8,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,37.0,1,2024-08-01,-0.34266352025870184,137.03703703703704,8.823529411764696
+hong-kong,香港,accommodation,Hong Kong hotel,2024-09,9,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,38.0,1,2024-09-01,-0.3029249751336433,140.74074074074073,2.7027027027026973
+hong-kong,香港,accommodation,Hong Kong hotel,2024-10,10,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2024-10-01,-0.1837093397584676,151.85185185185185,7.8947368421052655
+hong-kong,香港,accommodation,Hong Kong hotel,2024-11,11,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2024-11-01,-0.14397079463340903,155.55555555555557,2.4390243902439046
+hong-kong,香港,accommodation,Hong Kong hotel,2024-12,12,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2024-12-01,-0.3824020653837604,133.33333333333331,-14.28571428571429
+hong-kong,香港,accommodation,Hong Kong hotel,2025-01,1,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2025-01-01,-0.3824020653837604,133.33333333333331,0.0
+hong-kong,香港,accommodation,Hong Kong hotel,2025-02,2,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,37.0,1,2025-02-01,-0.34266352025870184,137.03703703703704,2.777777777777768
+hong-kong,香港,accommodation,Hong Kong hotel,2025-03,3,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,40.0,1,2025-03-01,-0.22344788488352615,148.14814814814815,8.108108108108114
+hong-kong,香港,accommodation,Hong Kong hotel,2025-04,4,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2025-04-01,-0.3824020653837604,133.33333333333331,-9.999999999999998
+hong-kong,香港,accommodation,Hong Kong hotel,2025-05,5,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2025-05-01,-0.3824020653837604,133.33333333333331,0.0
+hong-kong,香港,accommodation,Hong Kong hotel,2025-06,6,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2025-06-01,-0.14397079463340903,155.55555555555557,16.666666666666675
+hong-kong,香港,accommodation,Hong Kong hotel,2025-07,7,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,75.0,1,2025-07-01,1.1674011944935236,277.77777777777777,78.57142857142858
+hong-kong,香港,accommodation,Hong Kong hotel,2025-08,8,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,100.0,1,2025-08-01,2.160864822619988,370.3703703703704,33.33333333333333
+hong-kong,香港,accommodation,Hong Kong hotel,2025-09,9,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,95.0,1,2025-09-01,1.962172096994695,351.85185185185185,-5.000000000000004
+hong-kong,香港,accommodation,Hong Kong hotel,2025-10,10,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,80.0,1,2025-10-01,1.3660939201188165,296.2962962962963,-15.789473684210531
+hong-kong,香港,accommodation,Hong Kong hotel,2025-11,11,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,99.0,1,2025-11-01,2.1211262774949295,366.66666666666663,23.750000000000004
+hong-kong,香港,accommodation,Hong Kong hotel,2025-12,12,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,83.0,1,2025-12-01,1.4853095554939924,307.4074074074074,-16.161616161616166
+hong-kong,香港,accommodation,Hong Kong hotel,2026-01,1,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,82.0,1,2026-01-01,1.4455710103689337,303.7037037037037,-1.2048192771084376
+hong-kong,香港,accommodation,Hong Kong hotel,2026-02,2,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,75.0,1,2026-02-01,1.1674011944935236,277.77777777777777,-8.536585365853655
+hong-kong,香港,accommodation,Hong Kong hotel,2026-03,3,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,92.0,1,2026-03-01,1.8429564616195193,340.74074074074076,22.666666666666657
+hong-kong,香港,accommodation,Hong Kong hotel,2026-04,4,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,86.0,1,2026-04-01,1.604525190869168,318.51851851851853,-6.521739130434778
+hong-kong,香港,accommodation,Hong Kong hotel,2026-05,5,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,100.0,1,2026-05-01,2.160864822619988,370.3703703703704,16.279069767441868
+hong-kong,香港,accommodation,Hong Kong hotel,2026-06,6,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,96.0,1,2026-06-01,2.0019106421197534,355.55555555555554,-4.0000000000000036
+hong-kong,香港,accommodation,Hong Kong hotel,2026-07,7,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,87.0,1,2026-07-01,1.6442637359942265,322.22222222222223,-9.375
+hong-kong,香港,accommodation,Hong Kong hotel,2026-08,8,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,72.0,1,2026-08-01,1.048185559118348,266.66666666666663,-17.24137931034483
+hong-kong,香港,accommodation,Hong Kong hotel,2026-09,9,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,87.0,1,2026-09-01,1.6442637359942265,322.22222222222223,20.833333333333325
+hong-kong,香港,accommodation,Hong Kong hotel,2026-10,10,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,47.0,1,2026-10-01,0.05472193099188381,174.07407407407408,-45.97701149425287
+hong-kong,香港,accommodation,Hong Kong hotel,2026-11,11,hk_hotel.csv,Worldwide,Google Trends independent 0-100 export,48.0,1,2026-11-01,0.09446047611694239,177.77777777777777,2.127659574468077
+hong-kong,香港,tourism,Hong Kong travel,2021-11,11,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2021-11-01,-0.6129921756860862,100.0,
+hong-kong,香港,tourism,Hong Kong travel,2021-12,12,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,11.0,1,2021-12-01,-0.729238360298059,78.57142857142857,-21.42857142857143
+hong-kong,香港,tourism,Hong Kong travel,2022-01,1,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,12.0,1,2022-01-01,-0.690489632094068,85.71428571428571,9.090909090909083
+hong-kong,香港,tourism,Hong Kong travel,2022-02,2,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2022-02-01,-0.6129921756860862,100.0,16.666666666666675
+hong-kong,香港,tourism,Hong Kong travel,2022-03,3,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2022-03-01,-0.5742434474820952,107.14285714285714,7.14285714285714
+hong-kong,香港,tourism,Hong Kong travel,2022-04,4,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2022-04-01,-0.5742434474820952,107.14285714285714,0.0
+hong-kong,香港,tourism,Hong Kong travel,2022-05,5,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2022-05-01,-0.5742434474820952,107.14285714285714,0.0
+hong-kong,香港,tourism,Hong Kong travel,2022-06,6,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2022-06-01,-0.5742434474820952,107.14285714285714,0.0
+hong-kong,香港,tourism,Hong Kong travel,2022-07,7,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2022-07-01,-0.5742434474820952,107.14285714285714,0.0
+hong-kong,香港,tourism,Hong Kong travel,2022-08,8,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2022-08-01,-0.5354947192781043,114.28571428571428,6.666666666666665
+hong-kong,香港,tourism,Hong Kong travel,2022-09,9,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2022-09-01,-0.4967459910741133,121.42857142857142,6.25
+hong-kong,香港,tourism,Hong Kong travel,2022-10,10,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,18.0,1,2022-10-01,-0.45799726287012243,128.57142857142858,5.882352941176472
+hong-kong,香港,tourism,Hong Kong travel,2022-11,11,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2022-11-01,-0.4967459910741133,121.42857142857142,-5.555555555555558
+hong-kong,香港,tourism,Hong Kong travel,2022-12,12,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,18.0,1,2022-12-01,-0.45799726287012243,128.57142857142858,5.882352941176472
+hong-kong,香港,tourism,Hong Kong travel,2023-01,1,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2023-01-01,-0.3417510782581496,150.0,16.666666666666675
+hong-kong,香港,tourism,Hong Kong travel,2023-02,2,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2023-02-01,-0.38049980646214054,142.85714285714286,-4.761904761904767
+hong-kong,香港,tourism,Hong Kong travel,2023-03,3,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,18.0,1,2023-03-01,-0.45799726287012243,128.57142857142858,-9.999999999999998
+hong-kong,香港,tourism,Hong Kong travel,2023-04,4,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2023-04-01,-0.4967459910741133,121.42857142857142,-5.555555555555558
+hong-kong,香港,tourism,Hong Kong travel,2023-05,5,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2023-05-01,-0.5742434474820952,107.14285714285714,-11.764705882352944
+hong-kong,香港,tourism,Hong Kong travel,2023-06,6,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2023-06-01,-0.6129921756860862,100.0,-6.666666666666665
+hong-kong,香港,tourism,Hong Kong travel,2023-07,7,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2023-07-01,-0.5742434474820952,107.14285714285714,7.14285714285714
+hong-kong,香港,tourism,Hong Kong travel,2023-08,8,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2023-08-01,-0.6129921756860862,100.0,-6.666666666666665
+hong-kong,香港,tourism,Hong Kong travel,2023-09,9,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2023-09-01,-0.6129921756860862,100.0,0.0
+hong-kong,香港,tourism,Hong Kong travel,2023-10,10,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2023-10-01,-0.6129921756860862,100.0,0.0
+hong-kong,香港,tourism,Hong Kong travel,2023-11,11,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2023-11-01,-0.5354947192781043,114.28571428571428,14.28571428571428
+hong-kong,香港,tourism,Hong Kong travel,2023-12,12,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2023-12-01,-0.6129921756860862,100.0,-12.5
+hong-kong,香港,tourism,Hong Kong travel,2024-01,1,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2024-01-01,-0.5354947192781043,114.28571428571428,14.28571428571428
+hong-kong,香港,tourism,Hong Kong travel,2024-02,2,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2024-02-01,-0.5742434474820952,107.14285714285714,-6.25
+hong-kong,香港,tourism,Hong Kong travel,2024-03,3,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2024-03-01,-0.4967459910741133,121.42857142857142,13.33333333333333
+hong-kong,香港,tourism,Hong Kong travel,2024-04,4,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2024-04-01,-0.5354947192781043,114.28571428571428,-5.882352941176472
+hong-kong,香港,tourism,Hong Kong travel,2024-05,5,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2024-05-01,-0.5742434474820952,107.14285714285714,-6.25
+hong-kong,香港,tourism,Hong Kong travel,2024-06,6,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2024-06-01,-0.6129921756860862,100.0,-6.666666666666665
+hong-kong,香港,tourism,Hong Kong travel,2024-07,7,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2024-07-01,-0.5354947192781043,114.28571428571428,14.28571428571428
+hong-kong,香港,tourism,Hong Kong travel,2024-08,8,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2024-08-01,-0.5742434474820952,107.14285714285714,-6.25
+hong-kong,香港,tourism,Hong Kong travel,2024-09,9,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2024-09-01,-0.5742434474820952,107.14285714285714,0.0
+hong-kong,香港,tourism,Hong Kong travel,2024-10,10,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2024-10-01,-0.5742434474820952,107.14285714285714,0.0
+hong-kong,香港,tourism,Hong Kong travel,2024-11,11,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2024-11-01,-0.5354947192781043,114.28571428571428,6.666666666666665
+hong-kong,香港,tourism,Hong Kong travel,2024-12,12,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2024-12-01,-0.5354947192781043,114.28571428571428,0.0
+hong-kong,香港,tourism,Hong Kong travel,2025-01,1,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2025-01-01,-0.4967459910741133,121.42857142857142,6.25
+hong-kong,香港,tourism,Hong Kong travel,2025-02,2,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2025-02-01,-0.5354947192781043,114.28571428571428,-5.882352941176472
+hong-kong,香港,tourism,Hong Kong travel,2025-03,3,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2025-03-01,-0.4967459910741133,121.42857142857142,6.25
+hong-kong,香港,tourism,Hong Kong travel,2025-04,4,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2025-04-01,-0.5354947192781043,114.28571428571428,-5.882352941176472
+hong-kong,香港,tourism,Hong Kong travel,2025-05,5,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,17.0,1,2025-05-01,-0.4967459910741133,121.42857142857142,6.25
+hong-kong,香港,tourism,Hong Kong travel,2025-06,6,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2025-06-01,-0.38049980646214054,142.85714285714286,17.647058823529417
+hong-kong,香港,tourism,Hong Kong travel,2025-07,7,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2025-07-01,0.4719722140256601,300.0,110.00000000000001
+hong-kong,香港,tourism,Hong Kong travel,2025-08,8,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,77.0,1,2025-08-01,1.8281777011653428,550.0,83.33333333333333
+hong-kong,香港,tourism,Hong Kong travel,2025-09,9,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,74.0,1,2025-09-01,1.7119315165533702,528.5714285714286,-3.8961038961038974
+hong-kong,香港,tourism,Hong Kong travel,2025-10,10,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,70.0,1,2025-10-01,1.5569366037374064,500.0,-5.405405405405405
+hong-kong,香港,tourism,Hong Kong travel,2025-11,11,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,95.0,1,2025-11-01,2.5256548088371797,678.5714285714286,35.71428571428572
+hong-kong,香港,tourism,Hong Kong travel,2025-12,12,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,100.0,1,2025-12-01,2.7193984498571346,714.2857142857143,5.263157894736836
+hong-kong,香港,tourism,Hong Kong travel,2026-01,1,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,81.0,1,2026-01-01,1.9831726139813066,578.5714285714286,-18.999999999999993
+hong-kong,香港,tourism,Hong Kong travel,2026-02,2,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,71.0,1,2026-02-01,1.5956853319413973,507.1428571428571,-12.345679012345679
+hong-kong,香港,tourism,Hong Kong travel,2026-03,3,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,83.0,1,2026-03-01,2.0606700703892886,592.8571428571429,16.901408450704224
+hong-kong,香港,tourism,Hong Kong travel,2026-04,4,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,68.0,1,2026-04-01,1.4794391473294244,485.71428571428567,-18.07228915662651
+hong-kong,香港,tourism,Hong Kong travel,2026-05,5,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,86.0,1,2026-05-01,2.1769162550012613,614.2857142857143,26.470588235294112
+hong-kong,香港,tourism,Hong Kong travel,2026-06,6,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2026-06-01,2.0994187985932795,600.0,-2.3255813953488413
+hong-kong,香港,tourism,Hong Kong travel,2026-07,7,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,65.0,1,2026-07-01,1.3631929627174517,464.28571428571433,-22.619047619047617
+hong-kong,香港,tourism,Hong Kong travel,2026-08,8,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,44.0,1,2026-08-01,0.5494696704336419,314.2857142857143,-32.30769230769231
+hong-kong,香港,tourism,Hong Kong travel,2026-09,9,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,47.0,1,2026-09-01,0.6657158550456148,335.7142857142857,6.818181818181812
+hong-kong,香港,tourism,Hong Kong travel,2026-10,10,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2026-10-01,-0.3417510782581496,150.0,-55.319148936170215
+hong-kong,香港,tourism,Hong Kong travel,2026-11,11,hk_travel.csv,Worldwide,Google Trends independent 0-100 export,18.0,1,2026-11-01,-0.45799726287012243,128.57142857142858,-14.28571428571429
+singapore,新加坡,airbnb,Airbnb Singapore,2021-11,11,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,14.0,1,2021-11-01,-1.1664127044955321,100.0,
+singapore,新加坡,airbnb,Airbnb Singapore,2021-12,12,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,15.0,1,2021-12-01,-1.1165520352774332,107.14285714285714,7.14285714285714
+singapore,新加坡,airbnb,Airbnb Singapore,2022-01,1,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,16.0,1,2022-01-01,-1.066691366059334,114.28571428571428,6.666666666666665
+singapore,新加坡,airbnb,Airbnb Singapore,2022-02,2,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2022-02-01,-0.8672486891869374,142.85714285714286,25.0
+singapore,新加坡,airbnb,Airbnb Singapore,2022-03,3,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,28.0,1,2022-03-01,-0.46836333544214437,200.0,39.99999999999999
+singapore,新加坡,airbnb,Airbnb Singapore,2022-04,4,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2022-04-01,-0.11933865091545048,250.0,25.0
+singapore,新加坡,airbnb,Airbnb Singapore,2022-05,5,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,40.0,1,2022-05-01,0.12996469517504516,285.7142857142857,14.28571428571428
+singapore,新加坡,airbnb,Airbnb Singapore,2022-06,6,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,39.0,1,2022-06-01,0.08010402595694603,278.57142857142856,-2.500000000000002
+singapore,新加坡,airbnb,Airbnb Singapore,2022-07,7,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,40.0,1,2022-07-01,0.12996469517504516,285.7142857142857,2.564102564102555
+singapore,新加坡,airbnb,Airbnb Singapore,2022-08,8,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,34.0,1,2022-08-01,-0.1691993201335496,242.85714285714283,-15.000000000000002
+singapore,新加坡,airbnb,Airbnb Singapore,2022-09,9,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,40.0,1,2022-09-01,0.12996469517504516,285.7142857142857,17.647058823529417
+singapore,新加坡,airbnb,Airbnb Singapore,2022-10,10,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,34.0,1,2022-10-01,-0.1691993201335496,242.85714285714283,-15.000000000000002
+singapore,新加坡,airbnb,Airbnb Singapore,2022-11,11,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,32.0,1,2022-11-01,-0.2689206585697479,228.57142857142856,-5.882352941176472
+singapore,新加坡,airbnb,Airbnb Singapore,2022-12,12,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,30.0,1,2022-12-01,-0.36864199700594613,214.28571428571428,-6.25
+singapore,新加坡,airbnb,Airbnb Singapore,2023-01,1,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,34.0,1,2023-01-01,-0.1691993201335496,242.85714285714283,13.33333333333333
+singapore,新加坡,airbnb,Airbnb Singapore,2023-02,2,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2023-02-01,-0.11933865091545048,250.0,2.941176470588225
+singapore,新加坡,airbnb,Airbnb Singapore,2023-03,3,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2023-03-01,-0.06947798169735135,257.14285714285717,2.857142857142847
+singapore,新加坡,airbnb,Airbnb Singapore,2023-04,4,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2023-04-01,-0.11933865091545048,250.0,-2.777777777777779
+singapore,新加坡,airbnb,Airbnb Singapore,2023-05,5,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,33.0,1,2023-05-01,-0.21905998935164875,235.71428571428572,-5.714285714285716
+singapore,新加坡,airbnb,Airbnb Singapore,2023-06,6,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,38.0,1,2023-06-01,0.030243356738846903,271.42857142857144,15.15151515151516
+singapore,新加坡,airbnb,Airbnb Singapore,2023-07,7,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2023-07-01,-0.06947798169735135,257.14285714285717,-5.263157894736848
+singapore,新加坡,airbnb,Airbnb Singapore,2023-08,8,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,28.0,1,2023-08-01,-0.46836333544214437,200.0,-22.22222222222222
+singapore,新加坡,airbnb,Airbnb Singapore,2023-09,9,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,28.0,1,2023-09-01,-0.46836333544214437,200.0,0.0
+singapore,新加坡,airbnb,Airbnb Singapore,2023-10,10,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2023-10-01,-0.5680846738783426,185.71428571428572,-7.14285714285714
+singapore,新加坡,airbnb,Airbnb Singapore,2023-11,11,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2023-11-01,-0.5680846738783426,185.71428571428572,0.0
+singapore,新加坡,airbnb,Airbnb Singapore,2023-12,12,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2023-12-01,-0.667806012314541,171.42857142857142,-7.692307692307687
+singapore,新加坡,airbnb,Airbnb Singapore,2024-01,1,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,30.0,1,2024-01-01,-0.36864199700594613,214.28571428571428,25.0
+singapore,新加坡,airbnb,Airbnb Singapore,2024-02,2,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,29.0,1,2024-02-01,-0.41850266622404525,207.14285714285717,-3.3333333333333326
+singapore,新加坡,airbnb,Airbnb Singapore,2024-03,3,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,28.0,1,2024-03-01,-0.46836333544214437,200.0,-3.4482758620689613
+singapore,新加坡,airbnb,Airbnb Singapore,2024-04,4,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2024-04-01,-0.5680846738783426,185.71428571428572,-7.14285714285714
+singapore,新加坡,airbnb,Airbnb Singapore,2024-05,5,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,29.0,1,2024-05-01,-0.41850266622404525,207.14285714285717,11.538461538461542
+singapore,新加坡,airbnb,Airbnb Singapore,2024-06,6,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2024-06-01,-0.5680846738783426,185.71428571428572,-10.344827586206895
+singapore,新加坡,airbnb,Airbnb Singapore,2024-07,7,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2024-07-01,-0.5680846738783426,185.71428571428572,0.0
+singapore,新加坡,airbnb,Airbnb Singapore,2024-08,8,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,25.0,1,2024-08-01,-0.6179453430964418,178.57142857142858,-3.8461538461538436
+singapore,新加坡,airbnb,Airbnb Singapore,2024-09,9,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,25.0,1,2024-09-01,-0.6179453430964418,178.57142857142858,0.0
+singapore,新加坡,airbnb,Airbnb Singapore,2024-10,10,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2024-10-01,-0.8173880199688383,150.0,-16.000000000000004
+singapore,新加坡,airbnb,Airbnb Singapore,2024-11,11,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2024-11-01,-0.5680846738783426,185.71428571428572,23.809523809523814
+singapore,新加坡,airbnb,Airbnb Singapore,2024-12,12,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2024-12-01,-0.7675273507507392,157.14285714285714,-15.384615384615385
+singapore,新加坡,airbnb,Airbnb Singapore,2025-01,1,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2025-01-01,-0.5680846738783426,185.71428571428572,18.181818181818187
+singapore,新加坡,airbnb,Airbnb Singapore,2025-02,2,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2025-02-01,-0.667806012314541,171.42857142857142,-7.692307692307687
+singapore,新加坡,airbnb,Airbnb Singapore,2025-03,3,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2025-03-01,-0.5680846738783426,185.71428571428572,8.333333333333325
+singapore,新加坡,airbnb,Airbnb Singapore,2025-04,4,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2025-04-01,-0.71766668153264,164.28571428571428,-11.538461538461542
+singapore,新加坡,airbnb,Airbnb Singapore,2025-05,5,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2025-05-01,-0.5680846738783426,185.71428571428572,13.043478260869556
+singapore,新加坡,airbnb,Airbnb Singapore,2025-06,6,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,27.0,1,2025-06-01,-0.5182240046602435,192.85714285714286,3.8461538461538547
+singapore,新加坡,airbnb,Airbnb Singapore,2025-07,7,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,31.0,1,2025-07-01,-0.318781327787847,221.42857142857144,14.814814814814813
+singapore,新加坡,airbnb,Airbnb Singapore,2025-08,8,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,100.0,1,2025-08-01,3.121604848260993,714.2857142857143,222.5806451612903
+singapore,新加坡,airbnb,Airbnb Singapore,2025-09,9,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,95.0,1,2025-09-01,2.8723015021704974,678.5714285714286,-5.000000000000004
+singapore,新加坡,airbnb,Airbnb Singapore,2025-10,10,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,88.0,1,2025-10-01,2.5232768176438034,628.5714285714286,-7.36842105263158
+singapore,新加坡,airbnb,Airbnb Singapore,2025-11,11,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,85.0,1,2025-11-01,2.373694809989506,607.1428571428571,-3.409090909090906
+singapore,新加坡,airbnb,Airbnb Singapore,2025-12,12,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2025-12-01,2.3238341407714067,600.0,-1.17647058823529
+singapore,新加坡,airbnb,Airbnb Singapore,2026-01,1,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,67.0,1,2026-01-01,1.4762027640637216,478.57142857142856,-20.238095238095234
+singapore,新加坡,airbnb,Airbnb Singapore,2026-02,2,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,57.0,1,2026-02-01,0.9775960718827303,407.1428571428571,-14.925373134328357
+singapore,新加坡,airbnb,Airbnb Singapore,2026-03,3,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,63.0,1,2026-03-01,1.2767600871913252,450.0,10.526315789473696
+singapore,新加坡,airbnb,Airbnb Singapore,2026-04,4,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,62.0,1,2026-04-01,1.226899417973226,442.8571428571429,-1.5873015873015928
+singapore,新加坡,airbnb,Airbnb Singapore,2026-05,5,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,69.0,1,2026-05-01,1.57592410249992,492.8571428571429,11.290322580645151
+singapore,新加坡,airbnb,Airbnb Singapore,2026-06,6,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,66.0,1,2026-06-01,1.4263420948456225,471.42857142857144,-4.347826086956519
+singapore,新加坡,airbnb,Airbnb Singapore,2026-07,7,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,45.0,1,2026-07-01,0.3792680412655408,321.42857142857144,-31.818181818181824
+singapore,新加坡,airbnb,Airbnb Singapore,2026-08,8,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2026-08-01,-0.06947798169735135,257.14285714285717,-19.999999999999996
+singapore,新加坡,airbnb,Airbnb Singapore,2026-09,9,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,33.0,1,2026-09-01,-0.21905998935164875,235.71428571428572,-8.333333333333337
+singapore,新加坡,airbnb,Airbnb Singapore,2026-10,10,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2026-10-01,-0.8173880199688383,150.0,-36.36363636363637
+singapore,新加坡,airbnb,Airbnb Singapore,2026-11,11,sg_airbnb.csv,Worldwide,Google Trends independent 0-100 export,18.0,1,2026-11-01,-0.9669700276231357,128.57142857142858,-14.28571428571429
+singapore,新加坡,accommodation,Singapore hotel,2021-11,11,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,29.0,1,2021-11-01,-1.1560004527029613,100.0,
+singapore,新加坡,accommodation,Singapore hotel,2021-12,12,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,31.0,1,2021-12-01,-1.0458191595547102,106.89655172413792,6.896551724137923
+singapore,新加坡,accommodation,Singapore hotel,2022-01,1,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2022-01-01,-1.5416349787218397,75.86206896551724,-29.032258064516125
+singapore,新加坡,accommodation,Singapore hotel,2022-02,2,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,25.0,1,2022-02-01,-1.3763630389994632,86.20689655172413,13.636363636363647
+singapore,新加坡,accommodation,Singapore hotel,2022-03,3,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,30.0,1,2022-03-01,-1.1009098061288358,103.44827586206897,19.999999999999996
+singapore,新加坡,accommodation,Singapore hotel,2022-04,4,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2022-04-01,-0.7703659266840828,124.13793103448276,19.999999999999996
+singapore,新加坡,accommodation,Singapore hotel,2022-05,5,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2022-05-01,-0.4949126938134553,141.3793103448276,13.888888888888884
+singapore,新加坡,accommodation,Singapore hotel,2022-06,6,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,45.0,1,2022-06-01,-0.27455010751695336,155.17241379310346,9.756097560975618
+singapore,新加坡,accommodation,Singapore hotel,2022-07,7,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,47.0,1,2022-07-01,-0.1643688143687024,162.06896551724137,4.444444444444451
+singapore,新加坡,accommodation,Singapore hotel,2022-08,8,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,45.0,1,2022-08-01,-0.27455010751695336,155.17241379310346,-4.255319148936165
+singapore,新加坡,accommodation,Singapore hotel,2022-09,9,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,47.0,1,2022-09-01,-0.1643688143687024,162.06896551724137,4.444444444444451
+singapore,新加坡,accommodation,Singapore hotel,2022-10,10,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,46.0,1,2022-10-01,-0.2194594609428279,158.6206896551724,-2.127659574468088
+singapore,新加坡,accommodation,Singapore hotel,2022-11,11,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2022-11-01,-0.4398220472393298,144.82758620689654,-8.695652173913048
+singapore,新加坡,accommodation,Singapore hotel,2022-12,12,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,40.0,1,2022-12-01,-0.5500033403875808,137.93103448275863,-4.761904761904767
+singapore,新加坡,accommodation,Singapore hotel,2023-01,1,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,43.0,1,2023-01-01,-0.38473140066520434,148.27586206896552,7.499999999999996
+singapore,新加坡,accommodation,Singapore hotel,2023-02,2,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,46.0,1,2023-02-01,-0.2194594609428279,158.6206896551724,6.976744186046502
+singapore,新加坡,accommodation,Singapore hotel,2023-03,3,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2023-03-01,-0.4949126938134553,141.3793103448276,-10.869565217391308
+singapore,新加坡,accommodation,Singapore hotel,2023-04,4,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2023-04-01,-0.4949126938134553,141.3793103448276,0.0
+singapore,新加坡,accommodation,Singapore hotel,2023-05,5,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,43.0,1,2023-05-01,-0.38473140066520434,148.27586206896552,4.878048780487809
+singapore,新加坡,accommodation,Singapore hotel,2023-06,6,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,48.0,1,2023-06-01,-0.1092781677945769,165.51724137931035,11.627906976744185
+singapore,新加坡,accommodation,Singapore hotel,2023-07,7,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,49.0,1,2023-07-01,-0.05418752122045141,168.9655172413793,2.083333333333326
+singapore,新加坡,accommodation,Singapore hotel,2023-08,8,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2023-08-01,-0.4398220472393298,144.82758620689654,-14.28571428571429
+singapore,新加坡,accommodation,Singapore hotel,2023-09,9,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2023-09-01,-0.4398220472393298,144.82758620689654,0.0
+singapore,新加坡,accommodation,Singapore hotel,2023-10,10,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,39.0,1,2023-10-01,-0.6050939869617064,134.48275862068965,-7.14285714285714
+singapore,新加坡,accommodation,Singapore hotel,2023-11,11,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,39.0,1,2023-11-01,-0.6050939869617064,134.48275862068965,0.0
+singapore,新加坡,accommodation,Singapore hotel,2023-12,12,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,39.0,1,2023-12-01,-0.6050939869617064,134.48275862068965,0.0
+singapore,新加坡,accommodation,Singapore hotel,2024-01,1,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,43.0,1,2024-01-01,-0.38473140066520434,148.27586206896552,10.256410256410264
+singapore,新加坡,accommodation,Singapore hotel,2024-02,2,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2024-02-01,-0.4398220472393298,144.82758620689654,-2.3255813953488413
+singapore,新加坡,accommodation,Singapore hotel,2024-03,3,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,44.0,1,2024-03-01,-0.32964075409107885,151.72413793103448,4.761904761904767
+singapore,新加坡,accommodation,Singapore hotel,2024-04,4,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2024-04-01,-0.4949126938134553,141.3793103448276,-6.818181818181824
+singapore,新加坡,accommodation,Singapore hotel,2024-05,5,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2024-05-01,-0.4398220472393298,144.82758620689654,2.4390243902439046
+singapore,新加坡,accommodation,Singapore hotel,2024-06,6,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2024-06-01,-0.4398220472393298,144.82758620689654,0.0
+singapore,新加坡,accommodation,Singapore hotel,2024-07,7,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,43.0,1,2024-07-01,-0.38473140066520434,148.27586206896552,2.3809523809523725
+singapore,新加坡,accommodation,Singapore hotel,2024-08,8,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2024-08-01,-0.4949126938134553,141.3793103448276,-4.651162790697672
+singapore,新加坡,accommodation,Singapore hotel,2024-09,9,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2024-09-01,-0.4949126938134553,141.3793103448276,0.0
+singapore,新加坡,accommodation,Singapore hotel,2024-10,10,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2024-10-01,-0.4949126938134553,141.3793103448276,0.0
+singapore,新加坡,accommodation,Singapore hotel,2024-11,11,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,40.0,1,2024-11-01,-0.5500033403875808,137.93103448275863,-2.4390243902439046
+singapore,新加坡,accommodation,Singapore hotel,2024-12,12,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,40.0,1,2024-12-01,-0.5500033403875808,137.93103448275863,0.0
+singapore,新加坡,accommodation,Singapore hotel,2025-01,1,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2025-01-01,-0.4949126938134553,141.3793103448276,2.499999999999991
+singapore,新加坡,accommodation,Singapore hotel,2025-02,2,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,38.0,1,2025-02-01,-0.6601846335358318,131.0344827586207,-7.317073170731703
+singapore,新加坡,accommodation,Singapore hotel,2025-03,3,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,39.0,1,2025-03-01,-0.6050939869617064,134.48275862068965,2.6315789473684292
+singapore,新加坡,accommodation,Singapore hotel,2025-04,4,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,38.0,1,2025-04-01,-0.6601846335358318,131.0344827586207,-2.564102564102566
+singapore,新加坡,accommodation,Singapore hotel,2025-05,5,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2025-05-01,-0.4949126938134553,141.3793103448276,7.8947368421052655
+singapore,新加坡,accommodation,Singapore hotel,2025-06,6,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,41.0,1,2025-06-01,-0.4949126938134553,141.3793103448276,0.0
+singapore,新加坡,accommodation,Singapore hotel,2025-07,7,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,50.0,1,2025-07-01,0.0009031253536740792,172.41379310344826,21.95121951219512
+singapore,新加坡,accommodation,Singapore hotel,2025-08,8,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,100.0,1,2025-08-01,2.7554354540599486,344.8275862068965,100.0
+singapore,新加坡,accommodation,Singapore hotel,2025-09,9,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,94.0,1,2025-09-01,2.4248915746151956,324.13793103448273,-6.000000000000005
+singapore,新加坡,accommodation,Singapore hotel,2025-10,10,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,80.0,1,2025-10-01,1.6536225225774388,275.86206896551727,-14.893617021276595
+singapore,新加坡,accommodation,Singapore hotel,2025-11,11,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,91.0,1,2025-11-01,2.259619634892819,313.7931034482759,13.749999999999996
+singapore,新加坡,accommodation,Singapore hotel,2025-12,12,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,79.0,1,2025-12-01,1.5985318760033134,272.41379310344826,-13.186813186813184
+singapore,新加坡,accommodation,Singapore hotel,2026-01,1,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,81.0,1,2026-01-01,1.7087131691515642,279.3103448275862,2.5316455696202445
+singapore,新加坡,accommodation,Singapore hotel,2026-02,2,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,73.0,1,2026-02-01,1.2679879965585603,251.72413793103448,-9.876543209876543
+singapore,新加坡,accommodation,Singapore hotel,2026-03,3,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,75.0,1,2026-03-01,1.3781692897068114,258.62068965517244,2.7397260273972712
+singapore,新加坡,accommodation,Singapore hotel,2026-04,4,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,76.0,1,2026-04-01,1.4332599362809368,262.0689655172414,1.333333333333342
+singapore,新加坡,accommodation,Singapore hotel,2026-05,5,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,87.0,1,2026-05-01,2.0392570485963173,300.0,14.473684210526304
+singapore,新加坡,accommodation,Singapore hotel,2026-06,6,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,83.0,1,2026-06-01,1.8188944622998153,286.2068965517241,-4.597701149425292
+singapore,新加坡,accommodation,Singapore hotel,2026-07,7,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,77.0,1,2026-07-01,1.4883505828550623,265.51724137931035,-7.2289156626506035
+singapore,新加坡,accommodation,Singapore hotel,2026-08,8,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,67.0,1,2026-08-01,0.9374441171138074,231.0344827586207,-12.987012987012992
+singapore,新加坡,accommodation,Singapore hotel,2026-09,9,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,72.0,1,2026-09-01,1.2128973499844349,248.27586206896552,7.462686567164178
+singapore,新加坡,accommodation,Singapore hotel,2026-10,10,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,46.0,1,2026-10-01,-0.2194594609428279,158.6206896551724,-36.111111111111114
+singapore,新加坡,accommodation,Singapore hotel,2026-11,11,sg_hotel.csv,Worldwide,Google Trends independent 0-100 export,42.0,1,2026-11-01,-0.4398220472393298,144.82758620689654,-8.695652173913048
+singapore,新加坡,tourism,Singapore travel,2021-11,11,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,46.0,1,2021-11-01,0.2923246973633037,100.0,
+singapore,新加坡,tourism,Singapore travel,2021-12,12,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,38.0,1,2021-12-01,-0.054766427486555504,82.6086956521739,-17.391304347826086
+singapore,新加坡,tourism,Singapore travel,2022-01,1,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,36.0,1,2022-01-01,-0.14153920869902029,78.26086956521739,-5.263157894736848
+singapore,新加坡,tourism,Singapore travel,2022-02,2,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,44.0,1,2022-02-01,0.20555191615083887,95.65217391304348,22.222222222222232
+singapore,新加坡,tourism,Singapore travel,2022-03,3,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,56.0,1,2022-03-01,0.7261886034256276,121.73913043478262,27.27272727272727
+singapore,新加坡,tourism,Singapore travel,2022-04,4,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,54.0,1,2022-04-01,0.6394158222131628,117.3913043478261,-3.57142857142857
+singapore,新加坡,tourism,Singapore travel,2022-05,5,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,43.0,1,2022-05-01,0.16216552554460648,93.47826086956522,-20.370370370370374
+singapore,新加坡,tourism,Singapore travel,2022-06,6,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,39.0,1,2022-06-01,-0.01138003688032311,84.78260869565217,-9.302325581395355
+singapore,新加坡,tourism,Singapore travel,2022-07,7,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,35.0,1,2022-07-01,-0.18492559930525268,76.08695652173914,-10.256410256410254
+singapore,新加坡,tourism,Singapore travel,2022-08,8,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,34.0,1,2022-08-01,-0.22831198991148507,73.91304347826086,-2.857142857142858
+singapore,新加坡,tourism,Singapore travel,2022-09,9,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,31.0,1,2022-09-01,-0.3584711617301823,67.3913043478261,-8.823529411764708
+singapore,新加坡,tourism,Singapore travel,2022-10,10,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,31.0,1,2022-10-01,-0.3584711617301823,67.3913043478261,0.0
+singapore,新加坡,tourism,Singapore travel,2022-11,11,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,28.0,1,2022-11-01,-0.48863033354887947,60.86956521739131,-9.677419354838712
+singapore,新加坡,tourism,Singapore travel,2022-12,12,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,29.0,1,2022-12-01,-0.4452439429426471,63.04347826086957,3.571428571428581
+singapore,新加坡,tourism,Singapore travel,2023-01,1,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,30.0,1,2023-01-01,-0.4018575523364147,65.21739130434783,3.4482758620689724
+singapore,新加坡,tourism,Singapore travel,2023-02,2,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,29.0,1,2023-02-01,-0.4452439429426471,63.04347826086957,-3.3333333333333326
+singapore,新加坡,tourism,Singapore travel,2023-03,3,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,25.0,1,2023-03-01,-0.6187895053675766,54.347826086956516,-13.793103448275868
+singapore,新加坡,tourism,Singapore travel,2023-04,4,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2023-04-01,-0.662175895973809,52.17391304347826,-4.0000000000000036
+singapore,新加坡,tourism,Singapore travel,2023-05,5,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,25.0,1,2023-05-01,-0.6187895053675766,54.347826086956516,4.166666666666674
+singapore,新加坡,tourism,Singapore travel,2023-06,6,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2023-06-01,-0.662175895973809,52.17391304347826,-4.0000000000000036
+singapore,新加坡,tourism,Singapore travel,2023-07,7,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2023-07-01,-0.662175895973809,52.17391304347826,0.0
+singapore,新加坡,tourism,Singapore travel,2023-08,8,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2023-08-01,-0.7055622865800414,50.0,-4.1666666666666625
+singapore,新加坡,tourism,Singapore travel,2023-09,9,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2023-09-01,-0.7489486771862738,47.82608695652174,-4.347826086956519
+singapore,新加坡,tourism,Singapore travel,2023-10,10,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2023-10-01,-0.7055622865800414,50.0,4.545454545454541
+singapore,新加坡,tourism,Singapore travel,2023-11,11,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2023-11-01,-0.7055622865800414,50.0,0.0
+singapore,新加坡,tourism,Singapore travel,2023-12,12,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2023-12-01,-0.7055622865800414,50.0,0.0
+singapore,新加坡,tourism,Singapore travel,2024-01,1,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2024-01-01,-0.7055622865800414,50.0,0.0
+singapore,新加坡,tourism,Singapore travel,2024-02,2,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2024-02-01,-0.7489486771862738,47.82608695652174,-4.347826086956519
+singapore,新加坡,tourism,Singapore travel,2024-03,3,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2024-03-01,-0.7055622865800414,50.0,4.545454545454541
+singapore,新加坡,tourism,Singapore travel,2024-04,4,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2024-04-01,-0.7489486771862738,47.82608695652174,-4.347826086956519
+singapore,新加坡,tourism,Singapore travel,2024-05,5,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2024-05-01,-0.7055622865800414,50.0,4.545454545454541
+singapore,新加坡,tourism,Singapore travel,2024-06,6,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2024-06-01,-0.7923350677925062,45.65217391304348,-8.695652173913048
+singapore,新加坡,tourism,Singapore travel,2024-07,7,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2024-07-01,-0.8357214583987387,43.47826086956522,-4.761904761904767
+singapore,新加坡,tourism,Singapore travel,2024-08,8,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2024-08-01,-0.7489486771862738,47.82608695652174,10.000000000000009
+singapore,新加坡,tourism,Singapore travel,2024-09,9,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,20.0,1,2024-09-01,-0.8357214583987387,43.47826086956522,-9.090909090909093
+singapore,新加坡,tourism,Singapore travel,2024-10,10,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2024-10-01,-0.7489486771862738,47.82608695652174,10.000000000000009
+singapore,新加坡,tourism,Singapore travel,2024-11,11,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2024-11-01,-0.7489486771862738,47.82608695652174,0.0
+singapore,新加坡,tourism,Singapore travel,2024-12,12,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2024-12-01,-0.7489486771862738,47.82608695652174,0.0
+singapore,新加坡,tourism,Singapore travel,2025-01,1,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,21.0,1,2025-01-01,-0.7923350677925062,45.65217391304348,-4.545454545454541
+singapore,新加坡,tourism,Singapore travel,2025-02,2,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2025-02-01,-0.7489486771862738,47.82608695652174,4.761904761904767
+singapore,新加坡,tourism,Singapore travel,2025-03,3,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2025-03-01,-0.7489486771862738,47.82608695652174,0.0
+singapore,新加坡,tourism,Singapore travel,2025-04,4,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,22.0,1,2025-04-01,-0.7489486771862738,47.82608695652174,0.0
+singapore,新加坡,tourism,Singapore travel,2025-05,5,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,23.0,1,2025-05-01,-0.7055622865800414,50.0,4.545454545454541
+singapore,新加坡,tourism,Singapore travel,2025-06,6,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2025-06-01,-0.5754031147613442,56.52173913043478,13.043478260869556
+singapore,新加坡,tourism,Singapore travel,2025-07,7,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,30.0,1,2025-07-01,-0.4018575523364147,65.21739130434783,15.384615384615374
+singapore,新加坡,tourism,Singapore travel,2025-08,8,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2025-08-01,1.9410075404001348,182.6086956521739,179.99999999999997
+singapore,新加坡,tourism,Singapore travel,2025-09,9,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2025-09-01,1.9410075404001348,182.6086956521739,0.0
+singapore,新加坡,tourism,Singapore travel,2025-10,10,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,85.0,1,2025-10-01,1.9843939310063672,184.7826086956522,1.1904761904761862
+singapore,新加坡,tourism,Singapore travel,2025-11,11,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,95.0,1,2025-11-01,2.418257837068691,206.52173913043475,11.764705882352944
+singapore,新加坡,tourism,Singapore travel,2025-12,12,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,100.0,1,2025-12-01,2.635189790099853,217.39130434782606,5.263157894736836
+singapore,新加坡,tourism,Singapore travel,2026-01,1,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,86.0,1,2026-01-01,2.0277803216125996,186.95652173913044,-14.000000000000002
+singapore,新加坡,tourism,Singapore travel,2026-02,2,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,79.0,1,2026-02-01,1.7240755873689728,171.73913043478262,-8.139534883720934
+singapore,新加坡,tourism,Singapore travel,2026-03,3,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,84.0,1,2026-03-01,1.9410075404001348,182.6086956521739,6.329113924050622
+singapore,新加坡,tourism,Singapore travel,2026-04,4,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,69.0,1,2026-04-01,1.2902116813066487,150.0,-17.85714285714286
+singapore,新加坡,tourism,Singapore travel,2026-05,5,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,77.0,1,2026-05-01,1.637302806156508,167.3913043478261,11.594202898550732
+singapore,新加坡,tourism,Singapore travel,2026-06,6,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,75.0,1,2026-06-01,1.5505300249440432,163.04347826086956,-2.5974025974025983
+singapore,新加坡,tourism,Singapore travel,2026-07,7,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,61.0,1,2026-07-01,0.9431205564567896,132.6086956521739,-18.666666666666664
+singapore,新加坡,tourism,Singapore travel,2026-08,8,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,48.0,1,2026-08-01,0.3790974785757685,104.34782608695652,-21.311475409836067
+singapore,新加坡,tourism,Singapore travel,2026-09,9,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,51.0,1,2026-09-01,0.5092566503944657,110.86956521739131,6.25
+singapore,新加坡,tourism,Singapore travel,2026-10,10,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,26.0,1,2026-10-01,-0.5754031147613442,56.52173913043478,-49.01960784313726
+singapore,新加坡,tourism,Singapore travel,2026-11,11,sg_travel.csv,Worldwide,Google Trends independent 0-100 export,24.0,1,2026-11-01,-0.662175895973809,52.17391304347826,-7.692307692307687
