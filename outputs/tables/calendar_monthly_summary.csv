@@ -1,0 +1,781 @@
+﻿city_key,neighbourhood,year_month,active_listings,listing_days,available_days,available_rate
+hong-kong,Central & Western,2026-09,1137,6822,3184,0.466725
+hong-kong,Central & Western,2026-10,1137,35247,19314,0.547962
+hong-kong,Central & Western,2026-11,1137,34110,20435,0.599091
+hong-kong,Central & Western,2026-12,1137,35247,22968,0.65163
+hong-kong,Central & Western,2027-01,1137,35247,23458,0.665532
+hong-kong,Central & Western,2027-02,1137,31836,21891,0.687618
+hong-kong,Central & Western,2027-03,1137,35247,24142,0.684938
+hong-kong,Central & Western,2027-04,1137,34110,22702,0.665553
+hong-kong,Central & Western,2027-05,1137,35247,23873,0.677306
+hong-kong,Central & Western,2027-06,1137,34110,23074,0.676459
+hong-kong,Central & Western,2027-07,1137,35247,22914,0.650098
+hong-kong,Central & Western,2027-08,1137,35247,22977,0.651885
+hong-kong,Central & Western,2027-09,1137,27288,17812,0.652741
+hong-kong,Eastern,2026-09,281,1686,1007,0.597272
+hong-kong,Eastern,2026-10,281,8711,6014,0.690391
+hong-kong,Eastern,2026-11,281,8430,5963,0.707355
+hong-kong,Eastern,2026-12,281,8711,6248,0.717254
+hong-kong,Eastern,2027-01,281,8711,6301,0.723338
+hong-kong,Eastern,2027-02,281,7868,5836,0.741739
+hong-kong,Eastern,2027-03,281,8711,6344,0.728275
+hong-kong,Eastern,2027-04,281,8430,5625,0.66726
+hong-kong,Eastern,2027-05,281,8711,5891,0.676271
+hong-kong,Eastern,2027-06,281,8430,5637,0.668683
+hong-kong,Eastern,2027-07,281,8711,5456,0.626335
+hong-kong,Eastern,2027-08,281,8711,5463,0.627138
+hong-kong,Eastern,2027-09,281,6744,4252,0.630486
+hong-kong,Islands,2026-09,293,1758,595,0.338453
+hong-kong,Islands,2026-10,293,9083,4276,0.47077
+hong-kong,Islands,2026-11,293,8790,4608,0.524232
+hong-kong,Islands,2026-12,293,9083,4800,0.52846
+hong-kong,Islands,2027-01,293,9083,4500,0.495431
+hong-kong,Islands,2027-02,293,8204,4360,0.531448
+hong-kong,Islands,2027-03,293,9083,4679,0.515138
+hong-kong,Islands,2027-04,293,8790,3919,0.445848
+hong-kong,Islands,2027-05,293,9083,4194,0.461742
+hong-kong,Islands,2027-06,293,8790,4040,0.459613
+hong-kong,Islands,2027-07,293,9083,3762,0.41418
+hong-kong,Islands,2027-08,293,9083,3843,0.423098
+hong-kong,Islands,2027-09,293,7032,3000,0.426621
+hong-kong,Kowloon City,2026-09,251,1506,674,0.447543
+hong-kong,Kowloon City,2026-10,251,7781,4073,0.523455
+hong-kong,Kowloon City,2026-11,251,7530,4193,0.556839
+hong-kong,Kowloon City,2026-12,251,7781,4629,0.594911
+hong-kong,Kowloon City,2027-01,251,7781,4900,0.629739
+hong-kong,Kowloon City,2027-02,251,7028,4378,0.622937
+hong-kong,Kowloon City,2027-03,251,7781,4781,0.614445
+hong-kong,Kowloon City,2027-04,251,7530,4429,0.588181
+hong-kong,Kowloon City,2027-05,251,7781,4618,0.593497
+hong-kong,Kowloon City,2027-06,251,7530,4347,0.577291
+hong-kong,Kowloon City,2027-07,251,7781,4201,0.539905
+hong-kong,Kowloon City,2027-08,251,7781,4212,0.541319
+hong-kong,Kowloon City,2027-09,251,6024,3261,0.541335
+hong-kong,Kwai Tsing,2026-09,10,60,23,0.383333
+hong-kong,Kwai Tsing,2026-10,10,310,179,0.577419
+hong-kong,Kwai Tsing,2026-11,10,300,180,0.6
+hong-kong,Kwai Tsing,2026-12,10,310,189,0.609677
+hong-kong,Kwai Tsing,2027-01,10,310,236,0.76129
+hong-kong,Kwai Tsing,2027-02,10,280,214,0.764286
+hong-kong,Kwai Tsing,2027-03,10,310,248,0.8
+hong-kong,Kwai Tsing,2027-04,10,300,240,0.8
+hong-kong,Kwai Tsing,2027-05,10,310,248,0.8
+hong-kong,Kwai Tsing,2027-06,10,300,213,0.71
+hong-kong,Kwai Tsing,2027-07,10,310,155,0.5
+hong-kong,Kwai Tsing,2027-08,10,310,155,0.5
+hong-kong,Kwai Tsing,2027-09,10,240,120,0.5
+hong-kong,Kwun Tong,2026-09,21,126,50,0.396825
+hong-kong,Kwun Tong,2026-10,21,651,372,0.571429
+hong-kong,Kwun Tong,2026-11,21,630,409,0.649206
+hong-kong,Kwun Tong,2026-12,21,651,486,0.746544
+hong-kong,Kwun Tong,2027-01,21,651,398,0.611367
+hong-kong,Kwun Tong,2027-02,21,588,315,0.535714
+hong-kong,Kwun Tong,2027-03,21,651,358,0.549923
+hong-kong,Kwun Tong,2027-04,21,630,360,0.571429
+hong-kong,Kwun Tong,2027-05,21,651,372,0.571429
+hong-kong,Kwun Tong,2027-06,21,630,324,0.514286
+hong-kong,Kwun Tong,2027-07,21,651,248,0.380952
+hong-kong,Kwun Tong,2027-08,21,651,249,0.382488
+hong-kong,Kwun Tong,2027-09,21,504,216,0.428571
+hong-kong,North,2026-09,24,144,57,0.395833
+hong-kong,North,2026-10,24,744,498,0.669355
+hong-kong,North,2026-11,24,720,573,0.795833
+hong-kong,North,2026-12,24,744,644,0.865591
+hong-kong,North,2027-01,24,744,599,0.805108
+hong-kong,North,2027-02,24,672,547,0.813988
+hong-kong,North,2027-03,24,744,596,0.801075
+hong-kong,North,2027-04,24,720,510,0.708333
+hong-kong,North,2027-05,24,744,527,0.708333
+hong-kong,North,2027-06,24,720,465,0.645833
+hong-kong,North,2027-07,24,744,372,0.5
+hong-kong,North,2027-08,24,744,372,0.5
+hong-kong,North,2027-09,24,576,288,0.5
+hong-kong,Sai Kung,2026-09,103,618,242,0.391586
+hong-kong,Sai Kung,2026-10,103,3193,1754,0.549327
+hong-kong,Sai Kung,2026-11,103,3090,1904,0.616181
+hong-kong,Sai Kung,2026-12,103,3193,2080,0.651425
+hong-kong,Sai Kung,2027-01,103,3193,2188,0.685249
+hong-kong,Sai Kung,2027-02,103,2884,2073,0.718793
+hong-kong,Sai Kung,2027-03,103,3193,2262,0.708425
+hong-kong,Sai Kung,2027-04,103,3090,2020,0.653722
+hong-kong,Sai Kung,2027-05,103,3193,2077,0.650485
+hong-kong,Sai Kung,2027-06,103,3090,2030,0.656958
+hong-kong,Sai Kung,2027-07,103,3193,1986,0.621986
+hong-kong,Sai Kung,2027-08,103,3193,1968,0.616348
+hong-kong,Sai Kung,2027-09,103,2472,1559,0.630663
+hong-kong,Sha Tin,2026-09,44,264,82,0.310606
+hong-kong,Sha Tin,2026-10,44,1364,720,0.527859
+hong-kong,Sha Tin,2026-11,44,1320,785,0.594697
+hong-kong,Sha Tin,2026-12,44,1364,894,0.655425
+hong-kong,Sha Tin,2027-01,44,1364,820,0.601173
+hong-kong,Sha Tin,2027-02,44,1232,764,0.62013
+hong-kong,Sha Tin,2027-03,44,1364,861,0.631232
+hong-kong,Sha Tin,2027-04,44,1320,720,0.545455
+hong-kong,Sha Tin,2027-05,44,1364,770,0.564516
+hong-kong,Sha Tin,2027-06,44,1320,723,0.547727
+hong-kong,Sha Tin,2027-07,44,1364,651,0.477273
+hong-kong,Sha Tin,2027-08,44,1364,651,0.477273
+hong-kong,Sha Tin,2027-09,44,1056,528,0.5
+hong-kong,Sham Shui Po,2026-09,176,1056,591,0.559659
+hong-kong,Sham Shui Po,2026-10,176,5456,3438,0.630132
+hong-kong,Sham Shui Po,2026-11,176,5280,3557,0.673674
+hong-kong,Sham Shui Po,2026-12,176,5456,4033,0.739186
+hong-kong,Sham Shui Po,2027-01,176,5456,4018,0.736437
+hong-kong,Sham Shui Po,2027-02,176,4928,3649,0.740463
+hong-kong,Sham Shui Po,2027-03,176,5456,3926,0.719575
+hong-kong,Sham Shui Po,2027-04,176,5280,3620,0.685606
+hong-kong,Sham Shui Po,2027-05,176,5456,3762,0.689516
+hong-kong,Sham Shui Po,2027-06,176,5280,3469,0.657008
+hong-kong,Sham Shui Po,2027-07,176,5456,3287,0.602456
+hong-kong,Sham Shui Po,2027-08,176,5456,3349,0.61382
+hong-kong,Sham Shui Po,2027-09,176,4224,2616,0.619318
+hong-kong,Southern,2026-09,130,780,560,0.717949
+hong-kong,Southern,2026-10,130,4030,3405,0.844913
+hong-kong,Southern,2026-11,130,3900,3385,0.867949
+hong-kong,Southern,2026-12,130,4030,3584,0.88933
+hong-kong,Southern,2027-01,130,4030,3599,0.893052
+hong-kong,Southern,2027-02,130,3640,3249,0.892582
+hong-kong,Southern,2027-03,130,4030,3594,0.891811
+hong-kong,Southern,2027-04,130,3900,3430,0.879487
+hong-kong,Southern,2027-05,130,4030,3536,0.877419
+hong-kong,Southern,2027-06,130,3900,3401,0.872051
+hong-kong,Southern,2027-07,130,4030,3410,0.846154
+hong-kong,Southern,2027-08,130,4030,3411,0.846402
+hong-kong,Southern,2027-09,130,3120,2640,0.846154
+hong-kong,Tai Po,2026-09,33,198,79,0.39899
+hong-kong,Tai Po,2026-10,33,1023,621,0.607038
+hong-kong,Tai Po,2026-11,33,990,592,0.59798
+hong-kong,Tai Po,2026-12,33,1023,704,0.688172
+hong-kong,Tai Po,2027-01,33,1023,842,0.823069
+hong-kong,Tai Po,2027-02,33,924,827,0.895022
+hong-kong,Tai Po,2027-03,33,1023,880,0.860215
+hong-kong,Tai Po,2027-04,33,990,696,0.70303
+hong-kong,Tai Po,2027-05,33,1023,766,0.748778
+hong-kong,Tai Po,2027-06,33,990,705,0.712121
+hong-kong,Tai Po,2027-07,33,1023,622,0.608016
+hong-kong,Tai Po,2027-08,33,1023,651,0.636364
+hong-kong,Tai Po,2027-09,33,792,499,0.630051
+hong-kong,Tsuen Wan,2026-09,14,84,26,0.309524
+hong-kong,Tsuen Wan,2026-10,14,434,225,0.518433
+hong-kong,Tsuen Wan,2026-11,14,420,226,0.538095
+hong-kong,Tsuen Wan,2026-12,14,434,217,0.5
+hong-kong,Tsuen Wan,2027-01,14,434,192,0.442396
+hong-kong,Tsuen Wan,2027-02,14,392,218,0.556122
+hong-kong,Tsuen Wan,2027-03,14,434,269,0.619816
+hong-kong,Tsuen Wan,2027-04,14,420,240,0.571429
+hong-kong,Tsuen Wan,2027-05,14,434,256,0.589862
+hong-kong,Tsuen Wan,2027-06,14,420,270,0.642857
+hong-kong,Tsuen Wan,2027-07,14,434,279,0.642857
+hong-kong,Tsuen Wan,2027-08,14,434,279,0.642857
+hong-kong,Tsuen Wan,2027-09,14,336,216,0.642857
+hong-kong,Tuen Mun,2026-09,19,114,60,0.526316
+hong-kong,Tuen Mun,2026-10,19,589,389,0.660441
+hong-kong,Tuen Mun,2026-11,19,570,419,0.735088
+hong-kong,Tuen Mun,2026-12,19,589,467,0.792869
+hong-kong,Tuen Mun,2027-01,19,589,435,0.73854
+hong-kong,Tuen Mun,2027-02,19,532,412,0.774436
+hong-kong,Tuen Mun,2027-03,19,589,488,0.828523
+hong-kong,Tuen Mun,2027-04,19,570,450,0.789474
+hong-kong,Tuen Mun,2027-05,19,589,465,0.789474
+hong-kong,Tuen Mun,2027-06,19,570,432,0.757895
+hong-kong,Tuen Mun,2027-07,19,589,403,0.684211
+hong-kong,Tuen Mun,2027-08,19,589,403,0.684211
+hong-kong,Tuen Mun,2027-09,19,456,312,0.684211
+hong-kong,Wan Chai,2026-09,1408,8448,4139,0.489938
+hong-kong,Wan Chai,2026-10,1408,43648,26425,0.605411
+hong-kong,Wan Chai,2026-11,1408,42240,27934,0.661316
+hong-kong,Wan Chai,2026-12,1408,43648,30349,0.695312
+hong-kong,Wan Chai,2027-01,1408,43648,31378,0.718887
+hong-kong,Wan Chai,2027-02,1408,39424,29234,0.741528
+hong-kong,Wan Chai,2027-03,1408,43648,32069,0.734719
+hong-kong,Wan Chai,2027-04,1408,42240,28770,0.681108
+hong-kong,Wan Chai,2027-05,1408,43648,29932,0.685759
+hong-kong,Wan Chai,2027-06,1408,42240,28800,0.681818
+hong-kong,Wan Chai,2027-07,1408,43648,27400,0.627749
+hong-kong,Wan Chai,2027-08,1408,43648,26396,0.604747
+hong-kong,Wan Chai,2027-09,1408,33792,20058,0.593572
+hong-kong,Wong Tai Sin,2026-09,12,72,44,0.611111
+hong-kong,Wong Tai Sin,2026-10,12,372,210,0.564516
+hong-kong,Wong Tai Sin,2026-11,12,360,258,0.716667
+hong-kong,Wong Tai Sin,2026-12,12,372,313,0.841398
+hong-kong,Wong Tai Sin,2027-01,12,372,321,0.862903
+hong-kong,Wong Tai Sin,2027-02,12,336,281,0.83631
+hong-kong,Wong Tai Sin,2027-03,12,372,319,0.857527
+hong-kong,Wong Tai Sin,2027-04,12,360,269,0.747222
+hong-kong,Wong Tai Sin,2027-05,12,372,274,0.736559
+hong-kong,Wong Tai Sin,2027-06,12,360,244,0.677778
+hong-kong,Wong Tai Sin,2027-07,12,372,217,0.583333
+hong-kong,Wong Tai Sin,2027-08,12,372,212,0.569892
+hong-kong,Wong Tai Sin,2027-09,12,288,151,0.524306
+hong-kong,Yau Tsim Mong,2026-09,2618,15708,7834,0.498727
+hong-kong,Yau Tsim Mong,2026-10,2618,81158,43921,0.541179
+hong-kong,Yau Tsim Mong,2026-11,2618,78540,46588,0.593175
+hong-kong,Yau Tsim Mong,2026-12,2618,81158,52946,0.652382
+hong-kong,Yau Tsim Mong,2027-01,2618,81158,52877,0.651532
+hong-kong,Yau Tsim Mong,2027-02,2618,73304,48623,0.663306
+hong-kong,Yau Tsim Mong,2027-03,2618,81158,51671,0.636672
+hong-kong,Yau Tsim Mong,2027-04,2618,78540,49588,0.631373
+hong-kong,Yau Tsim Mong,2027-05,2618,81158,52621,0.648377
+hong-kong,Yau Tsim Mong,2027-06,2618,78540,50181,0.638923
+hong-kong,Yau Tsim Mong,2027-07,2618,81158,45343,0.5587
+hong-kong,Yau Tsim Mong,2027-08,2618,81158,44894,0.553168
+hong-kong,Yau Tsim Mong,2027-09,2618,62832,35262,0.561211
+hong-kong,Yuen Long,2026-09,40,240,122,0.508333
+hong-kong,Yuen Long,2026-10,40,1240,883,0.712097
+hong-kong,Yuen Long,2026-11,40,1200,956,0.796667
+hong-kong,Yuen Long,2026-12,40,1240,986,0.795161
+hong-kong,Yuen Long,2027-01,40,1240,929,0.749194
+hong-kong,Yuen Long,2027-02,40,1120,840,0.75
+hong-kong,Yuen Long,2027-03,40,1240,906,0.730645
+hong-kong,Yuen Long,2027-04,40,1200,810,0.675
+hong-kong,Yuen Long,2027-05,40,1240,868,0.7
+hong-kong,Yuen Long,2027-06,40,1200,738,0.615
+hong-kong,Yuen Long,2027-07,40,1240,589,0.475
+hong-kong,Yuen Long,2027-08,40,1240,594,0.479032
+hong-kong,Yuen Long,2027-09,40,960,480,0.5
+singapore,Ang Mo Kio,2026-09,16,80,52,0.65
+singapore,Ang Mo Kio,2026-10,16,496,341,0.6875
+singapore,Ang Mo Kio,2026-11,16,480,330,0.6875
+singapore,Ang Mo Kio,2026-12,16,496,370,0.745968
+singapore,Ang Mo Kio,2027-01,16,496,355,0.715726
+singapore,Ang Mo Kio,2027-02,16,448,336,0.75
+singapore,Ang Mo Kio,2027-03,16,496,372,0.75
+singapore,Ang Mo Kio,2027-04,16,480,360,0.75
+singapore,Ang Mo Kio,2027-05,16,496,372,0.75
+singapore,Ang Mo Kio,2027-06,16,480,344,0.716667
+singapore,Ang Mo Kio,2027-07,16,496,310,0.625
+singapore,Ang Mo Kio,2027-08,16,496,310,0.625
+singapore,Ang Mo Kio,2027-09,16,400,250,0.625
+singapore,Bedok,2026-09,134,670,280,0.41791
+singapore,Bedok,2026-10,134,4154,2217,0.533702
+singapore,Bedok,2026-11,134,4020,2390,0.594527
+singapore,Bedok,2026-12,134,4154,2733,0.65792
+singapore,Bedok,2027-01,134,4154,2943,0.708474
+singapore,Bedok,2027-02,134,3752,2847,0.758795
+singapore,Bedok,2027-03,134,4154,3210,0.772749
+singapore,Bedok,2027-04,134,4020,3043,0.756965
+singapore,Bedok,2027-05,134,4154,3164,0.761675
+singapore,Bedok,2027-06,134,4020,3033,0.754478
+singapore,Bedok,2027-07,134,4154,3048,0.733751
+singapore,Bedok,2027-08,134,4154,3141,0.756139
+singapore,Bedok,2027-09,134,3350,2613,0.78
+singapore,Bishan,2026-09,16,80,45,0.5625
+singapore,Bishan,2026-10,16,496,341,0.6875
+singapore,Bishan,2026-11,16,480,331,0.689583
+singapore,Bishan,2026-12,16,496,365,0.735887
+singapore,Bishan,2027-01,16,496,339,0.683468
+singapore,Bishan,2027-02,16,448,280,0.625
+singapore,Bishan,2027-03,16,496,310,0.625
+singapore,Bishan,2027-04,16,480,300,0.625
+singapore,Bishan,2027-05,16,496,339,0.683468
+singapore,Bishan,2027-06,16,480,290,0.604167
+singapore,Bishan,2027-07,16,496,186,0.375
+singapore,Bishan,2027-08,16,496,186,0.375
+singapore,Bishan,2027-09,16,400,150,0.375
+singapore,Bukit Batok,2026-09,18,90,56,0.622222
+singapore,Bukit Batok,2026-10,18,558,459,0.822581
+singapore,Bukit Batok,2026-11,18,540,483,0.894444
+singapore,Bukit Batok,2026-12,18,558,520,0.9319
+singapore,Bukit Batok,2027-01,18,558,496,0.888889
+singapore,Bukit Batok,2027-02,18,504,448,0.888889
+singapore,Bukit Batok,2027-03,18,558,496,0.888889
+singapore,Bukit Batok,2027-04,18,540,480,0.888889
+singapore,Bukit Batok,2027-05,18,558,496,0.888889
+singapore,Bukit Batok,2027-06,18,540,448,0.82963
+singapore,Bukit Batok,2027-07,18,558,372,0.666667
+singapore,Bukit Batok,2027-08,18,558,372,0.666667
+singapore,Bukit Batok,2027-09,18,450,300,0.666667
+singapore,Bukit Merah,2026-09,177,886,453,0.511287
+singapore,Bukit Merah,2026-10,177,5487,4052,0.738473
+singapore,Bukit Merah,2026-11,177,5310,4380,0.824859
+singapore,Bukit Merah,2026-12,177,5487,4572,0.833242
+singapore,Bukit Merah,2027-01,177,5487,4774,0.870056
+singapore,Bukit Merah,2027-02,177,4956,4289,0.865416
+singapore,Bukit Merah,2027-03,177,5487,4770,0.869328
+singapore,Bukit Merah,2027-04,177,5310,4555,0.857815
+singapore,Bukit Merah,2027-05,177,5487,4712,0.858757
+singapore,Bukit Merah,2027-06,177,5310,4448,0.837665
+singapore,Bukit Merah,2027-07,177,5487,3999,0.728814
+singapore,Bukit Merah,2027-08,177,5487,3987,0.726627
+singapore,Bukit Merah,2027-09,177,4424,3073,0.69462
+singapore,Bukit Panjang,2026-09,14,70,38,0.542857
+singapore,Bukit Panjang,2026-10,14,434,366,0.843318
+singapore,Bukit Panjang,2026-11,14,420,360,0.857143
+singapore,Bukit Panjang,2026-12,14,434,379,0.873272
+singapore,Bukit Panjang,2027-01,14,434,341,0.785714
+singapore,Bukit Panjang,2027-02,14,392,308,0.785714
+singapore,Bukit Panjang,2027-03,14,434,341,0.785714
+singapore,Bukit Panjang,2027-04,14,420,330,0.785714
+singapore,Bukit Panjang,2027-05,14,434,341,0.785714
+singapore,Bukit Panjang,2027-06,14,420,306,0.728571
+singapore,Bukit Panjang,2027-07,14,434,248,0.571429
+singapore,Bukit Panjang,2027-08,14,434,248,0.571429
+singapore,Bukit Panjang,2027-09,14,350,200,0.571429
+singapore,Bukit Timah,2026-09,38,192,125,0.651042
+singapore,Bukit Timah,2026-10,38,1178,868,0.736842
+singapore,Bukit Timah,2026-11,38,1140,885,0.776316
+singapore,Bukit Timah,2026-12,38,1178,956,0.811545
+singapore,Bukit Timah,2027-01,38,1178,899,0.763158
+singapore,Bukit Timah,2027-02,38,1064,812,0.763158
+singapore,Bukit Timah,2027-03,38,1178,885,0.751273
+singapore,Bukit Timah,2027-04,38,1140,870,0.763158
+singapore,Bukit Timah,2027-05,38,1178,899,0.763158
+singapore,Bukit Timah,2027-06,38,1140,846,0.742105
+singapore,Bukit Timah,2027-07,38,1178,806,0.684211
+singapore,Bukit Timah,2027-08,38,1178,806,0.684211
+singapore,Bukit Timah,2027-09,38,948,649,0.684599
+singapore,Central Water Catchment,2026-09,3,15,12,0.8
+singapore,Central Water Catchment,2026-10,3,93,93,1.0
+singapore,Central Water Catchment,2026-11,3,90,90,1.0
+singapore,Central Water Catchment,2026-12,3,93,93,1.0
+singapore,Central Water Catchment,2027-01,3,93,93,1.0
+singapore,Central Water Catchment,2027-02,3,84,84,1.0
+singapore,Central Water Catchment,2027-03,3,93,93,1.0
+singapore,Central Water Catchment,2027-04,3,90,90,1.0
+singapore,Central Water Catchment,2027-05,3,93,93,1.0
+singapore,Central Water Catchment,2027-06,3,90,82,0.911111
+singapore,Central Water Catchment,2027-07,3,93,62,0.666667
+singapore,Central Water Catchment,2027-08,3,93,62,0.666667
+singapore,Central Water Catchment,2027-09,3,75,50,0.666667
+singapore,Changi,2026-09,2,10,3,0.3
+singapore,Changi,2026-10,2,62,13,0.209677
+singapore,Changi,2026-11,2,60,17,0.283333
+singapore,Changi,2026-12,2,62,20,0.322581
+singapore,Changi,2027-01,2,62,31,0.5
+singapore,Changi,2027-02,2,56,28,0.5
+singapore,Changi,2027-03,2,62,31,0.5
+singapore,Changi,2027-04,2,60,30,0.5
+singapore,Changi,2027-05,2,62,31,0.5
+singapore,Changi,2027-06,2,60,30,0.5
+singapore,Changi,2027-07,2,62,31,0.5
+singapore,Changi,2027-08,2,62,31,0.5
+singapore,Changi,2027-09,2,50,25,0.5
+singapore,Choa Chu Kang,2026-09,18,90,46,0.511111
+singapore,Choa Chu Kang,2026-10,18,558,434,0.777778
+singapore,Choa Chu Kang,2026-11,18,540,480,0.888889
+singapore,Choa Chu Kang,2026-12,18,558,475,0.851254
+singapore,Choa Chu Kang,2027-01,18,558,403,0.722222
+singapore,Choa Chu Kang,2027-02,18,504,364,0.722222
+singapore,Choa Chu Kang,2027-03,18,558,398,0.713262
+singapore,Choa Chu Kang,2027-04,18,540,360,0.666667
+singapore,Choa Chu Kang,2027-05,18,558,372,0.666667
+singapore,Choa Chu Kang,2027-06,18,540,328,0.607407
+singapore,Choa Chu Kang,2027-07,18,558,248,0.444444
+singapore,Choa Chu Kang,2027-08,18,558,248,0.444444
+singapore,Choa Chu Kang,2027-09,18,450,200,0.444444
+singapore,Clementi,2026-09,65,325,154,0.473846
+singapore,Clementi,2026-10,65,2015,1352,0.670968
+singapore,Clementi,2026-11,65,1950,1495,0.766667
+singapore,Clementi,2026-12,65,2015,1587,0.787593
+singapore,Clementi,2027-01,65,2015,1567,0.777667
+singapore,Clementi,2027-02,65,1820,1428,0.784615
+singapore,Clementi,2027-03,65,2015,1605,0.796526
+singapore,Clementi,2027-04,65,1950,1500,0.769231
+singapore,Clementi,2027-05,65,2015,1653,0.820347
+singapore,Clementi,2027-06,65,1950,1526,0.782564
+singapore,Clementi,2027-07,65,2015,1538,0.763275
+singapore,Clementi,2027-08,65,2015,1612,0.8
+singapore,Clementi,2027-09,65,1625,1275,0.784615
+singapore,Downtown Core,2026-09,178,896,490,0.546875
+singapore,Downtown Core,2026-10,178,5518,4127,0.747916
+singapore,Downtown Core,2026-11,178,5340,4394,0.822846
+singapore,Downtown Core,2026-12,178,5518,4399,0.797209
+singapore,Downtown Core,2027-01,178,5518,4580,0.830011
+singapore,Downtown Core,2027-02,178,4984,4239,0.850522
+singapore,Downtown Core,2027-03,178,5518,4625,0.838166
+singapore,Downtown Core,2027-04,178,5340,4343,0.813296
+singapore,Downtown Core,2027-05,178,5518,4340,0.786517
+singapore,Downtown Core,2027-06,178,5340,4009,0.750749
+singapore,Downtown Core,2027-07,178,5518,3798,0.688293
+singapore,Downtown Core,2027-08,178,5518,3828,0.69373
+singapore,Downtown Core,2027-09,178,4446,3057,0.687584
+singapore,Geylang,2026-09,178,905,441,0.487293
+singapore,Geylang,2026-10,178,5518,4523,0.819681
+singapore,Geylang,2026-11,178,5340,4588,0.859176
+singapore,Geylang,2026-12,178,5518,4592,0.832186
+singapore,Geylang,2027-01,178,5518,4692,0.850308
+singapore,Geylang,2027-02,178,4984,4270,0.856742
+singapore,Geylang,2027-03,178,5518,4681,0.848315
+singapore,Geylang,2027-04,178,5340,4558,0.853558
+singapore,Geylang,2027-05,178,5518,4741,0.859188
+singapore,Geylang,2027-06,178,5340,4448,0.832959
+singapore,Geylang,2027-07,178,5518,4246,0.769482
+singapore,Geylang,2027-08,178,5518,4257,0.771475
+singapore,Geylang,2027-09,178,4446,3410,0.766982
+singapore,Hougang,2026-09,43,215,126,0.586047
+singapore,Hougang,2026-10,43,1333,843,0.632408
+singapore,Hougang,2026-11,43,1290,961,0.744961
+singapore,Hougang,2026-12,43,1333,1124,0.843211
+singapore,Hougang,2027-01,43,1333,1070,0.802701
+singapore,Hougang,2027-02,43,1204,926,0.769103
+singapore,Hougang,2027-03,43,1333,1085,0.813953
+singapore,Hougang,2027-04,43,1290,1050,0.813953
+singapore,Hougang,2027-05,43,1333,1085,0.813953
+singapore,Hougang,2027-06,43,1290,1002,0.776744
+singapore,Hougang,2027-07,43,1333,899,0.674419
+singapore,Hougang,2027-08,43,1333,893,0.669917
+singapore,Hougang,2027-09,43,1075,725,0.674419
+singapore,Jurong East,2026-09,29,145,101,0.696552
+singapore,Jurong East,2026-10,29,899,766,0.852058
+singapore,Jurong East,2026-11,29,870,750,0.862069
+singapore,Jurong East,2026-12,29,899,816,0.907675
+singapore,Jurong East,2027-01,29,899,806,0.896552
+singapore,Jurong East,2027-02,29,812,728,0.896552
+singapore,Jurong East,2027-03,29,899,806,0.896552
+singapore,Jurong East,2027-04,29,870,780,0.896552
+singapore,Jurong East,2027-05,29,899,806,0.896552
+singapore,Jurong East,2027-06,29,870,732,0.841379
+singapore,Jurong East,2027-07,29,899,637,0.708565
+singapore,Jurong East,2027-08,29,899,651,0.724138
+singapore,Jurong East,2027-09,29,725,495,0.682759
+singapore,Jurong West,2026-09,37,185,64,0.345946
+singapore,Jurong West,2026-10,37,1147,549,0.47864
+singapore,Jurong West,2026-11,37,1110,687,0.618919
+singapore,Jurong West,2026-12,37,1147,863,0.752398
+singapore,Jurong West,2027-01,37,1147,870,0.7585
+singapore,Jurong West,2027-02,37,1036,784,0.756757
+singapore,Jurong West,2027-03,37,1147,872,0.760244
+singapore,Jurong West,2027-04,37,1110,900,0.810811
+singapore,Jurong West,2027-05,37,1147,953,0.830863
+singapore,Jurong West,2027-06,37,1110,882,0.794595
+singapore,Jurong West,2027-07,37,1147,775,0.675676
+singapore,Jurong West,2027-08,37,1147,837,0.72973
+singapore,Jurong West,2027-09,37,925,675,0.72973
+singapore,Kallang,2026-09,269,1370,468,0.341606
+singapore,Kallang,2026-10,269,8339,5578,0.668905
+singapore,Kallang,2026-11,269,8070,6462,0.800743
+singapore,Kallang,2026-12,269,8339,6558,0.786425
+singapore,Kallang,2027-01,269,8339,6630,0.795059
+singapore,Kallang,2027-02,269,7532,5985,0.79461
+singapore,Kallang,2027-03,269,8339,6694,0.802734
+singapore,Kallang,2027-04,269,8070,6474,0.80223
+singapore,Kallang,2027-05,269,8339,6701,0.803574
+singapore,Kallang,2027-06,269,8070,6373,0.789715
+singapore,Kallang,2027-07,269,8339,6302,0.755726
+singapore,Kallang,2027-08,269,8339,6262,0.750929
+singapore,Kallang,2027-09,269,6705,5152,0.768382
+singapore,Marina South,2026-09,4,22,0,0.0
+singapore,Marina South,2026-10,4,124,36,0.290323
+singapore,Marina South,2026-11,4,120,53,0.441667
+singapore,Marina South,2026-12,4,124,81,0.653226
+singapore,Marina South,2027-01,4,124,101,0.814516
+singapore,Marina South,2027-02,4,112,97,0.866071
+singapore,Marina South,2027-03,4,124,119,0.959677
+singapore,Marina South,2027-04,4,120,117,0.975
+singapore,Marina South,2027-05,4,124,109,0.879032
+singapore,Marina South,2027-06,4,120,120,1.0
+singapore,Marina South,2027-07,4,124,0,0.0
+singapore,Marina South,2027-08,4,124,0,0.0
+singapore,Marina South,2027-09,4,98,0,0.0
+singapore,Marine Parade,2026-09,89,488,228,0.467213
+singapore,Marine Parade,2026-10,89,2759,1832,0.664009
+singapore,Marine Parade,2026-11,89,2670,1955,0.73221
+singapore,Marine Parade,2026-12,89,2759,1930,0.699529
+singapore,Marine Parade,2027-01,89,2759,2212,0.80174
+singapore,Marine Parade,2027-02,89,2492,2023,0.811798
+singapore,Marine Parade,2027-03,89,2759,2119,0.768032
+singapore,Marine Parade,2027-04,89,2670,1966,0.73633
+singapore,Marine Parade,2027-05,89,2759,2041,0.739761
+singapore,Marine Parade,2027-06,89,2670,1760,0.659176
+singapore,Marine Parade,2027-07,89,2759,1348,0.488583
+singapore,Marine Parade,2027-08,89,2759,1349,0.488945
+singapore,Marine Parade,2027-09,89,2185,1070,0.489703
+singapore,Museum,2026-09,22,110,48,0.436364
+singapore,Museum,2026-10,22,682,549,0.804985
+singapore,Museum,2026-11,22,660,588,0.890909
+singapore,Museum,2026-12,22,682,653,0.957478
+singapore,Museum,2027-01,22,682,639,0.93695
+singapore,Museum,2027-02,22,616,571,0.926948
+singapore,Museum,2027-03,22,682,636,0.932551
+singapore,Museum,2027-04,22,660,588,0.890909
+singapore,Museum,2027-05,22,682,620,0.909091
+singapore,Museum,2027-06,22,660,547,0.828788
+singapore,Museum,2027-07,22,682,486,0.71261
+singapore,Museum,2027-08,22,682,496,0.727273
+singapore,Museum,2027-09,22,550,396,0.72
+singapore,Newton,2026-09,52,260,161,0.619231
+singapore,Newton,2026-10,52,1612,1178,0.730769
+singapore,Newton,2026-11,52,1560,1140,0.730769
+singapore,Newton,2026-12,52,1612,1226,0.760546
+singapore,Newton,2027-01,52,1612,1317,0.816998
+singapore,Newton,2027-02,52,1456,1204,0.826923
+singapore,Newton,2027-03,52,1612,1333,0.826923
+singapore,Newton,2027-04,52,1560,1290,0.826923
+singapore,Newton,2027-05,52,1612,1333,0.826923
+singapore,Newton,2027-06,52,1560,1242,0.796154
+singapore,Newton,2027-07,52,1612,1147,0.711538
+singapore,Newton,2027-08,52,1612,1178,0.730769
+singapore,Newton,2027-09,52,1300,950,0.730769
+singapore,Novena,2026-09,198,990,480,0.484848
+singapore,Novena,2026-10,198,6138,4236,0.690127
+singapore,Novena,2026-11,198,5940,4801,0.808249
+singapore,Novena,2026-12,198,6138,4596,0.748778
+singapore,Novena,2027-01,198,6138,4613,0.751548
+singapore,Novena,2027-02,198,5544,4244,0.765512
+singapore,Novena,2027-03,198,6138,4650,0.757576
+singapore,Novena,2027-04,198,5940,4704,0.791919
+singapore,Novena,2027-05,198,6138,4867,0.792929
+singapore,Novena,2027-06,198,5940,4654,0.783502
+singapore,Novena,2027-07,198,6138,4729,0.770446
+singapore,Novena,2027-08,198,6138,4740,0.772239
+singapore,Novena,2027-09,198,4950,3847,0.777172
+singapore,Orchard,2026-09,90,450,188,0.417778
+singapore,Orchard,2026-10,90,2790,1854,0.664516
+singapore,Orchard,2026-11,90,2700,2059,0.762593
+singapore,Orchard,2026-12,90,2790,2076,0.744086
+singapore,Orchard,2027-01,90,2790,2473,0.88638
+singapore,Orchard,2027-02,90,2520,2239,0.888492
+singapore,Orchard,2027-03,90,2790,2500,0.896057
+singapore,Orchard,2027-04,90,2700,2398,0.888148
+singapore,Orchard,2027-05,90,2790,2480,0.888889
+singapore,Orchard,2027-06,90,2700,2329,0.862593
+singapore,Orchard,2027-07,90,2790,2098,0.751971
+singapore,Orchard,2027-08,90,2790,2108,0.755556
+singapore,Orchard,2027-09,90,2250,1694,0.752889
+singapore,Outram,2026-09,257,1285,408,0.31751
+singapore,Outram,2026-10,257,7967,5811,0.729384
+singapore,Outram,2026-11,257,7710,6401,0.83022
+singapore,Outram,2026-12,257,7967,6653,0.83507
+singapore,Outram,2027-01,257,7967,6502,0.816116
+singapore,Outram,2027-02,257,7196,5900,0.8199
+singapore,Outram,2027-03,257,7967,6264,0.786243
+singapore,Outram,2027-04,257,7710,5923,0.768223
+singapore,Outram,2027-05,257,7967,5997,0.75273
+singapore,Outram,2027-06,257,7710,5747,0.745396
+singapore,Outram,2027-07,257,7967,5612,0.704406
+singapore,Outram,2027-08,257,7967,5557,0.697502
+singapore,Outram,2027-09,257,6425,4570,0.711284
+singapore,Pasir Ris,2026-09,30,150,86,0.573333
+singapore,Pasir Ris,2026-10,30,930,717,0.770968
+singapore,Pasir Ris,2026-11,30,900,781,0.867778
+singapore,Pasir Ris,2026-12,30,930,681,0.732258
+singapore,Pasir Ris,2027-01,30,930,465,0.5
+singapore,Pasir Ris,2027-02,30,840,442,0.52619
+singapore,Pasir Ris,2027-03,30,930,513,0.551613
+singapore,Pasir Ris,2027-04,30,900,450,0.5
+singapore,Pasir Ris,2027-05,30,930,465,0.5
+singapore,Pasir Ris,2027-06,30,900,426,0.473333
+singapore,Pasir Ris,2027-07,30,930,372,0.4
+singapore,Pasir Ris,2027-08,30,930,372,0.4
+singapore,Pasir Ris,2027-09,30,750,295,0.393333
+singapore,Punggol,2026-09,12,60,27,0.45
+singapore,Punggol,2026-10,12,372,248,0.666667
+singapore,Punggol,2026-11,12,360,240,0.666667
+singapore,Punggol,2026-12,12,372,264,0.709677
+singapore,Punggol,2027-01,12,372,268,0.72043
+singapore,Punggol,2027-02,12,336,256,0.761905
+singapore,Punggol,2027-03,12,372,303,0.814516
+singapore,Punggol,2027-04,12,360,270,0.75
+singapore,Punggol,2027-05,12,372,279,0.75
+singapore,Punggol,2027-06,12,360,246,0.683333
+singapore,Punggol,2027-07,12,372,186,0.5
+singapore,Punggol,2027-08,12,372,186,0.5
+singapore,Punggol,2027-09,12,300,150,0.5
+singapore,Queenstown,2026-09,155,838,226,0.26969
+singapore,Queenstown,2026-10,155,4805,2666,0.554839
+singapore,Queenstown,2026-11,155,4650,2791,0.600215
+singapore,Queenstown,2026-12,155,4805,3091,0.643288
+singapore,Queenstown,2027-01,155,4805,3124,0.650156
+singapore,Queenstown,2027-02,155,4340,2977,0.685945
+singapore,Queenstown,2027-03,155,4805,3165,0.658689
+singapore,Queenstown,2027-04,155,4650,2978,0.64043
+singapore,Queenstown,2027-05,155,4805,3218,0.669719
+singapore,Queenstown,2027-06,155,4650,3073,0.66086
+singapore,Queenstown,2027-07,155,4805,2748,0.571904
+singapore,Queenstown,2027-08,155,4805,2746,0.571488
+singapore,Queenstown,2027-09,155,3812,2059,0.540136
+singapore,River Valley,2026-09,456,2280,1522,0.667544
+singapore,River Valley,2026-10,456,14136,10505,0.743138
+singapore,River Valley,2026-11,456,13680,13242,0.967982
+singapore,River Valley,2026-12,456,14136,11253,0.796053
+singapore,River Valley,2027-01,456,14136,13753,0.972906
+singapore,River Valley,2027-02,456,12768,12506,0.97948
+singapore,River Valley,2027-03,456,14136,13892,0.982739
+singapore,River Valley,2027-04,456,13680,13256,0.969006
+singapore,River Valley,2027-05,456,14136,13698,0.969015
+singapore,River Valley,2027-06,456,13680,12732,0.930702
+singapore,River Valley,2027-07,456,14136,11240,0.795133
+singapore,River Valley,2027-08,456,14136,11253,0.796053
+singapore,River Valley,2027-09,456,11400,8072,0.70807
+singapore,Rochor,2026-09,281,1438,760,0.528512
+singapore,Rochor,2026-10,281,8711,6449,0.740328
+singapore,Rochor,2026-11,281,8430,7208,0.855042
+singapore,Rochor,2026-12,281,8711,7283,0.836069
+singapore,Rochor,2027-01,281,8711,7054,0.809781
+singapore,Rochor,2027-02,281,7868,6378,0.810625
+singapore,Rochor,2027-03,281,8711,6946,0.797383
+singapore,Rochor,2027-04,281,8430,6159,0.730605
+singapore,Rochor,2027-05,281,8711,6215,0.713466
+singapore,Rochor,2027-06,281,8430,5554,0.658837
+singapore,Rochor,2027-07,281,8711,5277,0.605786
+singapore,Rochor,2027-08,281,8711,5247,0.602342
+singapore,Rochor,2027-09,281,7000,3768,0.538286
+singapore,Sembawang,2026-09,9,45,32,0.711111
+singapore,Sembawang,2026-10,9,279,218,0.781362
+singapore,Sembawang,2026-11,9,270,210,0.777778
+singapore,Sembawang,2026-12,9,279,248,0.888889
+singapore,Sembawang,2027-01,9,279,248,0.888889
+singapore,Sembawang,2027-02,9,252,224,0.888889
+singapore,Sembawang,2027-03,9,279,248,0.888889
+singapore,Sembawang,2027-04,9,270,240,0.888889
+singapore,Sembawang,2027-05,9,279,248,0.888889
+singapore,Sembawang,2027-06,9,270,232,0.859259
+singapore,Sembawang,2027-07,9,279,217,0.777778
+singapore,Sembawang,2027-08,9,279,217,0.777778
+singapore,Sembawang,2027-09,9,225,175,0.777778
+singapore,Sengkang,2026-09,7,35,25,0.714286
+singapore,Sengkang,2026-10,7,217,155,0.714286
+singapore,Sengkang,2026-11,7,210,150,0.714286
+singapore,Sengkang,2026-12,7,217,155,0.714286
+singapore,Sengkang,2027-01,7,217,155,0.714286
+singapore,Sengkang,2027-02,7,196,196,1.0
+singapore,Sengkang,2027-03,7,217,217,1.0
+singapore,Sengkang,2027-04,7,210,210,1.0
+singapore,Sengkang,2027-05,7,217,217,1.0
+singapore,Sengkang,2027-06,7,210,186,0.885714
+singapore,Sengkang,2027-07,7,217,124,0.571429
+singapore,Sengkang,2027-08,7,217,124,0.571429
+singapore,Sengkang,2027-09,7,175,100,0.571429
+singapore,Serangoon,2026-09,30,150,86,0.573333
+singapore,Serangoon,2026-10,30,930,697,0.749462
+singapore,Serangoon,2026-11,30,900,756,0.84
+singapore,Serangoon,2026-12,30,930,761,0.81828
+singapore,Serangoon,2027-01,30,930,716,0.769892
+singapore,Serangoon,2027-02,30,840,650,0.77381
+singapore,Serangoon,2027-03,30,930,698,0.750538
+singapore,Serangoon,2027-04,30,900,571,0.634444
+singapore,Serangoon,2027-05,30,930,593,0.637634
+singapore,Serangoon,2027-06,30,900,549,0.61
+singapore,Serangoon,2027-07,30,930,502,0.539785
+singapore,Serangoon,2027-08,30,930,498,0.535484
+singapore,Serangoon,2027-09,30,750,400,0.533333
+singapore,Singapore River,2026-09,151,775,344,0.443871
+singapore,Singapore River,2026-10,151,4681,3332,0.711814
+singapore,Singapore River,2026-11,151,4530,4001,0.883223
+singapore,Singapore River,2026-12,151,4681,3880,0.828883
+singapore,Singapore River,2027-01,151,4681,3731,0.797052
+singapore,Singapore River,2027-02,151,4228,3448,0.815516
+singapore,Singapore River,2027-03,151,4681,3881,0.829096
+singapore,Singapore River,2027-04,151,4530,3767,0.831567
+singapore,Singapore River,2027-05,151,4681,3922,0.837855
+singapore,Singapore River,2027-06,151,4530,3803,0.839514
+singapore,Singapore River,2027-07,151,4681,3870,0.826746
+singapore,Singapore River,2027-08,151,4681,3853,0.823115
+singapore,Singapore River,2027-09,151,3755,3111,0.828495
+singapore,Southern Islands,2026-09,21,110,48,0.436364
+singapore,Southern Islands,2026-10,21,651,388,0.596006
+singapore,Southern Islands,2026-11,21,630,408,0.647619
+singapore,Southern Islands,2026-12,21,651,458,0.703533
+singapore,Southern Islands,2027-01,21,651,513,0.788018
+singapore,Southern Islands,2027-02,21,588,392,0.666667
+singapore,Southern Islands,2027-03,21,651,427,0.655914
+singapore,Southern Islands,2027-04,21,630,380,0.603175
+singapore,Southern Islands,2027-05,21,651,403,0.619048
+singapore,Southern Islands,2027-06,21,630,374,0.593651
+singapore,Southern Islands,2027-07,21,651,341,0.52381
+singapore,Southern Islands,2027-08,21,651,325,0.499232
+singapore,Southern Islands,2027-09,21,521,248,0.476008
+singapore,Sungei Kadut,2026-09,1,5,5,1.0
+singapore,Sungei Kadut,2026-10,1,31,31,1.0
+singapore,Sungei Kadut,2026-11,1,30,30,1.0
+singapore,Sungei Kadut,2026-12,1,31,31,1.0
+singapore,Sungei Kadut,2027-01,1,31,31,1.0
+singapore,Sungei Kadut,2027-02,1,28,28,1.0
+singapore,Sungei Kadut,2027-03,1,31,31,1.0
+singapore,Sungei Kadut,2027-04,1,30,30,1.0
+singapore,Sungei Kadut,2027-05,1,31,31,1.0
+singapore,Sungei Kadut,2027-06,1,30,30,1.0
+singapore,Sungei Kadut,2027-07,1,31,31,1.0
+singapore,Sungei Kadut,2027-08,1,31,31,1.0
+singapore,Sungei Kadut,2027-09,1,25,25,1.0
+singapore,Tampines,2026-09,25,125,75,0.6
+singapore,Tampines,2026-10,25,775,617,0.796129
+singapore,Tampines,2026-11,25,750,604,0.805333
+singapore,Tampines,2026-12,25,775,560,0.722581
+singapore,Tampines,2027-01,25,775,527,0.68
+singapore,Tampines,2027-02,25,700,499,0.712857
+singapore,Tampines,2027-03,25,775,544,0.701935
+singapore,Tampines,2027-04,25,750,485,0.646667
+singapore,Tampines,2027-05,25,775,527,0.68
+singapore,Tampines,2027-06,25,750,486,0.648
+singapore,Tampines,2027-07,25,775,434,0.56
+singapore,Tampines,2027-08,25,775,434,0.56
+singapore,Tampines,2027-09,25,625,350,0.56
+singapore,Tanglin,2026-09,33,165,98,0.593939
+singapore,Tanglin,2026-10,33,1023,678,0.662757
+singapore,Tanglin,2026-11,33,990,735,0.742424
+singapore,Tanglin,2026-12,33,1023,843,0.824047
+singapore,Tanglin,2027-01,33,1023,890,0.86999
+singapore,Tanglin,2027-02,33,924,813,0.87987
+singapore,Tanglin,2027-03,33,1023,925,0.904203
+singapore,Tanglin,2027-04,33,990,885,0.893939
+singapore,Tanglin,2027-05,33,1023,930,0.909091
+singapore,Tanglin,2027-06,33,990,884,0.892929
+singapore,Tanglin,2027-07,33,1023,862,0.84262
+singapore,Tanglin,2027-08,33,1023,868,0.848485
+singapore,Tanglin,2027-09,33,825,700,0.848485
+singapore,Toa Payoh,2026-09,14,70,52,0.742857
+singapore,Toa Payoh,2026-10,14,434,370,0.852535
+singapore,Toa Payoh,2026-11,14,420,360,0.857143
+singapore,Toa Payoh,2026-12,14,434,373,0.859447
+singapore,Toa Payoh,2027-01,14,434,403,0.928571
+singapore,Toa Payoh,2027-02,14,392,364,0.928571
+singapore,Toa Payoh,2027-03,14,434,389,0.896313
+singapore,Toa Payoh,2027-04,14,420,330,0.785714
+singapore,Toa Payoh,2027-05,14,434,341,0.785714
+singapore,Toa Payoh,2027-06,14,420,314,0.747619
+singapore,Toa Payoh,2027-07,14,434,279,0.642857
+singapore,Toa Payoh,2027-08,14,434,279,0.642857
+singapore,Toa Payoh,2027-09,14,350,220,0.628571
+singapore,Tuas,2026-09,2,10,4,0.4
+singapore,Tuas,2026-10,2,62,60,0.967742
+singapore,Tuas,2026-11,2,60,60,1.0
+singapore,Tuas,2026-12,2,62,48,0.774194
+singapore,Tuas,2027-01,2,62,0,0.0
+singapore,Tuas,2027-02,2,56,0,0.0
+singapore,Tuas,2027-03,2,62,0,0.0
+singapore,Tuas,2027-04,2,60,0,0.0
+singapore,Tuas,2027-05,2,62,0,0.0
+singapore,Tuas,2027-06,2,60,0,0.0
+singapore,Tuas,2027-07,2,62,0,0.0
+singapore,Tuas,2027-08,2,62,0,0.0
+singapore,Tuas,2027-09,2,50,0,0.0
+singapore,Western Water Catchment,2026-09,2,10,0,0.0
+singapore,Western Water Catchment,2026-10,2,62,0,0.0
+singapore,Western Water Catchment,2026-11,2,60,0,0.0
+singapore,Western Water Catchment,2026-12,2,62,0,0.0
+singapore,Western Water Catchment,2027-01,2,62,0,0.0
+singapore,Western Water Catchment,2027-02,2,56,0,0.0
+singapore,Western Water Catchment,2027-03,2,62,0,0.0
+singapore,Western Water Catchment,2027-04,2,60,0,0.0
+singapore,Western Water Catchment,2027-05,2,62,31,0.5
+singapore,Western Water Catchment,2027-06,2,60,30,0.5
+singapore,Western Water Catchment,2027-07,2,62,25,0.403226
+singapore,Western Water Catchment,2027-08,2,62,31,0.5
+singapore,Western Water Catchment,2027-09,2,50,25,0.5
+singapore,Woodlands,2026-09,19,95,54,0.568421
+singapore,Woodlands,2026-10,19,589,497,0.843803
+singapore,Woodlands,2026-11,19,570,450,0.789474
+singapore,Woodlands,2026-12,19,589,474,0.804754
+singapore,Woodlands,2027-01,19,589,423,0.718166
+singapore,Woodlands,2027-02,19,532,392,0.736842
+singapore,Woodlands,2027-03,19,589,434,0.736842
+singapore,Woodlands,2027-04,19,570,450,0.789474
+singapore,Woodlands,2027-05,19,589,465,0.789474
+singapore,Woodlands,2027-06,19,570,410,0.719298
+singapore,Woodlands,2027-07,19,589,310,0.526316
+singapore,Woodlands,2027-08,19,589,310,0.526316
+singapore,Woodlands,2027-09,19,475,250,0.526316
+singapore,Yishun,2026-09,13,65,43,0.661538
+singapore,Yishun,2026-10,13,403,356,0.883375
+singapore,Yishun,2026-11,13,390,300,0.769231
+singapore,Yishun,2026-12,13,403,327,0.811414
+singapore,Yishun,2027-01,13,403,279,0.692308
+singapore,Yishun,2027-02,13,364,252,0.692308
+singapore,Yishun,2027-03,13,403,272,0.674938
+singapore,Yishun,2027-04,13,390,240,0.615385
+singapore,Yishun,2027-05,13,403,248,0.615385
+singapore,Yishun,2027-06,13,390,240,0.615385
+singapore,Yishun,2027-07,13,403,283,0.702233
+singapore,Yishun,2027-08,13,403,310,0.769231
+singapore,Yishun,2027-09,13,325,250,0.769231

@@ -1,0 +1,131 @@
+{
+  "city_summary": [
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "host_count": 1533,
+      "listing_count": 6614,
+      "hhi": 132.85908175645966,
+      "gini": 0.7024862361777415,
+      "single_listing_host_share": 0.6666666666666666,
+      "multi_listing_host_share": 0.3333333333333333,
+      "top_1pct_host_listing_share": 0.36967039612942243,
+      "professional_listing_share": 0.730722709404294
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "host_count": 761,
+      "listing_count": 3208,
+      "hhi": 123.96144924471861,
+      "gini": 0.6477490570551283,
+      "single_listing_host_share": 0.5440210249671484,
+      "multi_listing_host_share": 0.4559789750328515,
+      "top_1pct_host_listing_share": 0.24750623441396508,
+      "professional_listing_share": 0.7072942643391521
+    }
+  ],
+  "most_concentrated_districts": [
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "neighbourhood": "Southern",
+      "listing_count": 130,
+      "host_count": 39,
+      "hhi": 4216.568047337279,
+      "gini": 0.6745562130177515,
+      "professional_listing_share": 0.6846153846153846
+    },
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "neighbourhood": "Tsuen Wan",
+      "listing_count": 14,
+      "host_count": 8,
+      "hhi": 2040.8163265306123,
+      "gini": 0.3392857142857143,
+      "professional_listing_share": 0.6428571428571429
+    },
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "neighbourhood": "Kwai Tsing",
+      "listing_count": 10,
+      "host_count": 9,
+      "hhi": 1200.0000000000002,
+      "gini": 0.08888888888888896,
+      "professional_listing_share": 0.3
+    },
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "neighbourhood": "Tuen Mun",
+      "listing_count": 19,
+      "host_count": 14,
+      "hhi": 1135.7340720221607,
+      "gini": 0.2368421052631579,
+      "professional_listing_share": 0.2631578947368421
+    },
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "neighbourhood": "Kowloon City",
+      "listing_count": 251,
+      "host_count": 63,
+      "hhi": 1120.775860700624,
+      "gini": 0.6532599759691394,
+      "professional_listing_share": 0.8127490039840638
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "neighbourhood": "Marina South",
+      "listing_count": 4,
+      "host_count": 1,
+      "hhi": 10000.0,
+      "gini": 0.0,
+      "professional_listing_share": 1.0
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "neighbourhood": "Sungei Kadut",
+      "listing_count": 1,
+      "host_count": 1,
+      "hhi": 10000.0,
+      "gini": 0.0,
+      "professional_listing_share": 0.0
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "neighbourhood": "Central Water Catchment",
+      "listing_count": 3,
+      "host_count": 2,
+      "hhi": 5555.555555555556,
+      "gini": 0.16666666666666674,
+      "professional_listing_share": 0.6666666666666666
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "neighbourhood": "Changi",
+      "listing_count": 2,
+      "host_count": 2,
+      "hhi": 5000.0,
+      "gini": 0.0,
+      "professional_listing_share": 0.0
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "neighbourhood": "Tuas",
+      "listing_count": 2,
+      "host_count": 2,
+      "hhi": 5000.0,
+      "gini": 0.0,
+      "professional_listing_share": 0.0
+    }
+  ],
+  "caveat": "HHI 和 Gini 只描述平台公开房源在房东之间的集中程度，不代表真实市场垄断或反垄断结论。"
+}

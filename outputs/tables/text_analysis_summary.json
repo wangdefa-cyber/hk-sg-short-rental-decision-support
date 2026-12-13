@@ -1,0 +1,43 @@
+{
+  "summary": [
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "review_count": 122467,
+      "top_terms": [
+        "place",
+        "stay",
+        "location",
+        "great",
+        "clean",
+        "room",
+        "host",
+        "good",
+        "apartment",
+        "nice"
+      ]
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "review_count": 41191,
+      "top_terms": [
+        "stay",
+        "place",
+        "great",
+        "location",
+        "room",
+        "clean",
+        "good",
+        "nice",
+        "singapore",
+        "mrt"
+      ]
+    }
+  ],
+  "charts": [
+    "outputs/charts/10_hong-kong_review_wordcloud.png",
+    "outputs/charts/10_singapore_review_wordcloud.png"
+  ],
+  "method": "评论去重后清洗 HTML，英文主题使用 CountVectorizer 和 TF-IDF；未做虚假情感判断。"
+}

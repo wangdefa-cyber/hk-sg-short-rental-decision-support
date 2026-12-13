@@ -1,0 +1,95 @@
+[
+  {
+    "file": "hk_travel.csv",
+    "description": "香港：Hong Kong travel（Worldwide 月度搜索兴趣）",
+    "city_key": "hong-kong",
+    "keyword_group": "tourism",
+    "status": "parsed",
+    "rows": 61,
+    "columns": [
+      "Hong Kong travel"
+    ],
+    "file_type": "time_series"
+  },
+  {
+    "file": "hk_hotel.csv",
+    "description": "香港：Hong Kong hotel（Worldwide 月度搜索兴趣）",
+    "city_key": "hong-kong",
+    "keyword_group": "accommodation",
+    "status": "parsed",
+    "rows": 61,
+    "columns": [
+      "Hong Kong hotel"
+    ],
+    "file_type": "time_series"
+  },
+  {
+    "file": "hk_airbnb.csv",
+    "description": "香港：Airbnb Hong Kong（Worldwide 月度搜索兴趣）",
+    "city_key": "hong-kong",
+    "keyword_group": "airbnb",
+    "status": "parsed",
+    "rows": 61,
+    "columns": [
+      "Airbnb Hong Kong"
+    ],
+    "file_type": "time_series"
+  },
+  {
+    "file": "sg_travel.csv",
+    "description": "新加坡：Singapore travel（Worldwide 月度搜索兴趣）",
+    "city_key": "singapore",
+    "keyword_group": "tourism",
+    "status": "parsed",
+    "rows": 61,
+    "columns": [
+      "Singapore travel"
+    ],
+    "file_type": "time_series"
+  },
+  {
+    "file": "sg_hotel.csv",
+    "description": "新加坡：Singapore hotel（Worldwide 月度搜索兴趣）",
+    "city_key": "singapore",
+    "keyword_group": "accommodation",
+    "status": "parsed",
+    "rows": 61,
+    "columns": [
+      "Singapore hotel"
+    ],
+    "file_type": "time_series"
+  },
+  {
+    "file": "sg_airbnb.csv",
+    "description": "新加坡：Airbnb Singapore（Worldwide 月度搜索兴趣）",
+    "city_key": "singapore",
+    "keyword_group": "airbnb",
+    "status": "parsed",
+    "rows": 61,
+    "columns": [
+      "Airbnb Singapore"
+    ],
+    "file_type": "time_series"
+  },
+  {
+    "file": "airbnb_global.csv",
+    "description": "全球：Airbnb（Worldwide 月度搜索兴趣）",
+    "city_key": "global",
+    "keyword_group": "airbnb",
+    "status": "parsed",
+    "rows": 61,
+    "columns": [
+      "Airbnb"
+    ],
+    "file_type": "time_series"
+  },
+  {
+    "file": "airbnb_top_queries_global.csv",
+    "description": "全球 Airbnb 相关搜索词 Top 50",
+    "city_key": "global",
+    "keyword_group": "airbnb_related_queries",
+    "status": "parsed",
+    "rows": 50,
+    "file_type": "top_queries"
+  }
+]

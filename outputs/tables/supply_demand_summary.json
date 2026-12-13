@@ -1,0 +1,180 @@
+{
+  "district_rows": 60,
+  "city_strategy_summary": [
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "market_strategy": "供给压力区",
+      "district_count": 4,
+      "median_match_index": 0.6473435408863941,
+      "listing_count": 674
+    },
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "market_strategy": "潜在机会区",
+      "district_count": 5,
+      "median_match_index": 1.6260126908664512,
+      "listing_count": 408
+    },
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "market_strategy": "竞争成熟区",
+      "district_count": 5,
+      "median_match_index": 1.0317445578252349,
+      "listing_count": 5442
+    },
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "market_strategy": "谨慎观察区",
+      "district_count": 4,
+      "median_match_index": 1.0280409868233125,
+      "listing_count": 90
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "market_strategy": "供给压力区",
+      "district_count": 7,
+      "median_match_index": 0.5565182116031416,
+      "listing_count": 269
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "market_strategy": "潜在机会区",
+      "district_count": 7,
+      "median_match_index": 1.668496328739688,
+      "listing_count": 297
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "market_strategy": "竞争成熟区",
+      "district_count": 14,
+      "median_match_index": 1.135222668534353,
+      "listing_count": 2481
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "market_strategy": "谨慎观察区",
+      "district_count": 14,
+      "median_match_index": 0.7257635569482146,
+      "listing_count": 161
+    }
+  ],
+  "top_opportunities": [
+    {
+      "city_name": "新加坡",
+      "neighbourhood": "Marina South",
+      "match_index": 4.915482880141172,
+      "supply_index": 0.155,
+      "demand_index": 0.7619047619047619,
+      "listing_count": 4,
+      "median_price_local": 435.5
+    },
+    {
+      "city_name": "香港",
+      "neighbourhood": "Tsuen Wan",
+      "match_index": 2.549006113104891,
+      "supply_index": 0.18888888888888888,
+      "demand_index": 0.48148148148148145,
+      "listing_count": 14,
+      "median_price_local": 696.0
+    },
+    {
+      "city_name": "新加坡",
+      "neighbourhood": "Southern Islands",
+      "match_index": 2.3082578595063223,
+      "supply_index": 0.31976190476190475,
+      "demand_index": 0.7380952380952381,
+      "listing_count": 21,
+      "median_price_local": 390.0
+    },
+    {
+      "city_name": "香港",
+      "neighbourhood": "North",
+      "match_index": 2.1078375576848964,
+      "supply_index": 0.37777777777777777,
+      "demand_index": 0.7962962962962963,
+      "listing_count": 24,
+      "median_price_local": 690.0
+    },
+    {
+      "city_name": "新加坡",
+      "neighbourhood": "Sembawang",
+      "match_index": 1.6836998968493284,
+      "supply_index": 0.39595238095238094,
+      "demand_index": 0.6666666666666666,
+      "listing_count": 9,
+      "median_price_local": 118.74000000000001
+    },
+    {
+      "city_name": "新加坡",
+      "neighbourhood": "Yishun",
+      "match_index": 1.668496328739688,
+      "supply_index": 0.43285714285714294,
+      "demand_index": 0.7222222222222223,
+      "listing_count": 13,
+      "median_price_local": 58.96
+    },
+    {
+      "city_name": "香港",
+      "neighbourhood": "Islands",
+      "match_index": 1.6260126908664512,
+      "supply_index": 0.45555555555555555,
+      "demand_index": 0.7407407407407408,
+      "listing_count": 293,
+      "median_price_local": 849.15
+    },
+    {
+      "city_name": "新加坡",
+      "neighbourhood": "Clementi",
+      "match_index": 1.489174240070056,
+      "supply_index": 0.45833333333333337,
+      "demand_index": 0.6825396825396824,
+      "listing_count": 65,
+      "median_price_local": 313.1
+    },
+    {
+      "city_name": "新加坡",
+      "neighbourhood": "Queenstown",
+      "match_index": 1.4046689237960164,
+      "supply_index": 0.5028571428571429,
+      "demand_index": 0.7063492063492064,
+      "listing_count": 155,
+      "median_price_local": 259.0
+    },
+    {
+      "city_name": "新加坡",
+      "neighbourhood": "Pasir Ris",
+      "match_index": 1.3686096422381406,
+      "supply_index": 0.39142857142857135,
+      "demand_index": 0.5357142857142857,
+      "listing_count": 30,
+      "median_price_local": 215.695
+    }
+  ],
+  "formula": "M = D / (S + epsilon)",
+  "method": {
+    "index_scale": "within-city percentile ranks",
+    "supply_components": [
+      "listing_density",
+      "listing_count",
+      "available_rate",
+      "host_competition",
+      "affordability"
+    ],
+    "demand_components": [
+      "reviews_l12m_per_listing",
+      "reviews_l12m",
+      "review_growth_rate"
+    ],
+    "quadrant_cut": "within-city median for S and D",
+    "epsilon": 1e-06
+  },
+  "caveat": "M 是研究性相对匹配指标；需求仅由评论活动代理，不能解释为真实订单供求比、入住率或投资回报率。"
+}

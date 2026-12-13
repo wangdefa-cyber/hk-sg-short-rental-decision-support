@@ -1,0 +1,85 @@
+﻿city_key,city_name,keyword_group,keyword,month,mean_interest,sd_interest,n_years
+global,全球,airbnb,Airbnb,1,81.5,5.802298395176403,4
+global,全球,airbnb,Airbnb,2,80.5,3.1091263510296048,4
+global,全球,airbnb,Airbnb,3,78.5,4.358898943540673,4
+global,全球,airbnb,Airbnb,4,80.75,2.6299556396765835,4
+global,全球,airbnb,Airbnb,5,83.5,3.696845502136472,4
+global,全球,airbnb,Airbnb,6,88.0,2.160246899469287,4
+global,全球,airbnb,Airbnb,7,96.5,3.415650255319866,4
+global,全球,airbnb,Airbnb,8,88.75,2.986078811194821,4
+global,全球,airbnb,Airbnb,9,73.75,3.593976442141304,4
+global,全球,airbnb,Airbnb,10,69.5,2.5166114784235845,4
+global,全球,airbnb,Airbnb,11,65.75,3.304037933599834,4
+global,全球,airbnb,Airbnb,12,65.25,5.0579969684978385,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,1,20.0,7.788880963698615,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,2,18.5,6.557438524302,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,3,20.75,7.274384280931732,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,4,18.75,4.9916597106239795,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,5,19.0,4.83045891539648,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,6,21.25,4.856267428111155,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,7,24.75,11.324751652906127,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,8,39.0,40.80032679607685,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,9,36.75,33.56957948301805,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,10,32.75,27.584717991429,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,11,37.5,34.54948142399053,4
+hong-kong,香港,airbnb,Airbnb Hong Kong,12,33.0,31.3581462037113,4
+hong-kong,香港,accommodation,Hong Kong hotel,1,28.5,10.376254944182254,4
+hong-kong,香港,accommodation,Hong Kong hotel,2,28.5,10.723805294763608,4
+hong-kong,香港,accommodation,Hong Kong hotel,3,32.5,9.255628917943215,4
+hong-kong,香港,accommodation,Hong Kong hotel,4,31.0,7.438637868140466,4
+hong-kong,香港,accommodation,Hong Kong hotel,5,31.75,4.9916597106239795,4
+hong-kong,香港,accommodation,Hong Kong hotel,6,36.25,5.0579969684978385,4
+hong-kong,香港,accommodation,Hong Kong hotel,7,42.5,21.73323108360405,4
+hong-kong,香港,accommodation,Hong Kong hotel,8,49.5,33.80828300875394,4
+hong-kong,香港,accommodation,Hong Kong hotel,9,48.25,31.56342820417326,4
+hong-kong,香港,accommodation,Hong Kong hotel,10,43.75,25.889186931999237,4
+hong-kong,香港,accommodation,Hong Kong hotel,11,49.5,34.49154485764108,4
+hong-kong,香港,accommodation,Hong Kong hotel,12,43.25,27.62094615806393,4
+hong-kong,香港,tourism,Hong Kong travel,1,16.5,3.696845502136472,4
+hong-kong,香港,tourism,Hong Kong travel,2,16.25,2.629955639676583,4
+hong-kong,香港,tourism,Hong Kong travel,3,16.75,1.2583057392117916,4
+hong-kong,香港,tourism,Hong Kong travel,4,16.0,0.816496580927726,4
+hong-kong,香港,tourism,Hong Kong travel,5,15.5,1.0,4
+hong-kong,香港,tourism,Hong Kong travel,6,15.75,2.8722813232690143,4
+hong-kong,香港,tourism,Hong Kong travel,7,22.0,13.341664064126332,4
+hong-kong,香港,tourism,Hong Kong travel,8,30.5,31.01075082397501,4
+hong-kong,香港,tourism,Hong Kong travel,9,30.0,29.359836511806396,4
+hong-kong,香港,tourism,Hong Kong travel,10,29.25,27.219784471348532,4
+hong-kong,香港,tourism,Hong Kong travel,11,36.0,39.336158090659204,4
+hong-kong,香港,tourism,Hong Kong travel,12,37.0,42.03173404306164,4
+singapore,新加坡,airbnb,Airbnb Singapore,1,26.5,7.724420150837645,4
+singapore,新加坡,airbnb,Airbnb Singapore,2,27.0,6.48074069840786,4
+singapore,新加坡,airbnb,Airbnb Singapore,3,29.5,4.43471156521669,4
+singapore,新加坡,airbnb,Airbnb Singapore,4,29.75,6.18465843842649,4
+singapore,新加坡,airbnb,Airbnb Singapore,5,32.0,6.0553007081949835,4
+singapore,新加坡,airbnb,Airbnb Singapore,6,32.5,6.952217871538071,4
+singapore,新加坡,airbnb,Airbnb Singapore,7,33.25,6.075908711186061,4
+singapore,新加坡,airbnb,Airbnb Singapore,8,46.75,35.69663849720307,4
+singapore,新加坡,airbnb,Airbnb Singapore,9,47.0,32.64965543462902,4
+singapore,新加坡,airbnb,Airbnb Singapore,10,42.25,30.966379618332308,4
+singapore,新加坡,airbnb,Airbnb Singapore,11,42.25,28.64000698323937,4
+singapore,新加坡,airbnb,Airbnb Singapore,12,40.0,29.5296461204668,4
+singapore,新加坡,accommodation,Singapore hotel,1,37.25,10.21028892833107,4
+singapore,新加坡,accommodation,Singapore hotel,2,37.75,9.105858919765158,4
+singapore,新加坡,accommodation,Singapore hotel,3,38.5,6.027713773341707,4
+singapore,新加坡,accommodation,Singapore hotel,4,39.0,2.449489742783178,4
+singapore,新加坡,accommodation,Singapore hotel,5,41.75,0.9574271077563381,4
+singapore,新加坡,accommodation,Singapore hotel,6,44.0,3.1622776601683795,4
+singapore,新加坡,accommodation,Singapore hotel,7,47.25,3.095695936834452,4
+singapore,新加坡,accommodation,Singapore hotel,8,57.0,28.717010057919794,4
+singapore,新加坡,accommodation,Singapore hotel,9,56.0,25.468935326524086,4
+singapore,新加坡,accommodation,Singapore hotel,10,51.5,19.226717521892983,4
+singapore,新加坡,accommodation,Singapore hotel,11,53.0,25.36401650632907,4
+singapore,新加坡,accommodation,Singapore hotel,12,49.5,19.672315572906005,4
+singapore,新加坡,tourism,Singapore travel,1,27.5,6.855654600401045,4
+singapore,新加坡,tourism,Singapore travel,2,29.25,10.372238588334406,4
+singapore,新加坡,tourism,Singapore travel,3,31.5,16.380883167074153,4
+singapore,新加坡,tourism,Singapore travel,4,30.5,15.695009822658072,4
+singapore,新加坡,tourism,Singapore travel,5,28.5,9.71253485622231,4
+singapore,新加坡,tourism,Singapore travel,6,27.5,7.937253933193772,4
+singapore,新加坡,tourism,Singapore travel,7,27.25,6.601767440112787,4
+singapore,新加坡,tourism,Singapore travel,8,40.75,29.341381471680343,4
+singapore,新加坡,tourism,Singapore travel,9,39.25,30.21451086260816,4
+singapore,新加坡,tourism,Singapore travel,10,40.25,30.103986446980738,4
+singapore,新加坡,tourism,Singapore travel,11,42.0,35.43068350079255,4
+singapore,新加坡,tourism,Singapore travel,12,43.5,37.79329746573238,4

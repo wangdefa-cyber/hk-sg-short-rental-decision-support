@@ -7,6 +7,13 @@ __pycache__/
 # Data and generated outputs
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/dim_city.parquet
+!data/processed/dim_listing.parquet
+!data/processed/fact_listing_snapshot.parquet
+!data/processed/fact_listing_clusters.parquet
+!data/processed/fact_listing_spatial.parquet
+!data/processed/supply_demand_district.parquet
+!data/processed/neighbourhoods_clean.geojson
 outputs/*
 !outputs/.gitkeep
 !outputs/weka/
@@ -17,9 +24,7 @@ outputs/*
 outputs/reports/*
 !outputs/reports/分析摘要.md
 !outputs/tables/
-outputs/tables/*
-!outputs/tables/weka_chapter6_summary.json
-!outputs/tables/orange_chapter7_summary.json
+!outputs/tables/**
 !outputs/charts/
 outputs/charts/*
 !outputs/charts/course_design/

@@ -1,0 +1,3 @@
+﻿city_key,n_rows,best_k,best_silhouette,features
+hong-kong,5490,5,0.3120458198729809,"['price_log', 'reviews_log', 'review_scores_rating', 'minimum_nights_log', 'availability_365', 'host_listings_log', 'accommodates', 'bedrooms_log', 'is_entire_home_int']"
+singapore,2671,4,0.2414290357280756,"['price_log', 'reviews_log', 'review_scores_rating', 'minimum_nights_log', 'availability_365', 'host_listings_log', 'accommodates', 'bedrooms_log', 'is_entire_home_int']"

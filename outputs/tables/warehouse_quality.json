@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-11-09T13:12:06.641799+00:00",
+  "row_counts": {
+    "dim_city": 2,
+    "dim_listing": 9822,
+    "dim_neighbourhood": 73,
+    "dim_date": 5458,
+    "fact_listing_snapshot": 9822,
+    "fact_calendar": 3585060,
+    "fact_review": 163658,
+    "fact_google_trends": 427
+  },
+  "listing_quality": {
+    "hong-kong": {
+      "rows": 6614,
+      "price_missing": 1011,
+      "price_outliers": 113,
+      "review_score_missing": 2883,
+      "occupancy_invalid": 0,
+      "invalid_coordinates": 0
+    },
+    "singapore": {
+      "rows": 3208,
+      "price_missing": 480,
+      "price_outliers": 57,
+      "review_score_missing": 1369,
+      "occupancy_invalid": 0,
+      "invalid_coordinates": 0
+    }
+  },
+  "review_deduplication": {
+    "hong-kong": {
+      "original_rows": 122715,
+      "invalid_date_rows": 0,
+      "duplicate_review_id_rows": 248,
+      "final_rows": 122467
+    },
+    "singapore": {
+      "original_rows": 46000,
+      "invalid_date_rows": 0,
+      "duplicate_review_id_rows": 4809,
+      "final_rows": 41191
+    }
+  },
+  "unmatched_listing_keys": {
+    "calendar": 0,
+    "reviews": 0
+  },
+  "price_outlier_rules": [
+    {
+      "city_key": "hong-kong",
+      "room_type": "Entire home/apt",
+      "n": 1966,
+      "p01": 203.26,
+      "p99": 7985.57
+    },
+    {
+      "city_key": "hong-kong",
+      "room_type": "Hotel room",
+      "n": 14,
+      "p01": 293.25,
+      "p99": 1918.17
+    },
+    {
+      "city_key": "hong-kong",
+      "room_type": "Private room",
+      "n": 3529,
+      "p01": 138.3468,
+      "p99": 3740.52
+    },
+    {
+      "city_key": "hong-kong",
+      "room_type": "Shared room",
+      "n": 94,
+      "p01": 73.06,
+      "p99": 1768.25
+    },
+    {
+      "city_key": "singapore",
+      "room_type": "Entire home/apt",
+      "n": 1084,
+      "p01": 90.46,
+      "p99": 1706.3111
+    },
+    {
+      "city_key": "singapore",
+      "room_type": "Hotel room",
+      "n": 74,
+      "p01": 24.4901,
+      "p99": 990.2
+    },
+    {
+      "city_key": "singapore",
+      "room_type": "Private room",
+      "n": 1508,
+      "p01": 39.0375,
+      "p99": 839.0547
+    },
+    {
+      "city_key": "singapore",
+      "room_type": "Shared room",
+      "n": 62,
+      "p01": 17.7758,
+      "p99": 128.8
+    }
+  ],
+  "google_trends": {
+    "hk_travel.csv": {
+      "description": "香港：Hong Kong travel（Worldwide 月度搜索兴趣）",
+      "path": "data\\external\\google_trends\\hk_travel.csv",
+      "exists": true
+    },
+    "hk_hotel.csv": {
+      "description": "香港：Hong Kong hotel（Worldwide 月度搜索兴趣）",
+      "path": "data\\external\\google_trends\\hk_hotel.csv",
+      "exists": true
+    },
+    "hk_airbnb.csv": {
+      "description": "香港：Airbnb Hong Kong（Worldwide 月度搜索兴趣）",
+      "path": "data\\external\\google_trends\\hk_airbnb.csv",
+      "exists": true
+    },
+    "sg_travel.csv": {
+      "description": "新加坡：Singapore travel（Worldwide 月度搜索兴趣）",
+      "path": "data\\external\\google_trends\\sg_travel.csv",
+      "exists": true
+    },
+    "sg_hotel.csv": {
+      "description": "新加坡：Singapore hotel（Worldwide 月度搜索兴趣）",
+      "path": "data\\external\\google_trends\\sg_hotel.csv",
+      "exists": true
+    },
+    "sg_airbnb.csv": {
+      "description": "新加坡：Airbnb Singapore（Worldwide 月度搜索兴趣）",
+      "path": "data\\external\\google_trends\\sg_airbnb.csv",
+      "exists": true
+    },
+    "airbnb_global.csv": {
+      "description": "全球：Airbnb（Worldwide 月度搜索兴趣）",
+      "path": "data\\external\\google_trends\\airbnb_global.csv",
+      "exists": true
+    },
+    "airbnb_top_queries_global.csv": {
+      "description": "全球 Airbnb 相关搜索词 Top 50",
+      "path": "data\\external\\google_trends\\airbnb_top_queries_global.csv",
+      "exists": true
+    }
+  }
+}

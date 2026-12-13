@@ -1,0 +1,80 @@
+﻿feature,importance,city_key
+host_listings_count,0.39879663013451216,hong-kong
+minimum_nights,0.17428504221504393,hong-kong
+room_type_Entire home/apt,0.14701671712910985,hong-kong
+accommodates,0.09411471914438625,hong-kong
+availability_365,0.042367766727893136,hong-kong
+bedrooms,0.03362370426090491,hong-kong
+number_of_reviews,0.01948696141632441,hong-kong
+room_type_Private room,0.01916071004170558,hong-kong
+neighbourhood_Central & Western,0.015734710517513895,hong-kong
+review_scores_rating,0.013712205850186964,hong-kong
+bathrooms_count,0.012197922316222803,hong-kong
+neighbourhood_Yau Tsim Mong,0.008855348862687747,hong-kong
+beds,0.008834936439781197,hong-kong
+room_type_Shared room,0.004449006466089471,hong-kong
+neighbourhood_Wan Chai,0.003259267538132321,hong-kong
+neighbourhood_Islands,0.001160716320211862,hong-kong
+neighbourhood_Sai Kung,0.000834016002162761,hong-kong
+neighbourhood_Southern,0.0006832954730563059,hong-kong
+neighbourhood_Kowloon City,0.0005118423343816479,hong-kong
+neighbourhood_Sham Shui Po,0.00038341956657730604,hong-kong
+neighbourhood_Eastern,0.0003447316084675637,hong-kong
+neighbourhood_North,0.0001509294922894964,hong-kong
+room_type_Hotel room,1.9594003042739755e-05,hong-kong
+neighbourhood_Tsuen Wan,7.991210462240255e-06,hong-kong
+neighbourhood_Sha Tin,4.500813331540671e-06,hong-kong
+neighbourhood_Yuen Long,3.314115521896827e-06,hong-kong
+neighbourhood_Kwun Tong,0.0,hong-kong
+neighbourhood_Kwai Tsing,0.0,hong-kong
+neighbourhood_Tai Po,0.0,hong-kong
+neighbourhood_Tuen Mun,0.0,hong-kong
+neighbourhood_Wong Tai Sin,0.0,hong-kong
+accommodates,0.36330296550619096,singapore
+room_type_Entire home/apt,0.16834530847983858,singapore
+minimum_nights,0.13531969861833945,singapore
+host_listings_count,0.07327336696574394,singapore
+bedrooms,0.04316566763471425,singapore
+availability_365,0.039603492593623675,singapore
+room_type_Private room,0.033233811348203864,singapore
+bathrooms_count,0.029065377553952727,singapore
+number_of_reviews,0.026437771654910163,singapore
+review_scores_rating,0.02275074639373685,singapore
+beds,0.013031847149615248,singapore
+room_type_Shared room,0.012810436951445002,singapore
+neighbourhood_Kallang,0.006108432054676759,singapore
+neighbourhood_Geylang,0.004867669007050524,singapore
+neighbourhood_Rochor,0.00427786144584655,singapore
+neighbourhood_Downtown Core,0.004059154597823996,singapore
+neighbourhood_Orchard,0.003413336510106802,singapore
+neighbourhood_Outram,0.003318387166482756,singapore
+neighbourhood_Singapore River,0.0027425326384497707,singapore
+neighbourhood_River Valley,0.002611862985631898,singapore
+neighbourhood_Museum,0.0016452271593346654,singapore
+room_type_Hotel room,0.0014866500564684139,singapore
+neighbourhood_Bedok,0.0014611114772034284,singapore
+neighbourhood_Bukit Merah,0.0009386926144995337,singapore
+neighbourhood_Queenstown,0.0007330659121220231,singapore
+neighbourhood_Novena,0.00063884473473602,singapore
+neighbourhood_Marine Parade,0.000627971380606693,singapore
+neighbourhood_Jurong West,0.0001431645783590646,singapore
+neighbourhood_Hougang,0.0001282848732624494,singapore
+neighbourhood_Choa Chu Kang,0.00012130874581384044,singapore
+neighbourhood_Pasir Ris,0.00011728411423380813,singapore
+neighbourhood_Tanglin,0.00011425295006025622,singapore
+neighbourhood_Newton,5.454516533576827e-05,singapore
+neighbourhood_Clementi,1.7058772785176876e-05,singapore
+neighbourhood_Tampines,1.3147109959235622e-05,singapore
+neighbourhood_Bukit Timah,1.0016631043421157e-05,singapore
+neighbourhood_Bukit Batok,4.233937771175062e-06,singapore
+neighbourhood_Serangoon,3.4943341777448697e-06,singapore
+neighbourhood_Jurong East,1.9181958436074967e-06,singapore
+neighbourhood_Ang Mo Kio,0.0,singapore
+neighbourhood_Bishan,0.0,singapore
+neighbourhood_Bukit Panjang,0.0,singapore
+neighbourhood_Punggol,0.0,singapore
+neighbourhood_Southern Islands,0.0,singapore
+neighbourhood_Toa Payoh,0.0,singapore
+neighbourhood_Woodlands,0.0,singapore
+neighbourhood_Yishun,0.0,singapore
+neighbourhood_infrequent_sklearn,0.0,singapore

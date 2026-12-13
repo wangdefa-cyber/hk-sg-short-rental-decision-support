@@ -1,0 +1,3 @@
+﻿city_key,city_name,snapshot_date,currency_code,listing_count,host_count,entire_home_share,private_room_share,price_median_local,price_mean_local,review_score_mean,review_count_total,professional_host_share
+hong-kong,香港,2026-09-20,HKD,6614,1533,0.377381,0.605231,475.0,720.0884,4.5123,122715,0.730723
+singapore,新加坡,2026-09-23,SGD,3208,761,0.38404,0.569514,202.83,253.0756,4.5394,46000,0.707294

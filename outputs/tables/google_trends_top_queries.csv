@@ -1,0 +1,51 @@
+﻿query,search_interest,increase_percent_raw,increase_percent,rank,city_key,keyword_group,query_region,source_file
+booking,100,20%,20,1,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+hotels,94,-8%,-8,2,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+what is airbnb,41,100%,100,3,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+vrbo,39,30%,30,4,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+bnb,34,-30%,-30,5,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb near me,34,20%,20,5,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+paris airbnb,32,9%,9,7,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb paris,32,7%,7,7,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+location airbnb,30,1%,1,9,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+air bnb,29,-30%,-30,10,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb france,27,10%,10,11,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb news,27,180%,180,11,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb uk,26,-30%,-30,13,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb london,23,-4%,-4,14,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb login,21,-30%,-30,15,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb canada,18,10%,10,16,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb new york,18,-2%,-2,16,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb stock,16,-30%,-30,18,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb meaning,16,130%,130,18,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+skyscanner,16,7%,7,18,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb miami,15,-10%,-10,21,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb madrid,15,20%,20,21,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+booking.com,14,50%,50,23,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb barcelona,13,8%,8,24,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+expedia,12,-20%,-20,25,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+ryanair,11,9%,9,26,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+pet friendly airbnb,11,80%,80,26,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+booking hotel,11,20%,20,26,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb portugal,11,10%,10,26,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+amsterdam airbnb,11,-30%,-30,26,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb amsterdam,11,-30%,-30,26,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb orlando,10,-4%,-4,32,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb toronto,9,-20%,-20,33,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+trivago,9,-60%,-60,33,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb chicago,9,-5%,-5,33,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb nyc,9,-20%,-20,33,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb porto,9,5%,5,33,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb dubai,8,70%,70,38,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb berlin,8,-20%,-20,38,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb las vegas,8,-10%,-10,38,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb puerto rico,8,30%,30,38,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb rome,7,20%,20,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb bali,7,10%,10,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb dublin,7,-2%,-2,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb los angeles,7,-40%,-40,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb coupon,7,-60%,-60,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb melbourne,7,-10%,-10,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb roma,7,20%,20,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb sydney,7,-20%,-20,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv
+airbnb san diego,7,-30%,-30,42,global,airbnb_related_queries,Worldwide,airbnb_top_queries_global.csv

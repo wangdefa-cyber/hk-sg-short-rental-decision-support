@@ -1,0 +1,9 @@
+﻿city_key,city_name,market_strategy,district_count,median_match_index,listing_count
+hong-kong,香港,供给压力区,4,0.6473435408863941,674
+hong-kong,香港,潜在机会区,5,1.6260126908664512,408
+hong-kong,香港,竞争成熟区,5,1.0317445578252349,5442
+hong-kong,香港,谨慎观察区,4,1.0280409868233125,90
+singapore,新加坡,供给压力区,7,0.5565182116031416,269
+singapore,新加坡,潜在机会区,7,1.668496328739688,297
+singapore,新加坡,竞争成熟区,14,1.135222668534353,2481
+singapore,新加坡,谨慎观察区,14,0.7257635569482146,161

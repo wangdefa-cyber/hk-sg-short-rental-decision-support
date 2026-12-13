@@ -1,0 +1,7 @@
+﻿keyword_group,group_name,series_mode,n_months,pearson_r_standardized,pearson_p,spearman_rho_standardized,spearman_p,note
+tourism,旅游,level,61,0.9218002463152927,5.857855281999804e-26,0.5341829669731454,9.255027347915992e-06,Each Google Trends file is independently normalized; z-scores and month-over-month changes are used for comparison.
+tourism,旅游,month_over_month_change,60,0.838494476326043,6.290552270756703e-17,0.6440261886840799,2.8329384556773793e-08,Each Google Trends file is independently normalized; z-scores and month-over-month changes are used for comparison.
+accommodation,住宿,level,61,0.9378707683125965,8.315244900984676e-29,0.5873065656696698,6.511570984102108e-07,Each Google Trends file is independently normalized; z-scores and month-over-month changes are used for comparison.
+accommodation,住宿,month_over_month_change,60,0.759906256232964,1.91728153635474e-12,0.6318688661494097,6.157063211030296e-08,Each Google Trends file is independently normalized; z-scores and month-over-month changes are used for comparison.
+airbnb,Airbnb,level,61,0.9273774138768055,7.151564348468825e-27,0.5750408159697793,1.2529104882247664e-06,Each Google Trends file is independently normalized; z-scores and month-over-month changes are used for comparison.
+airbnb,Airbnb,month_over_month_change,60,0.8860398604767455,5.078692315011984e-21,0.7796242486441004,2.1536993568270382e-13,Each Google Trends file is independently normalized; z-scores and month-over-month changes are used for comparison.

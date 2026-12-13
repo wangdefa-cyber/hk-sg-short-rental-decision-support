@@ -1,0 +1,472 @@
+{
+  "algorithm": "Isolation Forest (Liu, Ting & Zhou, ICDM 2008)",
+  "features": {
+    "log_price_local": "对数挂牌价",
+    "log_price_per_guest": "对数人均单价",
+    "log_min_nights": "对数最低入住晚数",
+    "avail_rate_365": "年可订天数占比",
+    "log_reviews_ltm": "对数近12月评论数",
+    "log_reviews_total": "对数累计评论数",
+    "log_host_listings": "对数房东房源数",
+    "accommodates": "可容纳人数"
+  },
+  "metrics": {
+    "hong-kong": {
+      "sample_count": 5603,
+      "n_estimators": 300,
+      "max_samples": 256,
+      "contamination": 0.03,
+      "anomaly_count": 169,
+      "anomaly_rate": 0.030162412993039442,
+      "threshold_score": 0.5739,
+      "normal_score_median": 0.4598,
+      "anomaly_score_median": 0.5931,
+      "anomaly_score_max": 0.6757
+    },
+    "singapore": {
+      "sample_count": 2728,
+      "n_estimators": 300,
+      "max_samples": 256,
+      "contamination": 0.03,
+      "anomaly_count": 82,
+      "anomaly_rate": 0.030058651026392963,
+      "threshold_score": 0.5707,
+      "normal_score_median": 0.4546,
+      "anomaly_score_median": 0.5918,
+      "anomaly_score_max": 0.6533
+    }
+  },
+  "univariate_comparison": {
+    "hong-kong": {
+      "both_detected": 29,
+      "only_iforest_multivariate": 140,
+      "only_univariate_price": 84,
+      "category_breakdown": {
+        "多维供需指标组合偏离型": 135,
+        "高价零评常年空置型": 16,
+        "极端高价溢价偏离型": 13,
+        "超长最低租期限制型": 5
+      }
+    },
+    "singapore": {
+      "both_detected": 16,
+      "only_iforest_multivariate": 66,
+      "only_univariate_price": 41,
+      "category_breakdown": {
+        "多维供需指标组合偏离型": 53,
+        "超长最低租期限制型": 22,
+        "高价零评常年空置型": 5,
+        "极端高价溢价偏离型": 2
+      }
+    }
+  },
+  "sensitivity": {
+    "hong-kong": [
+      {
+        "max_samples": 64,
+        "contamination": 0.01,
+        "detected_count": 57,
+        "spearman_rho_vs_baseline": 0.988,
+        "jaccard_vs_baseline": 0.314
+      },
+      {
+        "max_samples": 64,
+        "contamination": 0.02,
+        "detected_count": 113,
+        "spearman_rho_vs_baseline": 0.988,
+        "jaccard_vs_baseline": 0.5161
+      },
+      {
+        "max_samples": 64,
+        "contamination": 0.03,
+        "detected_count": 169,
+        "spearman_rho_vs_baseline": 0.988,
+        "jaccard_vs_baseline": 0.6172
+      },
+      {
+        "max_samples": 64,
+        "contamination": 0.05,
+        "detected_count": 281,
+        "spearman_rho_vs_baseline": 0.988,
+        "jaccard_vs_baseline": 0.5464
+      },
+      {
+        "max_samples": 128,
+        "contamination": 0.01,
+        "detected_count": 57,
+        "spearman_rho_vs_baseline": 0.993,
+        "jaccard_vs_baseline": 0.3373
+      },
+      {
+        "max_samples": 128,
+        "contamination": 0.02,
+        "detected_count": 113,
+        "spearman_rho_vs_baseline": 0.993,
+        "jaccard_vs_baseline": 0.6301
+      },
+      {
+        "max_samples": 128,
+        "contamination": 0.03,
+        "detected_count": 169,
+        "spearman_rho_vs_baseline": 0.993,
+        "jaccard_vs_baseline": 0.8172
+      },
+      {
+        "max_samples": 128,
+        "contamination": 0.05,
+        "detected_count": 281,
+        "spearman_rho_vs_baseline": 0.993,
+        "jaccard_vs_baseline": 0.6014
+      },
+      {
+        "max_samples": 256,
+        "contamination": 0.01,
+        "detected_count": 57,
+        "spearman_rho_vs_baseline": 1.0,
+        "jaccard_vs_baseline": 0.3373
+      },
+      {
+        "max_samples": 256,
+        "contamination": 0.02,
+        "detected_count": 113,
+        "spearman_rho_vs_baseline": 1.0,
+        "jaccard_vs_baseline": 0.6686
+      },
+      {
+        "max_samples": 256,
+        "contamination": 0.03,
+        "detected_count": 169,
+        "spearman_rho_vs_baseline": 1.0,
+        "jaccard_vs_baseline": 1.0
+      },
+      {
+        "max_samples": 256,
+        "contamination": 0.05,
+        "detected_count": 281,
+        "spearman_rho_vs_baseline": 1.0,
+        "jaccard_vs_baseline": 0.6014
+      },
+      {
+        "max_samples": 512,
+        "contamination": 0.01,
+        "detected_count": 57,
+        "spearman_rho_vs_baseline": 0.9925,
+        "jaccard_vs_baseline": 0.3373
+      },
+      {
+        "max_samples": 512,
+        "contamination": 0.02,
+        "detected_count": 113,
+        "spearman_rho_vs_baseline": 0.9925,
+        "jaccard_vs_baseline": 0.6301
+      },
+      {
+        "max_samples": 512,
+        "contamination": 0.03,
+        "detected_count": 169,
+        "spearman_rho_vs_baseline": 0.9925,
+        "jaccard_vs_baseline": 0.7789
+      },
+      {
+        "max_samples": 512,
+        "contamination": 0.05,
+        "detected_count": 281,
+        "spearman_rho_vs_baseline": 0.9925,
+        "jaccard_vs_baseline": 0.6014
+      }
+    ],
+    "singapore": [
+      {
+        "max_samples": 64,
+        "contamination": 0.01,
+        "detected_count": 28,
+        "spearman_rho_vs_baseline": 0.9691,
+        "jaccard_vs_baseline": 0.2644
+      },
+      {
+        "max_samples": 64,
+        "contamination": 0.02,
+        "detected_count": 55,
+        "spearman_rho_vs_baseline": 0.9691,
+        "jaccard_vs_baseline": 0.4124
+      },
+      {
+        "max_samples": 64,
+        "contamination": 0.03,
+        "detected_count": 82,
+        "spearman_rho_vs_baseline": 0.9691,
+        "jaccard_vs_baseline": 0.5472
+      },
+      {
+        "max_samples": 64,
+        "contamination": 0.05,
+        "detected_count": 137,
+        "spearman_rho_vs_baseline": 0.9691,
+        "jaccard_vs_baseline": 0.4797
+      },
+      {
+        "max_samples": 128,
+        "contamination": 0.01,
+        "detected_count": 27,
+        "spearman_rho_vs_baseline": 0.9841,
+        "jaccard_vs_baseline": 0.3293
+      },
+      {
+        "max_samples": 128,
+        "contamination": 0.02,
+        "detected_count": 55,
+        "spearman_rho_vs_baseline": 0.9841,
+        "jaccard_vs_baseline": 0.593
+      },
+      {
+        "max_samples": 128,
+        "contamination": 0.03,
+        "detected_count": 82,
+        "spearman_rho_vs_baseline": 0.9841,
+        "jaccard_vs_baseline": 0.6907
+      },
+      {
+        "max_samples": 128,
+        "contamination": 0.05,
+        "detected_count": 137,
+        "spearman_rho_vs_baseline": 0.9841,
+        "jaccard_vs_baseline": 0.5423
+      },
+      {
+        "max_samples": 256,
+        "contamination": 0.01,
+        "detected_count": 28,
+        "spearman_rho_vs_baseline": 1.0,
+        "jaccard_vs_baseline": 0.3415
+      },
+      {
+        "max_samples": 256,
+        "contamination": 0.02,
+        "detected_count": 55,
+        "spearman_rho_vs_baseline": 1.0,
+        "jaccard_vs_baseline": 0.6707
+      },
+      {
+        "max_samples": 256,
+        "contamination": 0.03,
+        "detected_count": 82,
+        "spearman_rho_vs_baseline": 1.0,
+        "jaccard_vs_baseline": 1.0
+      },
+      {
+        "max_samples": 256,
+        "contamination": 0.05,
+        "detected_count": 137,
+        "spearman_rho_vs_baseline": 1.0,
+        "jaccard_vs_baseline": 0.5985
+      },
+      {
+        "max_samples": 512,
+        "contamination": 0.01,
+        "detected_count": 28,
+        "spearman_rho_vs_baseline": 0.9822,
+        "jaccard_vs_baseline": 0.3415
+      },
+      {
+        "max_samples": 512,
+        "contamination": 0.02,
+        "detected_count": 55,
+        "spearman_rho_vs_baseline": 0.9822,
+        "jaccard_vs_baseline": 0.631
+      },
+      {
+        "max_samples": 512,
+        "contamination": 0.03,
+        "detected_count": 82,
+        "spearman_rho_vs_baseline": 0.9822,
+        "jaccard_vs_baseline": 0.8636
+      },
+      {
+        "max_samples": 512,
+        "contamination": 0.05,
+        "detected_count": 137,
+        "spearman_rho_vs_baseline": 0.9822,
+        "jaccard_vs_baseline": 0.5985
+      }
+    ]
+  },
+  "top_cases": [
+    {
+      "city_name": "中国香港",
+      "currency": "HKD",
+      "listing_id": "1000426179384733357",
+      "neighbourhood": "Kwun Tong",
+      "room_type": "Entire home/apt",
+      "price_local": 88888.0,
+      "accommodates": 16,
+      "minimum_nights": 1,
+      "availability_365": 269,
+      "number_of_reviews_ltm": 0,
+      "host_listings_count": 3,
+      "anomaly_score": 0.6757,
+      "univariate_price_outlier": true,
+      "anomaly_category": "高价零评常年空置型",
+      "primary_driver": "可容纳人数"
+    },
+    {
+      "city_name": "中国香港",
+      "currency": "HKD",
+      "listing_id": "556913445113916071",
+      "neighbourhood": "Southern",
+      "room_type": "Entire home/apt",
+      "price_local": 13775.0,
+      "accommodates": 16,
+      "minimum_nights": 1,
+      "availability_365": 361,
+      "number_of_reviews_ltm": 13,
+      "host_listings_count": 2,
+      "anomaly_score": 0.6655,
+      "univariate_price_outlier": true,
+      "anomaly_category": "极端高价溢价偏离型",
+      "primary_driver": "可容纳人数"
+    },
+    {
+      "city_name": "中国香港",
+      "currency": "HKD",
+      "listing_id": "16400244",
+      "neighbourhood": "Yau Tsim Mong",
+      "room_type": "Shared room",
+      "price_local": 195.0,
+      "accommodates": 10,
+      "minimum_nights": 1,
+      "availability_365": 77,
+      "number_of_reviews_ltm": 68,
+      "host_listings_count": 15,
+      "anomaly_score": 0.6626,
+      "univariate_price_outlier": false,
+      "anomaly_category": "多维供需指标组合偏离型",
+      "primary_driver": "可容纳人数"
+    },
+    {
+      "city_name": "中国香港",
+      "currency": "HKD",
+      "listing_id": "611403912713999207",
+      "neighbourhood": "Southern",
+      "room_type": "Entire home/apt",
+      "price_local": 34438.0,
+      "accommodates": 16,
+      "minimum_nights": 1,
+      "availability_365": 365,
+      "number_of_reviews_ltm": 0,
+      "host_listings_count": 2,
+      "anomaly_score": 0.6589,
+      "univariate_price_outlier": true,
+      "anomaly_category": "高价零评常年空置型",
+      "primary_driver": "可容纳人数"
+    },
+    {
+      "city_name": "中国香港",
+      "currency": "HKD",
+      "listing_id": "1330380711981871103",
+      "neighbourhood": "Wan Chai",
+      "room_type": "Entire home/apt",
+      "price_local": 14301.33,
+      "accommodates": 16,
+      "minimum_nights": 3,
+      "availability_365": 343,
+      "number_of_reviews_ltm": 1,
+      "host_listings_count": 28,
+      "anomaly_score": 0.6559,
+      "univariate_price_outlier": true,
+      "anomaly_category": "极端高价溢价偏离型",
+      "primary_driver": "可容纳人数"
+    },
+    {
+      "city_name": "新加坡",
+      "currency": "SGD",
+      "listing_id": "4054698",
+      "neighbourhood": "Outram",
+      "room_type": "Hotel room",
+      "price_local": 30.94,
+      "accommodates": 12,
+      "minimum_nights": 92,
+      "availability_365": 365,
+      "number_of_reviews_ltm": 0,
+      "host_listings_count": 4,
+      "anomaly_score": 0.6533,
+      "univariate_price_outlier": false,
+      "anomaly_category": "超长最低租期限制型",
+      "primary_driver": "可容纳人数"
+    },
+    {
+      "city_name": "新加坡",
+      "currency": "SGD",
+      "listing_id": "13274269",
+      "neighbourhood": "Outram",
+      "room_type": "Hotel room",
+      "price_local": 27.84,
+      "accommodates": 13,
+      "minimum_nights": 92,
+      "availability_365": 365,
+      "number_of_reviews_ltm": 0,
+      "host_listings_count": 4,
+      "anomaly_score": 0.6469,
+      "univariate_price_outlier": false,
+      "anomaly_category": "超长最低租期限制型",
+      "primary_driver": "可容纳人数"
+    },
+    {
+      "city_name": "新加坡",
+      "currency": "SGD",
+      "listing_id": "4069756",
+      "neighbourhood": "Outram",
+      "room_type": "Hotel room",
+      "price_local": 27.84,
+      "accommodates": 12,
+      "minimum_nights": 92,
+      "availability_365": 365,
+      "number_of_reviews_ltm": 0,
+      "host_listings_count": 4,
+      "anomaly_score": 0.6458,
+      "univariate_price_outlier": false,
+      "anomaly_category": "超长最低租期限制型",
+      "primary_driver": "可容纳人数"
+    },
+    {
+      "city_name": "新加坡",
+      "currency": "SGD",
+      "listing_id": "1077066160280158672",
+      "neighbourhood": "Kallang",
+      "room_type": "Shared room",
+      "price_local": 35.0,
+      "accommodates": 1,
+      "minimum_nights": 1,
+      "availability_365": 348,
+      "number_of_reviews_ltm": 191,
+      "host_listings_count": 5,
+      "anomaly_score": 0.6452,
+      "univariate_price_outlier": false,
+      "anomaly_category": "多维供需指标组合偏离型",
+      "primary_driver": "对数近12月评论数"
+    },
+    {
+      "city_name": "新加坡",
+      "currency": "SGD",
+      "listing_id": "28794509",
+      "neighbourhood": "Kallang",
+      "room_type": "Hotel room",
+      "price_local": 24.86,
+      "accommodates": 10,
+      "minimum_nights": 92,
+      "availability_365": 365,
+      "number_of_reviews_ltm": 0,
+      "host_listings_count": 24,
+      "anomaly_score": 0.6394,
+      "univariate_price_outlier": false,
+      "anomaly_category": "超长最低租期限制型",
+      "primary_driver": "可容纳人数"
+    }
+  ],
+  "figures": [
+    "C:\\Users\\Auraro\\Desktop\\Data Mining\\outputs\\charts\\course_design\\iforest_01_flowchart.png",
+    "C:\\Users\\Auraro\\Desktop\\Data Mining\\outputs\\charts\\course_design\\iforest_02_score_distribution.png",
+    "C:\\Users\\Auraro\\Desktop\\Data Mining\\outputs\\charts\\course_design\\iforest_03_multivariate_scatter.png",
+    "C:\\Users\\Auraro\\Desktop\\Data Mining\\outputs\\charts\\course_design\\iforest_04_anomaly_profiles.png"
+  ],
+  "caveat": "孤立森林识别的是多维统计分布上的离群挂牌记录，代表潜在异常定价、特殊租期约束或极端规模化运营，不等同于违规欺诈定性结论。"
+}

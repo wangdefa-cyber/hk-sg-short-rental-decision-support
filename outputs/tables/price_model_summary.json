@@ -1,0 +1,84 @@
+{
+  "models": [
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "n_rows": 5490,
+      "train_rows": 4392,
+      "test_rows": 1098,
+      "target": "log1p(price_clean)",
+      "currency": "HKD",
+      "best_model": "random_forest",
+      "metrics": {
+        "linear_regression": {
+          "r2_log": 0.6832404007810113,
+          "mae_log": 0.356219860416733,
+          "rmse_log": 0.4748909588463933,
+          "r2_price": 0.3653678428170529,
+          "mae_price_local": 286.8845948075094,
+          "rmse_price_local": 613.0622185353606
+        },
+        "random_forest": {
+          "r2_log": 0.8364744579324529,
+          "mae_log": 0.23771738837113576,
+          "rmse_log": 0.3412100447558315,
+          "r2_price": 0.5605515876632947,
+          "mae_price_local": 211.5433315110342,
+          "rmse_price_local": 510.14949988116007
+        }
+      }
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "n_rows": 2671,
+      "train_rows": 2136,
+      "test_rows": 535,
+      "target": "log1p(price_clean)",
+      "currency": "SGD",
+      "best_model": "random_forest",
+      "metrics": {
+        "linear_regression": {
+          "r2_log": 0.6497581230482561,
+          "mae_log": 0.34639641242005265,
+          "rmse_log": 0.46446688087665167,
+          "r2_price": 0.5248533762507772,
+          "mae_price_local": 84.63690277965779,
+          "rmse_price_local": 142.2517549818816
+        },
+        "random_forest": {
+          "r2_log": 0.8031462706176874,
+          "mae_log": 0.24305204118699045,
+          "rmse_log": 0.34821104251708473,
+          "r2_price": 0.6865259950063087,
+          "mae_price_local": 61.60798999534256,
+          "rmse_price_local": 115.54324901562853
+        }
+      }
+    }
+  ],
+  "features": {
+    "numeric": [
+      "accommodates",
+      "bedrooms",
+      "beds",
+      "bathrooms_count",
+      "minimum_nights",
+      "number_of_reviews",
+      "review_scores_rating",
+      "availability_365",
+      "host_listings_count"
+    ],
+    "categorical": [
+      "room_type",
+      "neighbourhood"
+    ]
+  },
+  "charts": [
+    "outputs/charts/06_hong-kong_price_prediction.png",
+    "outputs/charts/06_singapore_price_prediction.png",
+    "outputs/charts/07_hong-kong_price_feature_importance.png",
+    "outputs/charts/07_singapore_price_feature_importance.png"
+  ],
+  "caveat": "模型预测的是平台挂牌价格的统计关联，不是真实成交价，也不能解释为因果效应。"
+}

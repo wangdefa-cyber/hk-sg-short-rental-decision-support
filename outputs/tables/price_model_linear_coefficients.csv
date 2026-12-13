@@ -1,0 +1,80 @@
+﻿feature,coefficient_log_price,city_key
+room_type_Entire home/apt,0.4930478748030838,hong-kong
+neighbourhood_Southern,0.2717225200329997,hong-kong
+neighbourhood_Central & Western,0.22011000127769217,hong-kong
+accommodates,0.21278395835707828,hong-kong
+neighbourhood_North,0.19935594149093455,hong-kong
+neighbourhood_Wong Tai Sin,0.1639635430306241,hong-kong
+neighbourhood_Kwun Tong,0.13610258336396117,hong-kong
+room_type_Hotel room,0.06929975042481591,hong-kong
+neighbourhood_Tai Po,0.03503178604893658,hong-kong
+room_type_Private room,0.034988718284361835,hong-kong
+neighbourhood_Wan Chai,0.0339639490846802,hong-kong
+bedrooms,0.032241752934191875,hong-kong
+neighbourhood_Eastern,0.023456600928534417,hong-kong
+review_scores_rating,0.023423037186360175,hong-kong
+neighbourhood_Islands,0.006771888122237782,hong-kong
+bathrooms_count,0.00550055853003788,hong-kong
+beds,-0.0011783923831305144,hong-kong
+availability_365,-0.017790817614275072,hong-kong
+number_of_reviews,-0.025667862328258316,hong-kong
+neighbourhood_Tuen Mun,-0.04474185347247456,hong-kong
+neighbourhood_Kowloon City,-0.0577671316251271,hong-kong
+neighbourhood_Yau Tsim Mong,-0.06516233136668943,hong-kong
+minimum_nights,-0.08806057330785014,hong-kong
+neighbourhood_Sai Kung,-0.10230138641408372,hong-kong
+neighbourhood_Yuen Long,-0.11776569454596024,hong-kong
+neighbourhood_Tsuen Wan,-0.12975490417396,hong-kong
+neighbourhood_Kwai Tsing,-0.13994983330328878,hong-kong
+neighbourhood_Sham Shui Po,-0.15637344465250613,hong-kong
+neighbourhood_Sha Tin,-0.27666223382651395,hong-kong
+host_listings_count,-0.4113001044329078,hong-kong
+room_type_Shared room,-0.5973363435122611,hong-kong
+room_type_Entire home/apt,0.5702796990327108,singapore
+neighbourhood_Southern Islands,0.5688406781042266,singapore
+neighbourhood_Orchard,0.5357391808260458,singapore
+neighbourhood_Museum,0.4898831034470794,singapore
+neighbourhood_Downtown Core,0.3690623872862969,singapore
+neighbourhood_Singapore River,0.3099944332563628,singapore
+neighbourhood_Tanglin,0.2337235477569805,singapore
+accommodates,0.23355149127023678,singapore
+room_type_Hotel room,0.18896432597814627,singapore
+neighbourhood_infrequent_sklearn,0.15850089698372355,singapore
+neighbourhood_Bukit Batok,0.1253124289182553,singapore
+neighbourhood_Rochor,0.11496699634340697,singapore
+neighbourhood_Newton,0.10285925906848654,singapore
+neighbourhood_Bukit Merah,0.10249834086911523,singapore
+room_type_Private room,0.09921022837322416,singapore
+neighbourhood_Queenstown,0.09529827746970966,singapore
+bedrooms,0.09516014087569688,singapore
+neighbourhood_Marine Parade,0.09207020724614004,singapore
+neighbourhood_Jurong East,0.08426416180174516,singapore
+host_listings_count,0.06333719987231236,singapore
+neighbourhood_Clementi,0.06298203661190337,singapore
+neighbourhood_Ang Mo Kio,0.04899340043347061,singapore
+review_scores_rating,0.035739759772019916,singapore
+neighbourhood_Novena,0.024426047137745745,singapore
+neighbourhood_Outram,0.007115584614329062,singapore
+neighbourhood_Serangoon,-0.0004972269409839451,singapore
+availability_365,-0.0073803093329320064,singapore
+neighbourhood_Bukit Timah,-0.011580220341117609,singapore
+beds,-0.02042530765441219,singapore
+neighbourhood_Toa Payoh,-0.03520788820339905,singapore
+number_of_reviews,-0.03935893464529781,singapore
+bathrooms_count,-0.061576984202302745,singapore
+neighbourhood_Pasir Ris,-0.09182244280085512,singapore
+neighbourhood_Punggol,-0.09296279948986375,singapore
+neighbourhood_Hougang,-0.11145690996298177,singapore
+neighbourhood_Jurong West,-0.1459864875913531,singapore
+neighbourhood_Bukit Panjang,-0.1786942979993192,singapore
+neighbourhood_River Valley,-0.18515633689766672,singapore
+neighbourhood_Bedok,-0.19951643117659854,singapore
+neighbourhood_Woodlands,-0.20191662050159997,singapore
+neighbourhood_Tampines,-0.23999263131741916,singapore
+minimum_nights,-0.2973499642219832,singapore
+neighbourhood_Geylang,-0.30904723224856734,singapore
+neighbourhood_Kallang,-0.34344532815794404,singapore
+neighbourhood_Bishan,-0.3548959454187646,singapore
+neighbourhood_Choa Chu Kang,-0.5078845018719903,singapore
+neighbourhood_Yishun,-0.5164676672545825,singapore
+room_type_Shared room,-0.8584542533838884,singapore

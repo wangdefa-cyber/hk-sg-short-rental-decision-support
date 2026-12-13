@@ -1,0 +1,20 @@
+{
+  "district_rows": 73,
+  "cluster_rows": 21,
+  "noise": {
+    "hong-kong": 511,
+    "singapore": 583
+  },
+  "clusters": {
+    "hong-kong": 11,
+    "singapore": 10
+  },
+  "rules": {
+    "eps_km": 0.5,
+    "min_samples": 20,
+    "projected_crs": {
+      "hong-kong": "EPSG:32650",
+      "singapore": "EPSG:32648"
+    }
+  }
+}

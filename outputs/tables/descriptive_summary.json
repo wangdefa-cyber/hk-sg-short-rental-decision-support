@@ -1,0 +1,46 @@
+{
+  "tables": {
+    "descriptive_statistics.csv": "outputs\\tables\\descriptive_statistics.csv",
+    "district_summary.csv": "outputs\\tables\\district_summary.csv",
+    "room_type_summary.csv": "outputs\\tables\\room_type_summary.csv",
+    "host_type_summary.csv": "outputs\\tables\\host_type_summary.csv",
+    "review_monthly_by_city.csv": "outputs\\tables\\review_monthly_by_city.csv"
+  },
+  "charts": [
+    "outputs/charts/01_city_listing_count.png",
+    "outputs/charts/02_room_type_share.png",
+    "outputs/charts/03_price_distribution.png"
+  ],
+  "city_summary": [
+    {
+      "city_key": "hong-kong",
+      "city_name": "香港",
+      "snapshot_date": "2026-09-20",
+      "currency_code": "HKD",
+      "listing_count": 6614,
+      "host_count": 1533,
+      "entire_home_share": 0.377381,
+      "private_room_share": 0.605231,
+      "price_median_local": 475.0,
+      "price_mean_local": 720.0884,
+      "review_score_mean": 4.5123,
+      "review_count_total": 122715,
+      "professional_host_share": 0.730723
+    },
+    {
+      "city_key": "singapore",
+      "city_name": "新加坡",
+      "snapshot_date": "2026-09-23",
+      "currency_code": "SGD",
+      "listing_count": 3208,
+      "host_count": 761,
+      "entire_home_share": 0.38404,
+      "private_room_share": 0.569514,
+      "price_median_local": 202.83,
+      "price_mean_local": 253.0756,
+      "review_score_mean": 4.5394,
+      "review_count_total": 46000,
+      "professional_host_share": 0.707294
+    }
+  ]
+}
