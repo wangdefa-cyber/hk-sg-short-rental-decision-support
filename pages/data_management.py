@@ -14,33 +14,32 @@ from src.ui import city_selector, load_json, page_header
 
 
 def render() -> None:
-    page_header("数据管理中心", "检查数据版本、上传真实原始文件并重建分析仓库")
+    page_header(
+        "数据管理中心",
+        "检查原始数据版本、上传新快照并按需重建本地 Parquet/SQLite 分析仓库",
+        badge="后台运维 · 数据仓库",
+        badge_tone="slate",
+    )
 
     with st.container(border=True):
         left, right = st.columns(2)
         with left:
-            st.subheader("Inside Airbnb 文件状态")
+            st.markdown("#### Inside Airbnb 文件状态")
             manifest = load_json("data_manifest.json")
             st.metric("已登记文件", f"{len(manifest['inside_airbnb'])} / 10", border=True)
-            st.caption("文件清单包含来源 URL、快照日期、大小和 SHA256。")
-            rows = pd.DataFrame(manifest["inside_airbnb"])
-            st.dataframe(
-                rows[["city", "snapshot_date", "original_filename", "size_bytes", "status"]],
-                width="stretch",
-                hide_index=True,
-                height=300,
-            )
+            rows = pd.DataFrame(manifest["inside_airbnb"])[["city", "snapshot_date", "original_filename", "size_bytes", "status"]].copy()
+            rows.columns = ["城市", "快照日期", "原始文件名", "字节数", "状态"]
+            st.dataframe(rows, width="stretch", hide_index=True, height=280)
         with right:
-            st.subheader("Google Trends 文件状态")
+            st.markdown("#### Google Trends 文件状态")
             trends = load_json("outputs/tables/google_trends_status.json")
             available = sum(item.get("status") in {"present", "parsed"} for item in trends)
             st.metric("已导入并解析", f"{available} / {len(trends)}", border=True)
-            st.dataframe(pd.DataFrame(trends), width="stretch", hide_index=True, height=300)
-            st.caption("需求趋势数据按实际导入文件展示，未提供的文件保持缺失状态。")
+            st.dataframe(pd.DataFrame(trends), width="stretch", hide_index=True, height=280)
 
     upload_left, upload_right = st.columns(2)
     with upload_left, st.container(border=True):
-        st.subheader("上传 Inside Airbnb 原始数据")
+        st.markdown("#### 上传 Inside Airbnb 原始数据")
         selected_city = city_selector("upload_city", "原始数据城市")
         if selected_city is None:
             st.warning("请选择一个城市。")
@@ -76,7 +75,7 @@ def render() -> None:
                 st.cache_data.clear()
 
     with upload_right, st.container(border=True):
-        st.subheader("上传 Google Trends")
+        st.markdown("#### 上传 Google Trends")
         st.caption("支持文件名：" + "、".join(f"`{name}`" for name in GOOGLE_TRENDS_SPECS))
         trend_overwrite = st.checkbox("允许覆盖同名趋势文件", value=False, key="trend_overwrite")
         trend_uploaded = st.file_uploader(
@@ -108,27 +107,17 @@ def render() -> None:
             st.cache_data.clear()
 
     with st.container(border=True):
-        st.subheader("数据处理与仓库重建")
-        st.caption("重建会重新生成 Parquet/SQLite 数据仓库并解析 Google Trends；K-Means、房价模型、供需匹配等下游结果需运行完整分析流水线更新。该操作不会覆盖最终 Word 报告。")
+        st.markdown("#### 数据处理与仓库重建")
+        st.caption("重建会更新 Parquet/SQLite 数仓并解析 Google Trends；完整模型结果请通过根目录 `02_重建数据与结果.bat` 更新。")
         c1, c2, c3 = st.columns(3)
         with c1:
-            if st.button(
-                "重新运行数据审查",
-                icon=":material/fact_check:",
-                width="stretch",
-                key="run_audit",
-            ):
+            if st.button("重新运行数据审查", icon=":material/fact_check:", width="stretch", key="run_audit"):
                 with st.spinner("正在检查文件、缺失值和重复记录..."):
                     data_audit.main()
                 st.success("数据审查完成。")
                 st.cache_data.clear()
         with c2:
-            if st.button(
-                "重建分析数据仓库",
-                icon=":material/database:",
-                width="stretch",
-                key="run_warehouse",
-            ):
+            if st.button("重建分析数据仓库", icon=":material/database:", width="stretch", key="run_warehouse"):
                 with st.spinner("正在清洗、集成并写入 Parquet/SQLite..."):
                     data_integrator.build_warehouse()
                     if any(
@@ -139,12 +128,7 @@ def render() -> None:
                 st.success("数据仓库和 Google Trends 分析结果已重建；下游分析结果未自动重算。")
                 st.cache_data.clear()
         with c3:
-            if st.button(
-                "解析 Google Trends",
-                icon=":material/query_stats:",
-                width="stretch",
-                key="run_trends",
-            ):
+            if st.button("解析 Google Trends", icon=":material/query_stats:", width="stretch", key="run_trends"):
                 with st.spinner("正在识别 CSV 表头并转为长表..."):
                     result = demand_analysis.analyze()
                 if result["status"] == "parsed":
@@ -153,7 +137,7 @@ def render() -> None:
                     st.warning(result["message"])
                 st.cache_data.clear()
 
-    with st.expander("查看数据仓库质量摘要", expanded=False):
+    with st.expander("查看数据仓库质量摘要 JSON", expanded=False):
         quality = load_json("outputs/tables/warehouse_quality.json")
         st.json(quality)
 

@@ -69,12 +69,10 @@ def _build_summary() -> str:
     return "\n".join(lines)
 
 
-
-
 def _render_download_group(files) -> None:
     with st.container(border=True):
         for label, path, mime in files:
-            left, right = st.columns([3, 1])
+            left, right = st.columns([3.2, 1])
             with left:
                 st.markdown(f"**{label}**")
                 st.caption(path.relative_to(PROJECT_ROOT).as_posix())
@@ -94,13 +92,18 @@ def _render_download_group(files) -> None:
 
 
 def render() -> None:
-    page_header("研究报告中心", "下载真实分析结果、图表、数据和报告支撑材料")
+    page_header(
+        "研究报告中心",
+        "一站式下载课程设计最终报告、多维分析表、交互看板与结果 CSV",
+        badge="交付中心 · 报告与导出",
+        badge_tone="slate",
+    )
     summary = _build_summary()
     report_path = PROJECT_ROOT / "outputs" / "reports" / "分析摘要.md"
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(summary, encoding="utf-8")
 
-    with st.expander("查看分析摘要", expanded=False):
+    with st.expander("展开预览自动生成的分析摘要", expanded=False):
         st.markdown(summary)
 
     report_files = [
@@ -110,7 +113,7 @@ def render() -> None:
         ("ECharts 交互看板", PROJECT_ROOT / "outputs" / "charts" / "echarts" / "dashboard.html", "text/html"),
         ("课程中期报告 DOCX", PROJECT_ROOT / "report" / "数据挖掘课程中期报告_香港新加坡短租分析_最终版.docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
         ("课程中期报告 PDF", PROJECT_ROOT / "report" / "数据挖掘课程中期报告_香港新加坡短租分析_最终版.pdf", "application/pdf"),
-        ("分析摘要", report_path, "text/markdown"),
+        ("分析摘要 Markdown", report_path, "text/markdown"),
     ]
     data_files = [
         ("Gephi 网络 GEXF", PROJECT_ROOT / "outputs" / "gephi" / "host_listing_neighbourhood.gexf", "application/xml"),
@@ -129,26 +132,26 @@ def render() -> None:
     with data_tab:
         _render_download_group(data_files)
 
-    st.subheader("结果表下载")
-    table_files = sorted((PROJECT_ROOT / "outputs" / "tables").glob("*.csv"))
-    selected = st.selectbox("选择结果表", [path.name for path in table_files])
-    selected_path = PROJECT_ROOT / "outputs" / "tables" / selected
-    st.download_button(
-        "下载当前结果表",
-        data=selected_path.read_bytes(),
-        file_name=selected_path.name,
-        mime="text/csv",
-        icon=":material/download:",
-        width="stretch",
-        key="download_selected_table",
-    )
-    st.dataframe(
-        pd.read_csv(selected_path).head(200),
-        width="stretch",
-        hide_index=True,
-        height=460,
-    )
-    show_source("下载文件均来自本次分析结果，数据口径见表与图注。")
+    with st.container(border=True):
+        st.markdown("#### 结果表在线预览与下载")
+        table_files = sorted((PROJECT_ROOT / "outputs" / "tables").glob("*.csv"))
+        c_sel, c_btn = st.columns([3, 1])
+        with c_sel:
+            selected = st.selectbox("选择结果表", [path.name for path in table_files], label_visibility="collapsed")
+        selected_path = PROJECT_ROOT / "outputs" / "tables" / selected
+        with c_btn:
+            st.download_button(
+                "下载当前 CSV",
+                data=selected_path.read_bytes(),
+                file_name=selected_path.name,
+                mime="text/csv",
+                icon=":material/download:",
+                width="stretch",
+                key="download_selected_table",
+            )
+        st.dataframe(pd.read_csv(selected_path).head(200), width="stretch", hide_index=True, height=380)
+
+    show_source("下载文件均来自本次真实分析结果，数据口径见对应报告章节与表注。")
 
 
 render()

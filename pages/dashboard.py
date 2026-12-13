@@ -1,4 +1,4 @@
-"""Dashboard page."""
+"""Dashboard overview page."""
 
 from __future__ import annotations
 
@@ -6,8 +6,12 @@ import plotly.express as px
 import streamlit as st
 
 from src.ui import (
+    CITY_COLORS,
     CITY_NAMES,
+    ROOM_COLORS,
     city_data,
+    insight_banner,
+    isolation_forest_summary,
     listing_data,
     metric_card,
     monthly_review_data,
@@ -17,57 +21,83 @@ from src.ui import (
     show_source,
 )
 
-ROOM_COLORS = {
-    "整套房源": "#59c3c3",
-    "独立房间": "#f39c6b",
-    "酒店房间": "#8e7dbe",
-    "合住房间": "#f7d060",
-}
 
 def render() -> None:
-    page_header("项目总览", "香港与新加坡短租市场的供给结构、价格、口碑和预测分析")
+    page_header(
+        "香港与新加坡短租市场总览",
+        "一页看清双城房源规模、房型结构与需求热度，并按角色直达决策与分析模块",
+        badge="核心总览 · 双城决策看板",
+        badge_tone="accent",
+    )
+
     city = city_data()
     listings = listing_data()
     room = room_data()
     monthly = monthly_review_data()
     monthly["city_name"] = monthly["city_key"].map(CITY_NAMES)
+    iforest = isolation_forest_summary()
 
     total_listings = int(city["listing_count"].sum())
     total_hosts = int(city["host_count"].sum())
     total_reviews = int(city["review_count_total"].sum())
     avg_rating = listings["review_scores_rating"].mean()
+
     cols = st.columns(4)
     with cols[0]:
-        metric_card("房源总量", f"{total_listings:,}", "两城快照合计")
+        metric_card("两城房源总量", f"{total_listings:,}", "Inside Airbnb 清洗后快照合计")
     with cols[1]:
-        metric_card("房东数量", f"{total_hosts:,}", "按城市内 host_id 去重")
+        metric_card("活跃房东数", f"{total_hosts:,}", "按城市内 host_id 去重")
     with cols[2]:
-        metric_card("历史评论", f"{total_reviews:,}", "房源快照评论字段合计")
+        metric_card("累计历史评论", f"{total_reviews:,}", "用于反映历史入住活跃度")
     with cols[3]:
-        metric_card("平均评分", f"{avg_rating:.2f} / 5", "仅对非缺失评分求均值")
+        metric_card("综合平均评分", f"{avg_rating:.2f} / 5", "非缺失评分样本均值")
 
-    st.divider()
-    st.caption("图表支持悬停查看、缩放、框选、重置，并可从工具栏导出 PNG。")
-    c1, c2 = st.columns([1, 1])
-    with c1:
+    hk = city[city["city_key"] == "hong-kong"].iloc[0]
+    sg = city[city["city_key"] == "singapore"].iloc[0]
+    hk_anom = iforest.get("metrics", {}).get("hong-kong", {}).get("anomaly_count", 0)
+    sg_anom = iforest.get("metrics", {}).get("singapore", {}).get("anomaly_count", 0)
+
+    bullets = [
+        f"<strong>规模与结构：</strong>香港房源量是新加坡的 <strong>{hk['listing_count'] / sg['listing_count']:.2f} 倍</strong>；两城均以独立房间为主（香港 {hk['private_room_share']:.1%} / 新加坡 {sg['private_room_share']:.1%}）。",
+        f"<strong>价格基线：</strong>香港中位数 <strong>{hk['price_median_local']:,.0f} HKD/晚</strong>，新加坡 <strong>{sg['price_median_local']:,.0f} SGD/晚</strong>（币种不同，分别在本币口径内建模）。",
+    ]
+    if hk_anom or sg_anom:
+        bullets.append(
+            f"<strong>风险预警：</strong>孤立森林算法共识别出 <strong>{hk_anom + sg_anom} 套</strong>多维异常定价/空置房源（香港 {hk_anom} 套 / 新加坡 {sg_anom} 套），可在「数据挖掘实验室」或「经营决策中心」查看。"
+        )
+    insight_banner("核心结论速览", bullets, tone="coral")
+
+    nav1, nav2, nav3 = st.columns(3)
+    with nav1, st.container(border=True):
+        st.markdown("**房东 / 投资者入口**")
+        st.caption("输入社区、房型与人数，直接获取建议定价区间与竞品分布")
+        st.page_link("pages/decision_center.py", label="进入经营决策中心 →", icon=":material/lightbulb:")
+    with nav2, st.container(border=True):
+        st.markdown("**平台运营入口**")
+        st.caption("定位高潜力与高竞争社区，查看供需四象限与趋势波动")
+        st.page_link("pages/matching_analysis.py", label="进入供需匹配分析 →", icon=":material/compare_arrows:")
+    with nav3, st.container(border=True):
+        st.markdown("**模型与答辩验收入口**")
+        st.caption("查看聚类、房价预测、孤立森林异常检测与关联规则实证")
+        st.page_link("pages/mining_lab.py", label="进入数据挖掘实验室 →", icon=":material/science:")
+
+    st.markdown("")
+    c1, c2 = st.columns(2)
+    with c1, st.container(border=True):
         fig = px.bar(
             city,
             x="city_name",
             y="listing_count",
             color="city_name",
-            color_discrete_sequence=["#59c3c3", "#f39c6b"],
+            color_discrete_map=CITY_COLORS,
             text="listing_count",
-            title="香港与新加坡房源总量",
-            template="plotly_dark",
+            title="香港与新加坡房源总量对比",
         )
-        fig.update_layout(showlegend=False, height=380, xaxis_title="城市", yaxis_title="房源数")
-        render_chart(
-            fig,
-            key="dashboard_listing_count",
-            alt="香港与新加坡房源总量对比柱状图",
-            height=380,
-        )
-    with c2:
+        fig.update_traces(texttemplate="%{text:,}", textposition="outside")
+        fig.update_layout(showlegend=False, xaxis_title="", yaxis_title="房源数")
+        render_chart(fig, key="dashboard_listing_count", alt="香港与新加坡房源总量对比柱状图", height=350)
+
+    with c2, st.container(border=True):
         fig = px.bar(
             room,
             x="city_name",
@@ -75,68 +105,59 @@ def render() -> None:
             color="room_type_cn",
             color_discrete_map=ROOM_COLORS,
             barmode="stack",
-            title="房型结构占比",
-            template="plotly_dark",
+            title="双城房型结构占比",
         )
-        fig.update_layout(yaxis_tickformat=".0%", height=380, xaxis_title="城市", yaxis_title="房型占比", legend_title="房型")
-        render_chart(
-            fig,
-            key="dashboard_room_mix",
-            alt="香港与新加坡整套房源、独立房间等房型结构占比",
-            height=380,
-        )
+        fig.update_layout(yaxis_tickformat=".0%", xaxis_title="", yaxis_title="占比", legend_title="房型")
+        render_chart(fig, key="dashboard_room_mix", alt="香港与新加坡整套房源、独立房间等房型结构占比", height=350)
 
-    c3, c4 = st.columns([1.3, 1])
-    with c3:
+    c3, c4 = st.columns([1.35, 1])
+    with c3, st.container(border=True):
         fig = px.line(
             monthly,
             x="year_month",
             y="review_count",
             color="city_name",
-            title="月度评论活跃度",
-            template="plotly_dark",
+            color_discrete_map=CITY_COLORS,
+            title="月度评论活跃度趋势",
         )
-        fig.update_layout(height=390, xaxis_title="年月", yaxis_title="评论数", legend_title="城市")
-        render_chart(
-            fig,
-            key="dashboard_review_activity",
-            alt="香港与新加坡月度评论数量变化折线图",
-            height=390,
-        )
-    with c4:
-        display = city[["city_name", "listing_count", "host_count", "entire_home_share", "private_room_share", "price_median_local", "review_score_mean", "professional_host_share"]].copy()
+        fig.update_layout(xaxis_title="年月", yaxis_title="评论数", legend_title="城市")
+        render_chart(fig, key="dashboard_review_activity", alt="香港与新加坡月度评论数量变化折线图", height=350)
+
+    with c4, st.container(border=True):
+        st.markdown("**双城核心指标对照**")
+        display = city[[
+            "city_name",
+            "listing_count",
+            "host_count",
+            "entire_home_share",
+            "private_room_share",
+            "price_median_local",
+            "review_score_mean",
+            "professional_host_share",
+        ]].copy()
         display = display.rename(
             columns={
                 "city_name": "城市",
                 "listing_count": "房源数",
                 "host_count": "房东数",
                 "entire_home_share": "整套占比",
-                "private_room_share": "独立房间占比",
-                "price_median_local": "价格中位数（本币）",
+                "private_room_share": "独立房占比",
+                "price_median_local": "价格中位数",
                 "review_score_mean": "平均评分",
-                "professional_host_share": "专业房东占比",
+                "professional_host_share": "专业房东",
             }
         )
-        for column in ("整套占比", "独立房间占比", "专业房东占比"):
-            display[column] = (display[column] * 100).round(2).astype(str) + "%"
-        display["价格中位数（本币）"] = display["价格中位数（本币）"].round(2)
-        display["平均评分"] = display["平均评分"].round(3)
-        st.subheader("城市核心对比")
-        st.dataframe(display, width="stretch", hide_index=True, height=390)
+        for column in ("整套占比", "独立房占比", "专业房东"):
+            display[column] = (display[column] * 100).round(1).astype(str) + "%"
+        display["价格中位数"] = display["价格中位数"].round(0).astype(int)
+        display["平均评分"] = display["平均评分"].round(2)
+        st.dataframe(display, width="stretch", hide_index=True, height=115)
+        st.caption(
+            f"香港专业房东占比 {hk['professional_host_share']:.1%}，新加坡 {sg['professional_host_share']:.1%}；"
+            "图表均支持悬停查看明细与右上角导出 PNG。"
+        )
 
-    hk = city[city["city_key"] == "hong-kong"].iloc[0]
-    sg = city[city["city_key"] == "singapore"].iloc[0]
-    with st.container(border=True):
-        st.subheader("关键发现")
-        st.markdown(
-            f"- 香港房源总量为新加坡的 **{hk['listing_count'] / sg['listing_count']:.2f} 倍**；"
-            f"两城均以独立房间为主，香港独立房间占比 **{hk['private_room_share']:.1%}**，新加坡 **{sg['private_room_share']:.1%}**。"
-        )
-        st.markdown(
-            f"- 价格中位数分别为 **{hk['price_median_local']:.2f} HKD/晚** 与 **{sg['price_median_local']:.2f} SGD/晚**；"
-            "两者币种不同，不能直接比较绝对高低。"
-        )
-    show_source("Inside Airbnb 2026-09 快照；评论量和价格均来自真实清洗数据。")
+    show_source("Inside Airbnb 2026-09 快照；所有统计指标均来自项目清洗后的真实数据仓库。")
 
 
 render()
