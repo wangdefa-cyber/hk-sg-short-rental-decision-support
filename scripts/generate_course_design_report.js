@@ -618,7 +618,7 @@ bodyChildren.push(...figure(path.join(CHART, '09_hong-kong_supply_demand.png'), 
 bodyChildren.push(...figure(path.join(CHART, '09_singapore_supply_demand.png'), '图 3-12  新加坡社区供需匹配四象限分布', '新加坡各社区供给指数 S 与需求代理指数 D 四象限图。', 490));
 
 bodyChildren.push(h('3.6.2  Streamlit 交互式经营决策支持系统', 3));
-bodyChildren.push(body('基于上述数据仓库与挖掘模型，本组采用 Streamlit 构建了包含“项目总览、数据管理中心、市场供给分析、需求关注分析、数据挖掘实验室、供需匹配分析、经营决策中心、研究报告中心”八个功能页面的交互式决策支持系统（app.py）。系统采用本地 GeoJSON 社区边界渲染空间地图，支持动态筛选与可解释经营定价建议生成，全部八个页面均通过 AppTest 自动化回归测试。'));
+bodyChildren.push(body('基于上述数据仓库与挖掘模型，本组采用 Streamlit 构建了面向房东决策、平台运营洞察与模型验收三类角色的交互式决策支持系统（app.py），涵盖“核心总览与决策、市场供需洞察、模型与后台管理”三大分组共八个功能页面。系统采用现代浅色商业看板设计，全面提供香港 18 区与新加坡 42 个规划区的中英对照标注、本地 GeoJSON 社区边界空间地图、孤立森林异常定价预警与可解释经营建议生成，全部八个页面均通过 AppTest 自动化回归测试。'));
 bodyChildren.push(...processPair(
   path.join(CHART, '12_streamlit_dashboard.png'), '图 3-13a  Streamlit 决策系统：项目总览页面',
   path.join(CHART, '13_streamlit_supply.png'), '图 3-13b  Streamlit 决策系统：市场供给分析页面'
