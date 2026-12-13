@@ -24,7 +24,9 @@ analysis:
   supply_demand_epsilon: 0.000001
 
 report:
-  template: docs/DM课程中期报告-模板-2026-10.doc
+  template: docs/DM课程设计报告-模板-2026-12.doc
+  final_docx: report/数据挖掘课程设计报告_香港新加坡短租分析_最终版.docx
+  final_pdf: report/数据挖掘课程设计报告_香港新加坡短租分析_最终版.pdf
   formal_city_names:
     hong-kong: 中国香港
     singapore: 新加坡
