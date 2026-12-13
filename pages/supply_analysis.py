@@ -11,6 +11,7 @@ from src.ui import (
     add_neighbourhood_boundaries,
     city_selector,
     currency_for,
+    format_neighbourhood,
     listing_data,
     metric_card,
     page_header,
@@ -62,6 +63,7 @@ def render() -> None:
                 "社区",
                 districts,
                 default=[],
+                format_func=format_neighbourhood,
                 placeholder="默认全部社区（可多选）",
                 key="supply_districts",
                 wrap=True,
@@ -145,10 +147,11 @@ def render() -> None:
             median_price=("price_clean", "median"),
         )
         district = district.sort_values("listing_count", ascending=False).head(15).sort_values("listing_count")
+        district["neighbourhood_label"] = district["neighbourhood"].map(format_neighbourhood)
         fig = px.bar(
             district,
             x="listing_count",
-            y="neighbourhood",
+            y="neighbourhood_label",
             orientation="h",
             title="热门供给社区 Top 15",
             color_discrete_sequence=["#0F766E"],
@@ -166,13 +169,14 @@ def render() -> None:
         if map_data.empty:
             st.info("当前筛选结果没有可用于地图展示的有效坐标。")
         else:
+            map_data["neighbourhood_label"] = map_data["neighbourhood"].map(format_neighbourhood)
             try:
                 fig = px.scatter_geo(
                     map_data,
                     lat="latitude",
                     lon="longitude",
                     color="room_type_cn",
-                    hover_name="neighbourhood",
+                    hover_name="neighbourhood_label",
                     hover_data={"price_clean": ":,.2f", "review_scores_rating": ":.2f", "latitude": False, "longitude": False},
                     fitbounds="locations",
                     title="房源空间分布（本地社区边界）",
@@ -196,7 +200,7 @@ def render() -> None:
                     x="longitude",
                     y="latitude",
                     color="room_type_cn",
-                    hover_name="neighbourhood",
+                    hover_name="neighbourhood_label",
                     title="经纬度散点图",
                     color_discrete_map=ROOM_COLORS,
                 )

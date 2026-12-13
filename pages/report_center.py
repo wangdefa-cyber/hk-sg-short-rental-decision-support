@@ -8,6 +8,7 @@ import streamlit as st
 from src.config import PROJECT_ROOT
 from src.ui import (
     city_data,
+    format_neighbourhood,
     page_header,
     price_model_summary,
     show_source,
@@ -52,7 +53,7 @@ def _build_summary() -> str:
     else:
         for row in opportunities.itertuples():
             lines.append(
-                f"- {row.city_name} · {row.neighbourhood}：M={row.match_index:.3f}，S={row.supply_index:.3f}，D={row.demand_index:.3f}，房源 {row.listing_count} 套。"
+                f"- {row.city_name} · {format_neighbourhood(row.neighbourhood)}：M={row.match_index:.3f}，S={row.supply_index:.3f}，D={row.demand_index:.3f}，房源 {row.listing_count} 套。"
             )
     lines += [
         "",

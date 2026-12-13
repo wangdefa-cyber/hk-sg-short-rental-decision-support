@@ -15,6 +15,7 @@ from src.ui import (
     course_design_summary,
     currency_for,
     feature_importance,
+    format_neighbourhood,
     isolation_forest_anomalies,
     isolation_forest_summary,
     llm_association_summary,
@@ -153,6 +154,7 @@ def render() -> None:
 
             st.markdown("")
             city_anom = anomalies[anomalies["city_key"] == city_key].copy()
+            city_anom["neighbourhood_label"] = city_anom["neighbourhood"].map(format_neighbourhood)
             left, right = st.columns([1, 1.25])
             with left, st.container(border=True):
                 cat_df = city_anom["anomaly_category"].value_counts().reset_index()
@@ -178,7 +180,7 @@ def render() -> None:
                     color="anomaly_category",
                     color_discrete_sequence=CHART_COLORS,
                     log_x=True,
-                    hover_name="neighbourhood",
+                    hover_name="neighbourhood_label",
                     hover_data={"price_local": ":,.0f", "minimum_nights": True, "availability_365": True, "primary_driver": True},
                     title=f"{city_name}异常评分与挂牌价分布",
                 )
@@ -188,7 +190,7 @@ def render() -> None:
             with st.container(border=True):
                 st.markdown("#### 典型异常房源清单（按异常评分降序 Top 20）")
                 show_cols = city_anom.sort_values("anomaly_score", ascending=False).head(20)[[
-                    "neighbourhood",
+                    "neighbourhood_label",
                     "room_type",
                     "price_local",
                     "accommodates",
@@ -250,9 +252,10 @@ def render() -> None:
             "data/processed/fact_listing_spatial.parquet",
             columns=["city_key", "latitude", "longitude", "spatial_cluster", "spatial_cluster_label", "price_clean", "neighbourhood"],
         )
-        points = points[(points["city_key"] == city_key) & points["latitude"].notna() & points["longitude"].notna()]
+        points = points[(points["city_key"] == city_key) & points["latitude"].notna() & points["longitude"].notna()].copy()
         if len(points) > 4000:
             points = points.sample(4000, random_state=42)
+        points["neighbourhood_label"] = points["neighbourhood"].map(format_neighbourhood)
 
         with st.container(border=True):
             try:
@@ -262,7 +265,7 @@ def render() -> None:
                     lon="longitude",
                     color="spatial_cluster_label",
                     color_discrete_sequence=CHART_COLORS,
-                    hover_name="neighbourhood",
+                    hover_name="neighbourhood_label",
                     hover_data={"price_clean": ":,.2f", "latitude": False, "longitude": False},
                     fitbounds="locations",
                     title=f"{city_name} DBSCAN 空间集聚分布",
@@ -280,13 +283,14 @@ def render() -> None:
 
     with tabs[5]:
         district = load_csv("outputs/tables/host_competition_district.csv")
-        district = district[district["city_key"] == city_key].sort_values("hhi", ascending=False)
+        district = district[district["city_key"] == city_key].sort_values("hhi", ascending=False).copy()
+        district["neighbourhood_label"] = district["neighbourhood"].map(format_neighbourhood)
         with st.container(border=True):
             top_hhi = district.head(15).sort_values("hhi")
             fig = px.bar(
                 top_hhi,
                 x="hhi",
-                y="neighbourhood",
+                y="neighbourhood_label",
                 orientation="h",
                 title=f"{city_name}社区房东集中度 HHI Top 15",
                 color_discrete_sequence=["#E03A58"],
@@ -295,7 +299,9 @@ def render() -> None:
             render_chart(fig, key="mining_host_concentration", alt=f"{city_name}社区房东集中度 HHI 排名", height=480)
 
         with st.expander("展开查看各社区 HHI 与 Gini 明细", expanded=False):
-            st.dataframe(district, width="stretch", hide_index=True)
+            district_show = district.copy()
+            district_show["neighbourhood"] = district_show["neighbourhood_label"]
+            st.dataframe(district_show.drop(columns=["neighbourhood_label"]), width="stretch", hide_index=True)
             st.caption("HHI 与 Gini 仅反映平台房源在房东之间的集中程度，不代表真实市场垄断结论。")
 
     show_source("K-Means、随机森林、孤立森林、FP-Growth、DBSCAN 与 HHI 结果均由项目代码基于真实数据生成，详见 outputs/tables。")

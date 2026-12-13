@@ -9,6 +9,7 @@ from src.decision_engine import available_options, recommend
 from src.ui import (
     CITY_NAMES,
     city_selector,
+    format_neighbourhood,
     isolation_forest_anomalies,
     listing_data,
     page_header,
@@ -38,6 +39,7 @@ def render() -> None:
             district = st.selectbox(
                 "社区",
                 options["neighbourhoods"][city_key],
+                format_func=format_neighbourhood,
                 key="decision_district",
             )
         with second:
@@ -94,7 +96,7 @@ def render() -> None:
     st.markdown("")
     left, right = st.columns([1.05, 1.15])
     with left, st.container(border=True):
-        st.markdown(f"#### 经营判断 · {CITY_NAMES[city_key]} {result['neighbourhood']}")
+        st.markdown(f"#### 经营判断 · {CITY_NAMES[city_key]} {format_neighbourhood(result['neighbourhood'])}")
         st.caption(f"社区供需定位：**{result['strategy']}** · 货币单位：**{result['currency']}/晚**")
         for warning in result["warnings"]:
             st.warning(warning)

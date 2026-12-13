@@ -9,6 +9,7 @@ from src.ui import (
     CITY_NAMES,
     STRATEGY_COLORS,
     city_selector,
+    format_neighbourhood,
     page_header,
     render_chart,
     show_source,
@@ -60,6 +61,8 @@ def render() -> None:
     c4.metric("匹配指数中位数", f"{city['match_index'].median():.3f}", border=True)
 
     st.markdown("")
+    city = city.copy()
+    city["neighbourhood_label"] = city["neighbourhood"].map(format_neighbourhood)
     with st.container(border=True):
         fig = px.scatter(
             city,
@@ -69,7 +72,7 @@ def render() -> None:
             color_discrete_map=STRATEGY_COLORS,
             size="listing_count",
             size_max=44,
-            hover_name="neighbourhood",
+            hover_name="neighbourhood_label",
             hover_data={
                 "match_index": ":.3f",
                 "listing_count": True,
@@ -94,7 +97,7 @@ def render() -> None:
         )
 
     display = city.sort_values("match_index", ascending=False)[[
-        "neighbourhood",
+        "neighbourhood_label",
         "listing_count",
         "supply_index",
         "demand_index",

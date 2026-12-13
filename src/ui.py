@@ -51,6 +51,71 @@ FEATURE_LABELS = {
     "room_type_Hotel room": "房型：酒店房间",
 }
 
+NEIGHBOURHOOD_CN = {
+    # Hong Kong (18 districts)
+    "Central & Western": "中西区",
+    "Eastern": "东区",
+    "Islands": "离岛区",
+    "Kowloon City": "九龙城区",
+    "Kwai Tsing": "葵青区",
+    "Kwun Tong": "观塘区",
+    "North": "北区",
+    "Sai Kung": "西贡区",
+    "Sha Tin": "沙田区",
+    "Sham Shui Po": "深水埗区",
+    "Southern": "南区",
+    "Tai Po": "大埔区",
+    "Tsuen Wan": "荃湾区",
+    "Tuen Mun": "屯门区",
+    "Wan Chai": "湾仔区",
+    "Wong Tai Sin": "黄大仙区",
+    "Yau Tsim Mong": "油尖旺区",
+    "Yuen Long": "元朗区",
+    # Singapore (42 planning areas)
+    "Ang Mo Kio": "宏茂桥",
+    "Bedok": "勿洛",
+    "Bishan": "碧山",
+    "Bukit Batok": "武吉巴督",
+    "Bukit Merah": "红山",
+    "Bukit Panjang": "武吉班让",
+    "Bukit Timah": "武吉知马",
+    "Central Water Catchment": "中央集水区",
+    "Changi": "樟宜",
+    "Choa Chu Kang": "蔡厝港",
+    "Clementi": "金文泰",
+    "Downtown Core": "市中心核心区",
+    "Geylang": "芽笼",
+    "Hougang": "后港",
+    "Jurong East": "裕廊东",
+    "Jurong West": "裕廊西",
+    "Kallang": "加冷",
+    "Marina South": "滨海南",
+    "Marine Parade": "马林百列",
+    "Museum": "博物馆区",
+    "Newton": "纽顿",
+    "Novena": "诺维娜",
+    "Orchard": "乌节路",
+    "Outram": "欧南",
+    "Pasir Ris": "巴西立",
+    "Punggol": "榜鹅",
+    "Queenstown": "女皇镇",
+    "River Valley": "里峇峇利",
+    "Rochor": "梧槽",
+    "Sembawang": "三巴旺",
+    "Sengkang": "盛港",
+    "Serangoon": "实龙岗",
+    "Singapore River": "新加坡河",
+    "Southern Islands": "南部岛屿",
+    "Sungei Kadut": "双溪加株",
+    "Tampines": "淡滨尼",
+    "Tanglin": "东陵",
+    "Toa Payoh": "大巴窑",
+    "Tuas": "大士",
+    "Western Water Catchment": "西部集水区",
+    "Woodlands": "兀兰",
+    "Yishun": "义顺",
+}
+
 PLOTLY_CONFIG = {
     "displaylogo": False,
     "displayModeBar": "hover",
@@ -247,11 +312,19 @@ def insight_banner(title: str, bullets: list[str], tone: str = "teal") -> None:
     )
 
 
+def format_neighbourhood(name: Any) -> str:
+    if name is None or pd.isna(name):
+        return "—"
+    text = str(name)
+    cn = NEIGHBOURHOOD_CN.get(text)
+    return f"{text}（{cn}）" if cn else text
+
+
 def translate_feature(name: str) -> str:
     if name in FEATURE_LABELS:
         return FEATURE_LABELS[name]
     if name.startswith("neighbourhood_"):
-        return f"社区：{name.removeprefix('neighbourhood_')}"
+        return f"社区：{format_neighbourhood(name.removeprefix('neighbourhood_'))}"
     if name.startswith("room_type_"):
         return f"房型：{name.removeprefix('room_type_')}"
     return name
