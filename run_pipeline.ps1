@@ -22,18 +22,15 @@ if (-not (Test-Path -LiteralPath $python)) {
 & $python -m src.course_design_mining
 & $python -m src.course_design_plots
 & $python -m src.isolation_forest_mining
-$reportPath = Join-Path $PSScriptRoot "report\数据挖掘课程中期报告_香港新加坡短租分析_最终版.docx"
+$courseDesignDocx = Join-Path $PSScriptRoot "report\数据挖掘课程设计报告_香港新加坡短租分析_最终版.docx"
 $courseDesignPdf = Join-Path $PSScriptRoot "report\数据挖掘课程设计报告_香港新加坡短租分析_最终版.pdf"
-$midtermPdf = Join-Path $PSScriptRoot "report\数据挖掘课程中期报告_香港新加坡短租分析_最终版.pdf"
-if (-not (Test-Path -LiteralPath $reportPath)) {
-    node scripts/generate_report_docx.js
-} else {
-    Write-Host "检测到已有交付报告，跳过 Word 自动重建并保留封面。"
+if (-not (Test-Path -LiteralPath $courseDesignDocx)) {
+    throw "未找到最终课程设计报告 DOCX：$courseDesignDocx"
 }
-if (-not (Test-Path -LiteralPath $midtermPdf) -or -not (Test-Path -LiteralPath $courseDesignPdf)) {
+if (-not (Test-Path -LiteralPath $courseDesignPdf)) {
     & $python -m src.export_report_pdf
 } else {
-    Write-Host "检测到已有最终 PDF 报告，跳过 Microsoft Word PDF 导出。"
+    Write-Host "检测到已有最终课程设计报告 DOCX/PDF，跳过 Microsoft Word PDF 导出。"
 }
 & $python -m pytest -q
 

@@ -7,7 +7,7 @@
 - Inside Airbnb 原始数据与 Google Trends 8 个真实导出文件已随仓库提供并校验。
 - 数据清洗、Parquet/SQLite 数据仓库、描述统计、空间分析、K-Means、随机森林、DBSCAN、房东集中度、文本分析、Gephi 网络、Excel、Power BI 数据源、ECharts 看板和 Streamlit 八页面系统已完整实现。
 - 期末课程设计新增五人多工具挖掘（Python + Weka 3.8.6 + Orange 3.41.0）、大模型零代码关联挖掘定量核验、第 9 章孤立森林异常检测算法，以及规范目录 `短租市场数据/` 与 `算法程序/`。
-- 期末《数据挖掘课程设计报告》与中期报告 DOCX/PDF 均已排版完成并保留五名成员真实信息。
+- 期末《数据挖掘课程设计报告》DOCX/PDF 已排版完成并保留五名成员真实信息。
 - 自动化测试共 **37 项**全部通过，覆盖数据、模型、供需匹配、多工具产物、孤立森林、报告文件与八个系统页面。
 
 ## 小组成员通过 Git 仓库复现步骤
@@ -50,7 +50,7 @@ powershell -ExecutionPolicy Bypass -File .\run_pipeline.ps1
 - `outputs/powerbi/`：Power BI-ready CSV 与 DAX 说明
 - `outputs/gephi/`：GEXF、节点表和边表
 - `outputs/reports/`：分析摘要和报告预览
-- `report/`：课程中期报告 DOCX/PDF
+- `report/`：期末课程设计报告最终版 DOCX/PDF
 - `docs/`：数据字典、清洗说明、算法说明、实验说明和报告素材
 - `tests/`：数据、模型、供需匹配和系统测试
 

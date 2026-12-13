@@ -50,10 +50,9 @@ def export_docx_to_pdf(docx_path: Path, pdf_path: Path, *, save_updated_fields: 
 
 
 def run() -> Path:
-    out = export_docx_to_pdf(DOCX, PDF, save_updated_fields=False)
     if COURSE_DESIGN_DOCX.exists():
-        out = export_docx_to_pdf(COURSE_DESIGN_DOCX, COURSE_DESIGN_PDF, save_updated_fields=True)
-    return out
+        return export_docx_to_pdf(COURSE_DESIGN_DOCX, COURSE_DESIGN_PDF, save_updated_fields=True)
+    return export_docx_to_pdf(DOCX, PDF, save_updated_fields=False)
 
 
 if __name__ == "__main__":

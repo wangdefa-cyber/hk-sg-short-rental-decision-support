@@ -17,8 +17,8 @@ def test_key_deliverables_exist():
         ROOT / "outputs" / "charts" / "echarts" / "echarts.min.js",
         ROOT / "outputs" / "gephi" / "host_listing_neighbourhood.gexf",
         ROOT / "outputs" / "reports" / "分析摘要.md",
-        ROOT / "report" / "数据挖掘课程中期报告_香港新加坡短租分析_最终版.docx",
-        ROOT / "report" / "数据挖掘课程中期报告_香港新加坡短租分析_最终版.pdf",
+        ROOT / "report" / "数据挖掘课程设计报告_香港新加坡短租分析_最终版.docx",
+        ROOT / "report" / "数据挖掘课程设计报告_香港新加坡短租分析_最终版.pdf",
     ]
     assert all(path.exists() for path in required)
 
