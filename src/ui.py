@@ -21,6 +21,13 @@ CITY_COLORS = {
     "全球": "#2563EB",
 }
 
+ROOM_TYPE_CN = {
+    "Entire home/apt": "整套房源",
+    "Private room": "独立房间",
+    "Shared room": "合住房间",
+    "Hotel room": "酒店房间",
+}
+
 ROOM_COLORS = {
     "整套房源": "#0F766E",
     "独立房间": "#E03A58",
@@ -310,6 +317,13 @@ def insight_banner(title: str, bullets: list[str], tone: str = "teal") -> None:
         """,
         unsafe_allow_html=True,
     )
+
+
+def format_room_type(name: Any) -> str:
+    if name is None or pd.isna(name):
+        return "—"
+    text = str(name)
+    return ROOM_TYPE_CN.get(text, text)
 
 
 def format_neighbourhood(name: Any) -> str:

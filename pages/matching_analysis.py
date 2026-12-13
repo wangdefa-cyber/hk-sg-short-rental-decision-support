@@ -89,6 +89,26 @@ def render() -> None:
         )
         fig.add_vline(x=float(city["supply_cut"].iloc[0]), line_dash="dash", line_color="#94A3B8")
         fig.add_hline(y=float(city["demand_cut"].iloc[0]), line_dash="dash", line_color="#94A3B8")
+        quad_labels = [
+            (0.02, 0.98, "左上：潜在机会区（低供给·高需求）", "#0F766E", "left", "top"),
+            (0.98, 0.98, "右上：竞争成熟区（高供给·高需求）", "#2563EB", "right", "top"),
+            (0.98, 0.02, "右下：供给压力区（高供给·低需求）", "#E03A58", "right", "bottom"),
+            (0.02, 0.02, "左下：谨慎观察区（低供给·低需求）", "#D97706", "left", "bottom"),
+        ]
+        for qx, qy, qtext, qcolor, xanchor, yanchor in quad_labels:
+            fig.add_annotation(
+                xref="paper",
+                yref="paper",
+                x=qx,
+                y=qy,
+                text=qtext,
+                showarrow=False,
+                xanchor=xanchor,
+                yanchor=yanchor,
+                font={"size": 11, "color": qcolor},
+                bgcolor="rgba(255,255,255,0.78)",
+                borderpad=3,
+            )
         render_chart(
             fig,
             key="matching_supply_demand_scatter",
@@ -125,6 +145,7 @@ def render() -> None:
                 key="download_matching_result",
             )
 
+        display["未来可订率"] = (display["未来可订率"] * 100).round(1)
         st.dataframe(
             display,
             width="stretch",
@@ -134,8 +155,8 @@ def render() -> None:
                 "供给指数 S": st.column_config.NumberColumn(format="%.3f"),
                 "需求代理 D": st.column_config.NumberColumn(format="%.3f"),
                 "匹配指数 M": st.column_config.NumberColumn(format="%.3f"),
-                "价格中位数": st.column_config.NumberColumn(format="%.2f"),
-                "未来可订率": st.column_config.NumberColumn(format="%.2f"),
+                "价格中位数": st.column_config.NumberColumn(format="%.0f"),
+                "未来可订率": st.column_config.NumberColumn(format="%.1f%%"),
                 "每房源评论": st.column_config.NumberColumn(format="%.2f"),
             },
         )

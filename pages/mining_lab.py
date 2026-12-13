@@ -16,6 +16,7 @@ from src.ui import (
     currency_for,
     feature_importance,
     format_neighbourhood,
+    format_room_type,
     isolation_forest_anomalies,
     isolation_forest_summary,
     llm_association_summary,
@@ -62,6 +63,7 @@ def render() -> None:
 
         c1, c2 = st.columns([1, 1.15])
         with c1, st.container(border=True):
+            max_cluster = int(profile["listing_count"].max())
             fig = px.bar(
                 profile,
                 x="operating_type",
@@ -71,8 +73,14 @@ def render() -> None:
                 title=f"{city_name} K-Means 经营类型规模",
                 text="listing_count",
             )
-            fig.update_traces(texttemplate="%{text:,}", textposition="outside")
-            fig.update_layout(showlegend=False, xaxis_title="", yaxis_title="房源数")
+            fig.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
+            fig.update_layout(
+                showlegend=False,
+                xaxis_title="",
+                yaxis_title="房源数",
+                yaxis_range=[0, max_cluster * 1.18],
+                yaxis_tickformat=",",
+            )
             render_chart(fig, key="mining_cluster_sizes", alt=f"{city_name} K-Means 各经营类型房源规模", height=350)
 
         with c2, st.container(border=True):
@@ -126,15 +134,23 @@ def render() -> None:
                 imp = imp[imp["city_key"] == city_key].head(15).copy()
                 imp["feature_cn"] = imp["feature"].map(translate_feature)
                 imp = imp.sort_values("importance")
+                max_imp = float(imp["importance"].max())
                 fig = px.bar(
                     imp,
                     x="importance",
                     y="feature_cn",
                     orientation="h",
+                    text="importance",
                     title=f"{city_name}随机森林房价关键驱动因素 Top 15",
                     color_discrete_sequence=["#0F766E"],
                 )
-                fig.update_layout(xaxis_title="特征重要性", yaxis_title="")
+                fig.update_traces(texttemplate="%{text:.1%}", textposition="outside", cliponaxis=False)
+                fig.update_layout(
+                    xaxis_title="特征重要性占比",
+                    yaxis_title="",
+                    xaxis_tickformat=".0%",
+                    xaxis_range=[0, max_imp * 1.18],
+                )
                 render_chart(fig, key="mining_price_importance", alt=f"{city_name}随机森林房价模型特征重要性前十五项", height=460)
                 st.caption("模型目标为 log1p(挂牌价)；结果反映挂牌价格的统计关联，不代表成交价或因果关系。")
 
@@ -159,6 +175,8 @@ def render() -> None:
             with left, st.container(border=True):
                 cat_df = city_anom["anomaly_category"].value_counts().reset_index()
                 cat_df.columns = ["异常类型", "房源数"]
+                cat_df = cat_df.sort_values("房源数")
+                max_cat = int(cat_df["房源数"].max())
                 fig = px.bar(
                     cat_df,
                     x="房源数",
@@ -169,7 +187,8 @@ def render() -> None:
                     title=f"{city_name}异常房源类型构成",
                     text="房源数",
                 )
-                fig.update_layout(showlegend=False, xaxis_title="房源数", yaxis_title="")
+                fig.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
+                fig.update_layout(showlegend=False, xaxis_title="房源数", yaxis_title="", xaxis_range=[0, max_cat * 1.2])
                 render_chart(fig, key="mining_iforest_categories", alt=f"{city_name}孤立森林异常房源类型分布", height=360)
 
             with right, st.container(border=True):
@@ -184,6 +203,9 @@ def render() -> None:
                     hover_data={"price_local": ":,.0f", "minimum_nights": True, "availability_365": True, "primary_driver": True},
                     title=f"{city_name}异常评分与挂牌价分布",
                 )
+                threshold = m.get("threshold_score")
+                if threshold:
+                    fig.add_hline(y=threshold, line_dash="dash", line_color="#E03A58", annotation_text=f"异常阈值 ({threshold:.4f})")
                 fig.update_layout(xaxis_title=f"{unit}/晚（对数刻度）", yaxis_title="孤立森林异常分", legend_title="异常类型")
                 render_chart(fig, key="mining_iforest_scatter", alt=f"{city_name}孤立森林异常评分与价格散点图", height=360)
 
@@ -201,8 +223,19 @@ def render() -> None:
                     "anomaly_category",
                     "primary_driver",
                 ]].copy()
+                show_cols["room_type"] = show_cols["room_type"].map(format_room_type)
                 show_cols.columns = ["社区", "房型", f"挂牌价({unit})", "可住人数", "最低晚数", "年可订天", "累计评论", "异常分", "异常类型", "首要偏离维度"]
-                st.dataframe(show_cols, width="stretch", hide_index=True, height=340)
+                st.dataframe(
+                    show_cols,
+                    width="stretch",
+                    hide_index=True,
+                    height=340,
+                    column_config={
+                        f"挂牌价({unit})": st.column_config.NumberColumn(format="%.0f"),
+                        "最低晚数": st.column_config.NumberColumn(format="%.0f"),
+                        "异常分": st.column_config.NumberColumn(format="%.4f"),
+                    },
+                )
 
     with tabs[3]:
         cd = course_design_summary()
@@ -279,7 +312,27 @@ def render() -> None:
                 render_chart(fallback, key="mining_spatial_fallback", alt=f"{city_name}房源空间聚类经纬度散点图", height=500)
 
         with st.expander("展开查看空间聚类簇统计表", expanded=False):
-            st.dataframe(spatial, width="stretch", hide_index=True)
+            spatial_show = spatial[[
+                "spatial_cluster",
+                "listing_count",
+                "top_district",
+                "top_district_share",
+                "median_price_local",
+                "mean_rating",
+            ]].copy()
+            spatial_show["top_district"] = spatial_show["top_district"].map(format_neighbourhood)
+            spatial_show["top_district_share"] = (spatial_show["top_district_share"] * 100).round(1)
+            spatial_show.columns = ["簇编号", "房源数", "核心社区", "核心社区占比", f"价格中位数({unit})", "平均评分"]
+            st.dataframe(
+                spatial_show,
+                width="stretch",
+                hide_index=True,
+                column_config={
+                    "核心社区占比": st.column_config.NumberColumn(format="%.1f%%"),
+                    f"价格中位数({unit})": st.column_config.NumberColumn(format="%.0f"),
+                    "平均评分": st.column_config.NumberColumn(format="%.2f"),
+                },
+            )
 
     with tabs[5]:
         district = load_csv("outputs/tables/host_competition_district.csv")
@@ -287,21 +340,43 @@ def render() -> None:
         district["neighbourhood_label"] = district["neighbourhood"].map(format_neighbourhood)
         with st.container(border=True):
             top_hhi = district.head(15).sort_values("hhi")
+            max_hhi = float(top_hhi["hhi"].max())
             fig = px.bar(
                 top_hhi,
                 x="hhi",
                 y="neighbourhood_label",
                 orientation="h",
+                text="hhi",
+                hover_data={"listing_count": True, "host_count": True, "gini": ":.3f", "neighbourhood_label": False},
+                labels={"hhi": "HHI 指数", "listing_count": "房源数", "host_count": "房东数", "gini": "Gini 系数"},
                 title=f"{city_name}社区房东集中度 HHI Top 15",
                 color_discrete_sequence=["#E03A58"],
             )
-            fig.update_layout(xaxis_title="赫芬达尔指数 (HHI)", yaxis_title="")
+            fig.update_traces(texttemplate="%{text:.3f}", textposition="outside", cliponaxis=False)
+            fig.update_layout(xaxis_title="赫芬达尔指数 (HHI)", yaxis_title="", xaxis_range=[0, max_hhi * 1.18])
             render_chart(fig, key="mining_host_concentration", alt=f"{city_name}社区房东集中度 HHI 排名", height=480)
 
         with st.expander("展开查看各社区 HHI 与 Gini 明细", expanded=False):
-            district_show = district.copy()
-            district_show["neighbourhood"] = district_show["neighbourhood_label"]
-            st.dataframe(district_show.drop(columns=["neighbourhood_label"]), width="stretch", hide_index=True)
+            district_show = district[[
+                "neighbourhood_label",
+                "listing_count",
+                "host_count",
+                "hhi",
+                "gini",
+                "professional_listing_share",
+            ]].copy()
+            district_show["professional_listing_share"] = (district_show["professional_listing_share"] * 100).round(1)
+            district_show.columns = ["社区", "房源数", "房东数", "HHI 指数", "Gini 系数", "专业房东房源占比"]
+            st.dataframe(
+                district_show,
+                width="stretch",
+                hide_index=True,
+                column_config={
+                    "HHI 指数": st.column_config.NumberColumn(format="%.4f"),
+                    "Gini 系数": st.column_config.NumberColumn(format="%.4f"),
+                    "专业房东房源占比": st.column_config.NumberColumn(format="%.1f%%"),
+                },
+            )
             st.caption("HHI 与 Gini 仅反映平台房源在房东之间的集中程度，不代表真实市场垄断结论。")
 
     show_source("K-Means、随机森林、孤立森林、FP-Growth、DBSCAN 与 HHI 结果均由项目代码基于真实数据生成，详见 outputs/tables。")

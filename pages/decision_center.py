@@ -153,7 +153,12 @@ def render() -> None:
                 line_color="#E03A58",
                 annotation_text="建议上沿",
             )
-            fig.update_layout(showlegend=False, xaxis_title="", yaxis_title=f"{result['currency']}/晚")
+            fig.update_layout(
+                showlegend=False,
+                xaxis_title="",
+                yaxis_title=f"{result['currency']}/晚",
+                yaxis_tickformat=",",
+            )
             render_chart(
                 fig,
                 key="decision_comparable_price",

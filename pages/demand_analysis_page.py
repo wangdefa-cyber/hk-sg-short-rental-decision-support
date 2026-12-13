@@ -121,7 +121,7 @@ def render() -> None:
         _format_facet_labels(fig, GROUP_NAMES)
         fig.update_xaxes(title_text="日期")
         fig.update_yaxes(title_text="z-score")
-        fig.update_layout(legend_title_text="城市")
+        fig.update_layout(legend_title_text="城市", hovermode="x unified")
         render_chart(
             fig,
             key="demand_standardized_trends",
@@ -152,7 +152,7 @@ def render() -> None:
         _format_facet_labels(fig, GROUP_NAMES)
         fig.update_xaxes(dtick=1, title="月份")
         fig.update_yaxes(title_text="平均热度")
-        fig.update_layout(legend_title_text="城市")
+        fig.update_layout(legend_title_text="城市", hovermode="x unified")
         render_chart(
             fig,
             key="demand_seasonality",
@@ -200,21 +200,49 @@ def render() -> None:
                 x="search_interest",
                 y="query",
                 orientation="h",
+                text="search_interest",
                 title="全球 Airbnb 相关搜索词 Top 12",
                 color_discrete_sequence=["#2563EB"],
             )
-            fig.update_layout(showlegend=False, xaxis_title="相对搜索热度（0–100）", yaxis_title="")
+            fig.update_traces(texttemplate="%{text}", textposition="outside", cliponaxis=False)
+            fig.update_layout(showlegend=False, xaxis_title="相对搜索热度（0–100）", yaxis_title="", xaxis_range=[0, 114])
             render_chart(fig, key="demand_top_queries", alt="全球 Airbnb 相关搜索词按搜索兴趣排序的前十二项", height=400)
 
     with st.expander("展开查看相关性与跨城市明细数据表", expanded=False):
         if not cross_city.empty:
             st.markdown("**跨城市对照表**")
-            display = cross_city.copy()
+            display = cross_city[["group_name", "series_mode", "n_months", "pearson_r_standardized", "pearson_p", "spearman_rho_standardized", "spearman_p"]].copy()
             display["series_mode"] = display["series_mode"].map({"level": "水平", "month_over_month_change": "月度变化"})
-            st.dataframe(display, width="stretch", hide_index=True, height=220)
+            display.columns = ["搜索主题", "序列模式", "样本月数", "Pearson r", "Pearson p", "Spearman ρ", "Spearman p"]
+            st.dataframe(
+                display,
+                width="stretch",
+                hide_index=True,
+                height=220,
+                column_config={
+                    "Pearson r": st.column_config.NumberColumn(format="%.3f"),
+                    "Pearson p": st.column_config.NumberColumn(format="%.4f"),
+                    "Spearman ρ": st.column_config.NumberColumn(format="%.3f"),
+                    "Spearman p": st.column_config.NumberColumn(format="%.4f"),
+                },
+            )
         if not change_corr.empty:
             st.markdown("**滞后相关性明细**")
-            st.dataframe(change_corr, width="stretch", hide_index=True, height=220)
+            corr_show = change_corr[["city_name", "keyword_group", "lag_months", "n_months", "pearson_r", "pearson_p", "spearman_rho", "spearman_p"]].copy()
+            corr_show["keyword_group"] = corr_show["keyword_group"].map(GROUP_NAMES)
+            corr_show.columns = ["城市", "搜索主题", "滞后月数", "样本月数", "Pearson r", "Pearson p", "Spearman ρ", "Spearman p"]
+            st.dataframe(
+                corr_show,
+                width="stretch",
+                hide_index=True,
+                height=220,
+                column_config={
+                    "Pearson r": st.column_config.NumberColumn(format="%.3f"),
+                    "Pearson p": st.column_config.NumberColumn(format="%.4f"),
+                    "Spearman ρ": st.column_config.NumberColumn(format="%.3f"),
+                    "Spearman p": st.column_config.NumberColumn(format="%.4f"),
+                },
+            )
 
     show_source("Google Trends 为相对搜索兴趣指数，不代表真实订单量；评论数量为需求活动代理，不代表入住人数。")
 

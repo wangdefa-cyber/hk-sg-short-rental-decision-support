@@ -113,7 +113,8 @@ def render() -> None:
     st.markdown("")
     left, right = st.columns(2)
     with left, st.container(border=True):
-        room_counts = filtered.groupby("room_type_cn", as_index=False).size()
+        room_counts = filtered.groupby("room_type_cn", as_index=False).size().sort_values("size", ascending=False)
+        max_rc = int(room_counts["size"].max())
         fig = px.bar(
             room_counts,
             x="room_type_cn",
@@ -123,8 +124,14 @@ def render() -> None:
             text="size",
             title="筛选房源房型结构",
         )
-        fig.update_traces(texttemplate="%{text:,}", textposition="outside")
-        fig.update_layout(showlegend=False, xaxis_title="", yaxis_title="房源数")
+        fig.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
+        fig.update_layout(
+            showlegend=False,
+            xaxis_title="",
+            yaxis_title="房源数",
+            yaxis_range=[0, max_rc * 1.18],
+            yaxis_tickformat=",",
+        )
         render_chart(fig, key="supply_room_structure", alt="当前筛选结果的各房型房源数量柱状图", height=360)
 
     with right, st.container(border=True):
@@ -135,9 +142,10 @@ def render() -> None:
             y="price_clean",
             color="room_type_cn",
             color_discrete_map=ROOM_COLORS,
+            points="outliers",
             title=f"各房型价格分布（{unit}/晚）",
         )
-        fig.update_layout(showlegend=False, xaxis_title="", yaxis_title=f"{unit}/晚")
+        fig.update_layout(showlegend=False, xaxis_title="", yaxis_title=f"{unit}/晚", yaxis_tickformat=",")
         render_chart(fig, key="supply_price_distribution", alt="当前筛选结果中各房型每晚价格分布箱线图", height=360)
 
     c_rank, c_map = st.columns([1, 1.15])
@@ -148,15 +156,20 @@ def render() -> None:
         )
         district = district.sort_values("listing_count", ascending=False).head(15).sort_values("listing_count")
         district["neighbourhood_label"] = district["neighbourhood"].map(format_neighbourhood)
+        max_dc = int(district["listing_count"].max())
         fig = px.bar(
             district,
             x="listing_count",
             y="neighbourhood_label",
             orientation="h",
+            text="listing_count",
+            hover_data={"median_price": ":,.0f", "neighbourhood_label": False},
+            labels={"listing_count": "房源数", "median_price": f"价格中位数({unit})"},
             title="热门供给社区 Top 15",
             color_discrete_sequence=["#0F766E"],
         )
-        fig.update_layout(xaxis_title="房源数", yaxis_title="")
+        fig.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
+        fig.update_layout(xaxis_title="房源数", yaxis_title="", xaxis_range=[0, max_dc * 1.18], xaxis_tickformat=",")
         render_chart(fig, key="supply_district_ranking", alt="当前筛选结果中房源数量最高的社区排名", height=490)
 
     with c_map, st.container(border=True):

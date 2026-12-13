@@ -84,6 +84,7 @@ def render() -> None:
     st.markdown("")
     c1, c2 = st.columns(2)
     with c1, st.container(border=True):
+        max_listings = int(city["listing_count"].max())
         fig = px.bar(
             city,
             x="city_name",
@@ -93,8 +94,14 @@ def render() -> None:
             text="listing_count",
             title="香港与新加坡房源总量对比",
         )
-        fig.update_traces(texttemplate="%{text:,}", textposition="outside")
-        fig.update_layout(showlegend=False, xaxis_title="", yaxis_title="房源数")
+        fig.update_traces(texttemplate="%{text:,}", textposition="outside", cliponaxis=False)
+        fig.update_layout(
+            showlegend=False,
+            xaxis_title="",
+            yaxis_title="房源数",
+            yaxis_range=[0, max_listings * 1.18],
+            yaxis_tickformat=",",
+        )
         render_chart(fig, key="dashboard_listing_count", alt="香港与新加坡房源总量对比柱状图", height=350)
 
     with c2, st.container(border=True):
@@ -105,8 +112,10 @@ def render() -> None:
             color="room_type_cn",
             color_discrete_map=ROOM_COLORS,
             barmode="stack",
+            text=room["room_type_share"].map(lambda v: f"{v:.1%}" if v >= 0.08 else ""),
             title="双城房型结构占比",
         )
+        fig.update_traces(textposition="inside", insidetextanchor="middle", textfont_color="#FFFFFF")
         fig.update_layout(yaxis_tickformat=".0%", xaxis_title="", yaxis_title="占比", legend_title="房型")
         render_chart(fig, key="dashboard_room_mix", alt="香港与新加坡整套房源、独立房间等房型结构占比", height=350)
 
@@ -120,12 +129,20 @@ def render() -> None:
             color_discrete_map=CITY_COLORS,
             title="月度评论活跃度趋势",
         )
-        fig.update_layout(xaxis_title="年月", yaxis_title="评论数", legend_title="城市")
+        fig.update_traces(line={"width": 2.4})
+        fig.update_layout(
+            xaxis_title="年月",
+            yaxis_title="评论数",
+            yaxis_tickformat=",",
+            legend_title="城市",
+            hovermode="x unified",
+        )
         render_chart(fig, key="dashboard_review_activity", alt="香港与新加坡月度评论数量变化折线图", height=350)
 
     with c4, st.container(border=True):
         st.markdown("**双城核心指标对照**")
         display = city[[
+            "city_key",
             "city_name",
             "listing_count",
             "host_count",
@@ -135,22 +152,25 @@ def render() -> None:
             "review_score_mean",
             "professional_host_share",
         ]].copy()
-        display = display.rename(
+        display["价格中位数"] = display.apply(
+            lambda r: f"{r['price_median_local']:,.0f} {'HKD' if r['city_key'] == 'hong-kong' else 'SGD'}",
+            axis=1,
+        )
+        display = display.drop(columns=["city_key", "price_median_local"]).rename(
             columns={
                 "city_name": "城市",
                 "listing_count": "房源数",
                 "host_count": "房东数",
                 "entire_home_share": "整套占比",
                 "private_room_share": "独立房占比",
-                "price_median_local": "价格中位数",
                 "review_score_mean": "平均评分",
                 "professional_host_share": "专业房东",
             }
         )
         for column in ("整套占比", "独立房占比", "专业房东"):
             display[column] = (display[column] * 100).round(1).astype(str) + "%"
-        display["价格中位数"] = display["价格中位数"].round(0).astype(int)
         display["平均评分"] = display["平均评分"].round(2)
+        display = display[["城市", "房源数", "房东数", "价格中位数", "整套占比", "独立房占比", "平均评分", "专业房东"]]
         st.dataframe(display, width="stretch", hide_index=True, height=115)
         st.caption(
             f"香港专业房东占比 {hk['professional_host_share']:.1%}，新加坡 {sg['professional_host_share']:.1%}；"

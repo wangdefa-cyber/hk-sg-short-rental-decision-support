@@ -35,7 +35,20 @@ def render() -> None:
             trends = load_json("outputs/tables/google_trends_status.json")
             available = sum(item.get("status") in {"present", "parsed"} for item in trends)
             st.metric("已导入并解析", f"{available} / {len(trends)}", border=True)
-            st.dataframe(pd.DataFrame(trends), width="stretch", hide_index=True, height=280)
+            trends_df = pd.DataFrame(trends).rename(
+                columns={
+                    "filename": "文件名",
+                    "city_name": "城市/范围",
+                    "keyword_group": "主题",
+                    "status": "状态",
+                    "rows": "记录数",
+                    "date_start": "起始日期",
+                    "date_end": "结束日期",
+                    "message": "说明",
+                }
+            )
+            keep_cols = [c for c in ["文件名", "城市/范围", "主题", "状态", "记录数", "起始日期", "结束日期"] if c in trends_df.columns]
+            st.dataframe(trends_df[keep_cols] if keep_cols else trends_df, width="stretch", hide_index=True, height=280)
 
     upload_left, upload_right = st.columns(2)
     with upload_left, st.container(border=True):
