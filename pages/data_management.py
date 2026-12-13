@@ -121,7 +121,7 @@ def render() -> None:
 
     with st.container(border=True):
         st.markdown("#### 数据处理与仓库重建")
-        st.caption("重建会更新 Parquet/SQLite 数仓并解析 Google Trends；完整模型结果请通过根目录 `02_重建数据与结果.bat` 更新。")
+        st.caption("重建会更新 Parquet/SQLite 数仓并解析 Google Trends；完整模型结果请通过根目录 `run_pipeline.ps1` 更新。")
         c1, c2, c3 = st.columns(3)
         with c1:
             if st.button("重新运行数据审查", icon=":material/fact_check:", width="stretch", key="run_audit"):

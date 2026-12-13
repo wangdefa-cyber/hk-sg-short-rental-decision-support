@@ -97,6 +97,46 @@ def main() -> None:
         except subprocess.TimeoutExpired:
             proc.kill()
 
+    # Also capture the redesigned standalone ECharts dashboard screenshots
+    echarts_html = CHARTS / "echarts" / "dashboard.html"
+    if echarts_html.exists():
+        with sync_playwright() as p:
+            browser = None
+            for channel in ("msedge", "chrome", None):
+                try:
+                    kwargs = {"headless": True}
+                    if channel:
+                        kwargs["channel"] = channel
+                    browser = p.chromium.launch(**kwargs)
+                    break
+                except Exception:  # noqa: BLE001, S112
+                    continue
+            if browser is None:
+                raise RuntimeError("No Chromium/Edge/Chrome executable found for Playwright.")
+            context = browser.new_context(viewport={"width": 1440, "height": 960}, device_scale_factor=2)
+            page = context.new_page()
+            page.goto(echarts_html.resolve().as_uri(), wait_until="networkidle", timeout=30000)
+            page.wait_for_timeout(1500)
+
+            page.screenshot(path=str(CHARTS / "11a_echarts_top.png"), full_page=False)
+            print("Captured 11a_echarts_top.png")
+
+            page.locator("#secTrends").scroll_into_view_if_needed()
+            page.wait_for_timeout(500)
+            page.screenshot(path=str(CHARTS / "11c_echarts_trends.png"), full_page=False)
+            print("Captured 11c_echarts_trends.png")
+
+            page.locator("#secBottom").scroll_into_view_if_needed()
+            page.wait_for_timeout(500)
+            page.screenshot(path=str(CHARTS / "11d_echarts_bottom.png"), full_page=False)
+            print("Captured 11d_echarts_bottom.png")
+
+            page.evaluate("window.scrollTo(0, 0)")
+            page.wait_for_timeout(300)
+            page.screenshot(path=str(CHARTS / "11_echarts_dashboard.png"), full_page=True)
+            print("Captured 11_echarts_dashboard.png")
+            browser.close()
+
 
 if __name__ == "__main__":
     main()
