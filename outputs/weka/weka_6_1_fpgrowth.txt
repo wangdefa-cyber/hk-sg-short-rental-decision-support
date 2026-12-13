@@ -1,0 +1,22 @@
+FPGrowth found 48 rules (displaying top 15)
+
+ 1. [Entire_Home=t]: 2991 ==> [Kitchen=t, Hair_Dryer=t]: 2044   conf:(0.68) <lift:(1.86)> lev:(0.12) conv:(1.99) 
+ 2. [Kitchen=t, Hair_Dryer=t]: 3001 ==> [Entire_Home=t]: 2044   conf:(0.68) <lift:(1.86)> lev:(0.12) conv:(1.98) 
+ 3. [Self_Checkin=t]: 3481 ==> [Hair_Dryer=t]: 2875   conf:(0.83) <lift:(1.43)> lev:(0.11) conv:(2.42) 
+ 4. [Hair_Dryer=t]: 4717 ==> [Self_Checkin=t]: 2875   conf:(0.61) <lift:(1.43)> lev:(0.11) conv:(1.47) 
+ 5. [Kitchen=t, Washer=t]: 4395 ==> [Entire_Home=t]: 2291   conf:(0.52) <lift:(1.42)> lev:(0.08) conv:(1.32) 
+ 6. [Entire_Home=t]: 2991 ==> [Kitchen=t, Washer=t]: 2291   conf:(0.77) <lift:(1.42)> lev:(0.08) conv:(1.97) 
+ 7. [Kitchen=t]: 5586 ==> [Washer=t, Entire_Home=t]: 2291   conf:(0.41) <lift:(1.42)> lev:(0.08) conv:(1.2) 
+ 8. [Washer=t, Entire_Home=t]: 2361 ==> [Kitchen=t]: 2291   conf:(0.97) <lift:(1.42)> lev:(0.08) conv:(10.49) 
+ 9. [Short_Stay_1_3d=t]: 3734 ==> [Self_Checkin=t]: 2247   conf:(0.6) <lift:(1.41)> lev:(0.08) conv:(1.44) 
+10. [Self_Checkin=t]: 3481 ==> [Short_Stay_1_3d=t]: 2247   conf:(0.65) <lift:(1.41)> lev:(0.08) conv:(1.53) 
+11. [Hair_Dryer=t, Safety_Kit=t]: 3206 ==> [Short_Stay_1_3d=t]: 2050   conf:(0.64) <lift:(1.4)> lev:(0.07) conv:(1.5) 
+12. [Short_Stay_1_3d=t]: 3734 ==> [Hair_Dryer=t, Safety_Kit=t]: 2050   conf:(0.55) <lift:(1.4)> lev:(0.07) conv:(1.35) 
+13. [Hair_Dryer=t]: 4717 ==> [Safety_Kit=t, Short_Stay_1_3d=t]: 2050   conf:(0.43) <lift:(1.37)> lev:(0.07) conv:(1.21) 
+14. [Safety_Kit=t, Short_Stay_1_3d=t]: 2592 ==> [Hair_Dryer=t]: 2050   conf:(0.79) <lift:(1.37)> lev:(0.07) conv:(2.01) 
+15. [Kitchen=t, Entire_Home=t]: 2721 ==> [Washer=t]: 2291   conf:(0.84) <lift:(1.37)> lev:(0.08) conv:(2.43) 
+
+=== Evaluation ===
+
+Elapsed time: 0.215s
+

@@ -1,0 +1,205 @@
+{
+  "member": "丁文艳",
+  "student_id": "2024116206",
+  "dataset": "港新60个活跃社区供需表与2,294位房东竞争结构表",
+  "tool": "Orange Data Mining 3.41.0",
+  "workflow_file": "outputs/orange3/community_host_mining.ows",
+  "association": {
+    "communities": 60,
+    "frequent_itemsets": 61,
+    "top_rules": [
+      {
+        "antecedent": "listing_density_per_km2=< 1.28411 + reviews_l12m_per_listing=< 0.275253",
+        "consequent": "market_strategy=谨慎观察区",
+        "support": 0.15,
+        "confidence": 1.0,
+        "lift": 3.3333
+      },
+      {
+        "antecedent": "host_hhi=≥ 1244.88 + reviews_l12m_per_listing=< 0.275253",
+        "consequent": "market_strategy=谨慎观察区",
+        "support": 0.2,
+        "confidence": 1.0,
+        "lift": 3.3333
+      },
+      {
+        "antecedent": "listing_density_per_km2=≥ 7.02187 + reviews_l12m_per_listing=≥ 1.50147",
+        "consequent": "market_strategy=竞争成熟区",
+        "support": 0.2,
+        "confidence": 1.0,
+        "lift": 3.1579
+      },
+      {
+        "antecedent": "listing_density_per_km2=< 1.28411 + reviews_l12m_per_listing=< 0.275253",
+        "consequent": "host_hhi=≥ 1244.88",
+        "support": 0.15,
+        "confidence": 1.0,
+        "lift": 3.0
+      },
+      {
+        "antecedent": "listing_density_per_km2=≥ 7.02187 + reviews_l12m_per_listing=≥ 1.50147",
+        "consequent": "host_hhi=< 736.425",
+        "support": 0.2,
+        "confidence": 1.0,
+        "lift": 3.0
+      },
+      {
+        "antecedent": "reviews_l12m_per_listing=≥ 1.50147 + market_strategy=竞争成熟区",
+        "consequent": "host_hhi=< 736.425",
+        "support": 0.2167,
+        "confidence": 1.0,
+        "lift": 3.0
+      },
+      {
+        "antecedent": "listing_density_per_km2=≥ 7.02187 + host_hhi=< 736.425",
+        "consequent": "market_strategy=竞争成熟区",
+        "support": 0.2167,
+        "confidence": 0.9286,
+        "lift": 2.9323
+      },
+      {
+        "antecedent": "listing_density_per_km2=≥ 7.02187 + market_strategy=竞争成熟区",
+        "consequent": "host_hhi=< 736.425",
+        "support": 0.2167,
+        "confidence": 0.9286,
+        "lift": 2.7857
+      },
+      {
+        "antecedent": "reviews_l12m_per_listing=≥ 1.50147 + market_strategy=竞争成熟区",
+        "consequent": "listing_density_per_km2=≥ 7.02187",
+        "support": 0.2,
+        "confidence": 0.9231,
+        "lift": 2.7692
+      },
+      {
+        "antecedent": "reviews_l12m_per_listing=< 0.275253 + market_strategy=谨慎观察区",
+        "consequent": "host_hhi=≥ 1244.88",
+        "support": 0.2,
+        "confidence": 0.9231,
+        "lift": 2.7692
+      }
+    ]
+  },
+  "classification": {
+    "hosts": 2294,
+    "target": "多房源规模化房东 vs 单房源个体房东",
+    "models": [
+      {
+        "model": "Tree (CART)",
+        "auc": 0.8552,
+        "ca": 0.8243,
+        "f1": 0.8197,
+        "precision": 0.8248,
+        "recall": 0.8243
+      },
+      {
+        "model": "Random Forest",
+        "auc": 0.9068,
+        "ca": 0.854,
+        "f1": 0.8511,
+        "precision": 0.8544,
+        "recall": 0.854
+      },
+      {
+        "model": "Logistic Regression",
+        "auc": 0.8017,
+        "ca": 0.7589,
+        "f1": 0.7432,
+        "precision": 0.7637,
+        "recall": 0.7589
+      },
+      {
+        "model": "Naive Bayes",
+        "auc": 0.8861,
+        "ca": 0.837,
+        "f1": 0.8335,
+        "precision": 0.8371,
+        "recall": 0.837
+      }
+    ],
+    "rf_confusion_matrix": [
+      [
+        1334,
+        102
+      ],
+      [
+        233,
+        625
+      ]
+    ]
+  },
+  "clustering": {
+    "communities": 60,
+    "ward_tree_height": 12.3412,
+    "kmeans_silhouette": [
+      {
+        "k": 2,
+        "silhouette": 0.2631
+      },
+      {
+        "k": 3,
+        "silhouette": 0.2471
+      },
+      {
+        "k": 4,
+        "silhouette": 0.2761
+      },
+      {
+        "k": 5,
+        "silhouette": 0.229
+      },
+      {
+        "k": 6,
+        "silhouette": 0.2203
+      }
+    ]
+  },
+  "pca_and_rank": {
+    "explained_variance_ratio": [
+      0.3646,
+      0.2318,
+      0.1392,
+      0.1134,
+      0.0931
+    ],
+    "cumulative_variance_ratio": [
+      0.3646,
+      0.5964,
+      0.7356,
+      0.849,
+      0.9421
+    ],
+    "feature_ranking": [
+      {
+        "feature": "reviews_l12m_per_listing",
+        "info_gain": 0.459,
+        "gini_decrease": 0.2506
+      },
+      {
+        "feature": "review_growth_rate",
+        "info_gain": 0.4083,
+        "gini_decrease": 0.2506
+      },
+      {
+        "feature": "listing_density_per_km2",
+        "info_gain": 0.1901,
+        "gini_decrease": 0.1217
+      },
+      {
+        "feature": "host_hhi",
+        "info_gain": 0.1557,
+        "gini_decrease": 0.0989
+      },
+      {
+        "feature": "entire_home_share",
+        "info_gain": 0.0417,
+        "gini_decrease": 0.0283
+      },
+      {
+        "feature": "available_rate",
+        "info_gain": 0.0218,
+        "gini_decrease": 0.015
+      }
+    ]
+  }
+}

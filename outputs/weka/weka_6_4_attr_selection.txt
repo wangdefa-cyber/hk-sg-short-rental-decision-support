@@ -1,0 +1,25 @@
+
+
+=== Attribute Selection on all input data ===
+
+Search Method:
+	Attribute ranking.
+
+Attribute Evaluator (supervised, Class (numeric): 13 price_percentile):
+	Correlation Ranking Filter
+Ranked attributes:
+ 0.541389   6 accommodates
+ 0.539481   2 room_type
+ 0.443434  11 amenity_count
+ 0.264827   7 bedrooms
+ 0.176592   4 is_superhost
+ 0.051851  12 rating
+ 0.008234   8 bathrooms
+ 0.00015    1 city
+ 0          3 host_tier
+ 0          5 instant_bookable
+-0.236901  10 availability_365
+-0.313979   9 minimum_nights
+
+Selected attributes: 6,2,11,7,4,12,8,1,3,5,10,9 : 12
+

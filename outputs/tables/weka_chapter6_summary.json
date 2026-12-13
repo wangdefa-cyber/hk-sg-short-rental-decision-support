@@ -1,0 +1,220 @@
+{
+  "member": "陈尚嘉",
+  "student_id": "2024116255",
+  "dataset": "港新跨城分位标准化房源综合数据集 (.arff)",
+  "tool": "Weka 3.8.6",
+  "instances": 8161,
+  "fpgrowth_rules": [
+    {
+      "antecedent": "Entire_Home",
+      "consequent": "Kitchen + Hair_Dryer",
+      "premise_count": 2991,
+      "support_count": 2044,
+      "support": 0.2505,
+      "confidence": 0.68,
+      "lift": 1.86
+    },
+    {
+      "antecedent": "Kitchen + Hair_Dryer",
+      "consequent": "Entire_Home",
+      "premise_count": 3001,
+      "support_count": 2044,
+      "support": 0.2505,
+      "confidence": 0.68,
+      "lift": 1.86
+    },
+    {
+      "antecedent": "Self_Checkin",
+      "consequent": "Hair_Dryer",
+      "premise_count": 3481,
+      "support_count": 2875,
+      "support": 0.3523,
+      "confidence": 0.83,
+      "lift": 1.43
+    },
+    {
+      "antecedent": "Hair_Dryer",
+      "consequent": "Self_Checkin",
+      "premise_count": 4717,
+      "support_count": 2875,
+      "support": 0.3523,
+      "confidence": 0.61,
+      "lift": 1.43
+    },
+    {
+      "antecedent": "Kitchen + Washer",
+      "consequent": "Entire_Home",
+      "premise_count": 4395,
+      "support_count": 2291,
+      "support": 0.2807,
+      "confidence": 0.52,
+      "lift": 1.42
+    },
+    {
+      "antecedent": "Entire_Home",
+      "consequent": "Kitchen + Washer",
+      "premise_count": 2991,
+      "support_count": 2291,
+      "support": 0.2807,
+      "confidence": 0.77,
+      "lift": 1.42
+    },
+    {
+      "antecedent": "Kitchen",
+      "consequent": "Washer + Entire_Home",
+      "premise_count": 5586,
+      "support_count": 2291,
+      "support": 0.2807,
+      "confidence": 0.41,
+      "lift": 1.42
+    },
+    {
+      "antecedent": "Washer + Entire_Home",
+      "consequent": "Kitchen",
+      "premise_count": 2361,
+      "support_count": 2291,
+      "support": 0.2807,
+      "confidence": 0.97,
+      "lift": 1.42
+    },
+    {
+      "antecedent": "Short_Stay_1_3d",
+      "consequent": "Self_Checkin",
+      "premise_count": 3734,
+      "support_count": 2247,
+      "support": 0.2753,
+      "confidence": 0.6,
+      "lift": 1.41
+    },
+    {
+      "antecedent": "Self_Checkin",
+      "consequent": "Short_Stay_1_3d",
+      "premise_count": 3481,
+      "support_count": 2247,
+      "support": 0.2753,
+      "confidence": 0.65,
+      "lift": 1.41
+    }
+  ],
+  "j48": {
+    "accuracy_pct": 88.32,
+    "kappa": 0.6728,
+    "weighted_precision": 0.881,
+    "weighted_recall": 0.883,
+    "weighted_f1": 0.882,
+    "weighted_roc_auc": 0.916,
+    "num_leaves": 10,
+    "tree_size": 19,
+    "confusion_matrix": [
+      [
+        1420,
+        542
+      ],
+      [
+        411,
+        5788
+      ]
+    ]
+  },
+  "kmeans": {
+    "k": 4,
+    "squared_error": 6978.6,
+    "sse_by_k": [
+      {
+        "k": 2,
+        "sse": 12456.71
+      },
+      {
+        "k": 3,
+        "sse": 8793.26
+      },
+      {
+        "k": 4,
+        "sse": 6978.6
+      },
+      {
+        "k": 5,
+        "sse": 6694.16
+      },
+      {
+        "k": 6,
+        "sse": 6297.85
+      },
+      {
+        "k": 7,
+        "sse": 5139.18
+      }
+    ],
+    "cluster_distribution": [
+      {
+        "cluster": "Cluster 0",
+        "count": 1710,
+        "pct": 21.0
+      },
+      {
+        "cluster": "Cluster 1",
+        "count": 2644,
+        "pct": 32.0
+      },
+      {
+        "cluster": "Cluster 2",
+        "count": 2053,
+        "pct": 25.0
+      },
+      {
+        "cluster": "Cluster 3",
+        "count": 1754,
+        "pct": 21.0
+      }
+    ]
+  },
+  "m5p": {
+    "correlation": 0.8472,
+    "mae": 0.1161,
+    "rmse": 0.1534,
+    "rae_pct": 46.42,
+    "num_rules": 101,
+    "attribute_ranking": [
+      {
+        "attribute": "accommodates",
+        "merit": 0.5414
+      },
+      {
+        "attribute": "room_type",
+        "merit": 0.5395
+      },
+      {
+        "attribute": "amenity_count",
+        "merit": 0.4434
+      },
+      {
+        "attribute": "bedrooms",
+        "merit": 0.2648
+      },
+      {
+        "attribute": "is_superhost",
+        "merit": 0.1766
+      },
+      {
+        "attribute": "rating",
+        "merit": 0.0519
+      },
+      {
+        "attribute": "bathrooms",
+        "merit": 0.0082
+      },
+      {
+        "attribute": "city",
+        "merit": 0.0001
+      },
+      {
+        "attribute": "host_tier",
+        "merit": 0.0
+      },
+      {
+        "attribute": "instant_bookable",
+        "merit": 0.0
+      }
+    ]
+  }
+}

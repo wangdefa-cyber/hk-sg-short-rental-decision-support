@@ -1,0 +1,47 @@
+
+kMeans
+======
+
+Number of iterations: 9
+Within cluster sum of squared errors: 6978.603454542481
+
+Initial starting points (random):
+
+Cluster 0: Singapore,Entire_Home,Single_Host,No,No,Q3_MidHigh,4,1,1,6,345,27,4.7,0.5863
+Cluster 1: Hong_Kong,Entire_Home,Single_Host,No,No,Q2_MidLow,1,1,1,180,364,3,4.7,0.3439
+Cluster 2: Hong_Kong,Private_Room,Single_Host,No,No,Q1_Budget,1,1,1,30,364,6,4.7,0.2072
+Cluster 3: Hong_Kong,Entire_Home,Single_Host,No,No,Q4_Premium,2,1,0,2,53,4,5,0.7597
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                                     Cluster#
+Attribute              Full Data            0            1            2            3
+                        (8161.0)     (1710.0)     (2644.0)     (2053.0)     (1754.0)
+====================================================================================
+city                   Hong_Kong    Singapore    Hong_Kong    Hong_Kong    Hong_Kong
+room_type           Private_Room  Entire_Home Private_Room Private_Room  Entire_Home
+host_tier            Single_Host  Single_Host  Single_Host  Single_Host  Single_Host
+is_superhost                  No           No           No           No           No
+instant_bookable              No           No           No           No           No
+price_tier             Q1_Budget   Q3_MidHigh    Q2_MidLow    Q1_Budget   Q4_Premium
+accommodates              2.6765       3.3199       2.0685       1.5168       4.3233
+bedrooms                  1.1586       1.1655       0.9724       1.0404       1.5707
+bathrooms                 1.2016        1.245       1.0686       1.3093       1.2338
+minimum_nights            24.563      31.8439      15.6328      44.7672       7.2782
+availability_365        266.7324     310.4351     236.7795     325.0054     201.0707
+amenity_count            19.4477       24.348       17.986      11.4311      26.2571
+rating                    4.5884       4.6135       4.4969       4.6164       4.6688
+price_percentile          0.5001        0.677       0.4464       0.1265       0.8461
+
+
+
+
+=== Clustering stats for training data ===
+
+Clustered Instances
+0      1710 ( 21%)
+1      2644 ( 32%)
+2      2053 ( 25%)
+3      1754 ( 21%)
+

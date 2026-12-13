@@ -1,0 +1,91 @@
+
+Options: -C 0.20 -M 45 
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+availability_365 <= 2: High_Active (203.0/15.0)
+availability_365 > 2
+|   rating <= 4.69
+|   |   rating <= 4.15: Low_Normal (801.0/114.0)
+|   |   rating > 4.15
+|   |   |   minimum_nights <= 3
+|   |   |   |   rating <= 4.5
+|   |   |   |   |   amenity_count <= 17: Low_Normal (236.0/92.0)
+|   |   |   |   |   amenity_count > 17: High_Active (296.0/117.0)
+|   |   |   |   rating > 4.5: High_Active (406.0/98.0)
+|   |   |   minimum_nights > 3: Low_Normal (419.0/87.0)
+|   rating > 4.69
+|   |   rating <= 4.7: Low_Normal (3586.0/25.0)
+|   |   rating > 4.7
+|   |   |   rating <= 4.99
+|   |   |   |   minimum_nights <= 10: High_Active (925.0/165.0)
+|   |   |   |   minimum_nights > 10: Low_Normal (201.0/38.0)
+|   |   |   rating > 4.99: Low_Normal (1088.0/171.0)
+
+Number of Leaves  : 	10
+
+Size of the tree : 	19
+
+
+Time taken to build model: 0.3 seconds
+
+Time taken to test model on training data: 0.03 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances        7239               88.7024 %
+Incorrectly Classified Instances       922               11.2976 %
+Kappa statistic                          0.6834
+Mean absolute error                      0.1758
+Root mean squared error                  0.2964
+Relative absolute error                 48.1178 %
+Root relative squared error             69.3701 %
+Total Number of Instances             8161     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.731    0.064    0.784      0.731    0.757      0.684    0.920     0.759     High_Active
+                 0.936    0.269    0.917      0.936    0.926      0.684    0.920     0.966     Low_Normal
+Weighted Avg.    0.887    0.219    0.885      0.887    0.886      0.684    0.920     0.916     
+
+
+=== Confusion Matrix ===
+
+    a    b   <-- classified as
+ 1435  527 |    a = High_Active
+  395 5804 |    b = Low_Normal
+
+Time taken to perform cross-validation: 0.62 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances        7208               88.3225 %
+Incorrectly Classified Instances       953               11.6775 %
+Kappa statistic                          0.6728
+Mean absolute error                      0.1769
+Root mean squared error                  0.2993
+Relative absolute error                 48.4404 %
+Root relative squared error             70.0345 %
+Total Number of Instances             8161     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.724    0.066    0.776      0.724    0.749      0.673    0.916     0.764     High_Active
+                 0.934    0.276    0.914      0.934    0.924      0.673    0.916     0.968     Low_Normal
+Weighted Avg.    0.883    0.226    0.881      0.883    0.882      0.673    0.916     0.919     
+
+
+=== Confusion Matrix ===
+
+    a    b   <-- classified as
+ 1420  542 |    a = High_Active
+  411 5788 |    b = Low_Normal
+

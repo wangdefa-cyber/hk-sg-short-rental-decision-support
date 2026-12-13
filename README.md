@@ -4,33 +4,29 @@
 
 ## 项目状态
 
-- Inside Airbnb 数据已下载并校验。
-- 数据清洗、Parquet/SQLite 数据仓库、描述统计、空间分析、K-Means、随机森林、DBSCAN、房东集中度、文本分析、Gephi 网络、Excel、Power BI 数据源、ECharts 看板和 Streamlit 系统已生成。
-- Google Trends 已导入 8 个真实文件：7 条月度序列和 1 个全球相关搜索词表。跨序列分析使用 z-score 与月度变化，不直接比较独立归一化后的原始 0–100 指数。
-- 课程中期报告 DOCX/PDF 已按课程模板完成排版，五名成员信息和手工封面已保留。
-- 自动测试全部通过，覆盖数据、模型、供需匹配和八个页面。
+- Inside Airbnb 原始数据与 Google Trends 8 个真实导出文件已随仓库提供并校验。
+- 数据清洗、Parquet/SQLite 数据仓库、描述统计、空间分析、K-Means、随机森林、DBSCAN、房东集中度、文本分析、Gephi 网络、Excel、Power BI 数据源、ECharts 看板和 Streamlit 八页面系统已完整实现。
+- 期末课程设计新增五人多工具挖掘（Python + Weka 3.8.6 + Orange 3.41.0）、大模型零代码关联挖掘定量核验、第 9 章孤立森林异常检测算法，以及规范目录 `短租市场数据/` 与 `算法程序/`。
+- 期末《数据挖掘课程设计报告》与中期报告 DOCX/PDF 均已排版完成并保留五名成员真实信息。
+- 自动化测试共 **37 项**全部通过，覆盖数据、模型、供需匹配、多工具产物、孤立森林、报告文件与八个系统页面。
 
-## 一键运行
+## 小组成员通过 Git 仓库复现步骤
 
 ```powershell
+# 1. 克隆仓库（仓库已含全部原始数据与 Weka/Orange3 静态结果）
+git clone https://github.com/wangdefa-cyber/hk-sg-short-rental-decision-support.git
+cd hk-sg-short-rental-decision-support
+
+# 2. 双击 安装环境.bat（或手动创建 .venv 并安装 requirements-dev.txt）
+
+# 3. 一键重建数据仓库、模型、图表与导出物（并自动运行全部 37 项测试）
+powershell -ExecutionPolicy Bypass -File .\run_pipeline.ps1
+
+# 4. 双击 启动系统.bat（或运行下方命令）打开 http://localhost:8501
 .\.venv\Scripts\streamlit.exe run app.py
 ```
 
-浏览器打开 `http://localhost:8501`。
-
-重建全部分析结果：
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\run_pipeline.ps1
-```
-
-重新安装环境：
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-npm install
-```
+如需单独验证测试，直接双击 `运行测试.bat`（预期输出 `37 passed`）。
 
 ## 数据范围
 
@@ -70,15 +66,17 @@ npm install
 
 ## 主要交付物
 
-- `report/数据挖掘课程中期报告_香港新加坡短租分析_最终版.docx`
-- `report/数据挖掘课程中期报告_香港新加坡短租分析_最终版.pdf`
+- `report/数据挖掘课程设计报告_香港新加坡短租分析_最终版.docx`（期末 54 页完整报告）
+- `report/数据挖掘课程设计报告_香港新加坡短租分析_最终版.pdf`
+- `短租市场数据/`（期末规范数据子目录与数据说明）
+- `算法程序/`（期末规范算法程序子目录与程序说明）
 - `outputs/excel/香港新加坡短租多维分析.xlsx`
 - `outputs/charts/echarts/dashboard.html`
 - `outputs/gephi/host_listing_neighbourhood.gexf`
+- `outputs/weka/` & `outputs/orange3/community_host_mining.ows`
 - `data/processed/analytics.sqlite`
 - `outputs/powerbi/PowerBI模型说明.md`
-- `docs/数据字典.md`
-- `docs/数据审查报告.md`
+- `docs/数据字典.md`、`docs/数据审查报告.md`
 
 ## Google Trends 数据
 

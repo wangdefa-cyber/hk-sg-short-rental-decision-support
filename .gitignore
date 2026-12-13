@@ -9,6 +9,23 @@ data/processed/*
 !data/processed/.gitkeep
 outputs/*
 !outputs/.gitkeep
+!outputs/weka/
+!outputs/weka/**
+!outputs/orange3/
+!outputs/orange3/**
+!outputs/reports/
+outputs/reports/*
+!outputs/reports/分析摘要.md
+!outputs/tables/
+outputs/tables/*
+!outputs/tables/weka_chapter6_summary.json
+!outputs/tables/orange_chapter7_summary.json
+!outputs/charts/
+outputs/charts/*
+!outputs/charts/course_design/
+outputs/charts/course_design/*
+!outputs/charts/course_design/ch6_*.png
+!outputs/charts/course_design/ch7_*.png
 *.sqlite
 *.sqlite3
 
